@@ -1,0 +1,286 @@
+{
+  "镜头": "010-五狼起立迎客.png",
+  "用户要求": "从会议室场景与独立角色主体重新生成，沿用指定图中已确认的姿势。",
+  "附图来源": [
+    {
+      "角色或用途": "会议室环境",
+      "文件": "../../../../../../../assets/scenes/星契交易所/views/01-内部会议室-入口看向主位-候选.png",
+      "sha256": "1d9c4a77cbd1dd516d87fc952a67227629f9cca9523121ccea73f3750c7f4c29"
+    },
+    {
+      "角色或用途": "豹拉",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/豹拉/portraits/01-豹拉正面全身-探索v1.png",
+      "sha256": "de775fe0549e98af95c349b8c10252c274c2a87c7c4db3020cbd752cbbbd6914"
+    },
+    {
+      "角色或用途": "华泰证券",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/狼队/华泰证券/3d-turnaround.png",
+      "sha256": "9e8521f980d4287897105675e7e824013848519fb6b321452bffc7f808c76441"
+    },
+    {
+      "角色或用途": "中信证券",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/狼队/中信证券/3d-turnaround.png",
+      "sha256": "2204aa4329f55809540152f81455597b5e6a1c48d9b26977a5325cc2c29e22e6"
+    },
+    {
+      "角色或用途": "狼王",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/狼王/portraits/06-狼王特写.png",
+      "sha256": "001b2a189cce186b6d5be78c864e4d4f2711d4b0a644e7acc37fb7503a417f71"
+    },
+    {
+      "角色或用途": "银河证券",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/狼队/银河证券/3d-turnaround.png",
+      "sha256": "e5521571c3d38d3d6678ea6f740a11a10431e708e58f5c926298f17862e52cf2"
+    },
+    {
+      "角色或用途": "国泰海通",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/狼队/国泰海通/3d-turnaround.png",
+      "sha256": "b6ff0d5bf2a172885c9fa07a82c13ddbded21eb573da4bcd71bc9036046a1dca"
+    },
+    {
+      "角色或用途": "狼王全身比例与服装",
+      "文件": "../../../../../../../assets/characters/02-资本猎手/狼王/3d-turnaround.png",
+      "sha256": "def645cabf4db110cf3075eb2a66cce2d59dc41544d39704bfa33bed5093c080"
+    },
+    {
+      "角色或用途": "用户在本轮提供的姿势参考，转480×270灰阶供生成",
+      "执行时原始路径": "/Users/iruxu/.codex/generated_images/01a24784-621b-7331-9f2c-37f92b4a6924/exec-150594ea-2cd5-4d06-8089-ce8b52458d1e.png",
+      "文件": "../2026-12-06-010清晰度修复/同构图重绘试稿.png",
+      "sha256": "66199fad03df8b9af200613490e78ad161aa71ed5501238840896809ad614034"
+    }
+  ],
+  "附图制作": "狼队三视图取正面，豹拉取已选正面CG，狼王面部取近景，全身取三视图。三张主体板每张并排两列，上行为同一角色的脸和衣领，下行为全身。",
+  "生成任务": [
+    {
+      "镜头": "全景底稿",
+      "渠道": "内置 image_gen",
+      "任务": "exec-9cd5cecb-d2e3-4d2b-94fd-4bc9ea029a9f",
+      "实际提示词": "Create a completely NEW single cinematic production frame of the exchange boardroom. Use the clean environment and original six character assets on three reference boards (the upper row shows a close face/costume detail of each subject, the lower row its full character; each column = exactly ONE character) as if actually staging, grooming, lighting and rendering the characters on the set. Widescreen 16:9, maximum native detail. The scene must have the fine, physically rendered fur + tailored wool of the character assets. Distinct short hairs visible on each cheek, wet eyelids separated from iris, distinct nose-leather pores, visible fine wire glasses, wrapped thread in fitted lapels, separate actual hair fibers in the mane; preserve close-up-asset quality throughout an ensemble medium-wide shot in deep focus. Use the highest spatial frequency for the six faces, restrained daylight exposure, natural soft-edged contact shadows; avoid chunky molded tufts, uniform velvet-plastic shading, painted brown outlines, aggressive bloom or gaudy overall orange haze. One frame, on one set, no titles, no montage.\n\nImage 1 supplies the architecture: the camera is inside the south entrance centered on the long purple polished seven-chair table and the crystal star on the north wall. The left wall carries a price graph that rises once and stays flat and high. The arched east windows on camera RIGHT show a bright daytime blue-sky bay. Warm gold fixtures, edge lighting, amethyst tabletop, purple upholstered chairs. Stage the seven-seat version in this room. Leave the nearest right chair visibly EMPTY, facing diagonally into the table. Exactly six living figures, ONE from each original reference below. All four side wolves stand at their own places clear of their chairs, bodies angled naturally along the table, heads turned toward the entering guest just off camera. All six gazes acknowledge that same guest. No guest or other figures in frame.\n\nImage 2 LEFT column: Bao La, adult leopard, lower left foreground. He is the only SEATED one, relaxed crossed legs, one spotted paw at cheek, other arm at armrest, tail curls beside the chair. Preserve his real leopard rosettes, muzzle, charcoal pinstripe three-piece, burgundy tie, watch chain. Flat cream sheet with three small geometric technical diagrams on table beside him.\nImage 2 RIGHT column: Huatai, slim grey wolf with fine round eyeglasses in a grey suit, standing left middle, arms down, left of Zhongxin.\nImage 3 LEFT column: Zhongxin, wider shoulders, heavier face, facial scar, charcoal suit, small three-red-one-white enamel lapel pin. Standing left farther back, arms relaxed, not crossed for this performance.\nImage 3 RIGHT column: the wolf king stands at far end center a step from the central throne. Exactly this regal adult face, long layered silver mane, gold eyes, ruby crown, black coat with gold piping, burgundy waistcoat and tie. Use only his character from this image, not that picture's council chamber. Hands relaxed beside his body.\nImage 4 LEFT column: Yinhe, lean wolf in the long navy tailored coat, blue tie, chain and orbital star lapel pin, standing far side right of king with arms down.\nImage 4 RIGHT column: Guotai Haitong, heavyset, noticeably broad-bellied grey wolf in dark pinstriped three-piece with a burgundy pocket square, small blue-white sail badge, standing near right just behind the empty right chair, paws down. Keep his characteristic short stocky physique. Nothing in his paws for this shot.\nImage 5 is a small monochrome BLOCKING diagram ONLY: replicate its positional layout, character gestures, seating status, entrance-to-head-of-table perspective, and approximate framing. Derive texture, color, identity, clothing and light entirely from images 1–4 and the daylight script. Keep the group large enough to resolve faces: avoid expanse of ceiling and dead foreground, keep all six ears, the leopard's shoes and the empty chair in the shot. Professional production still from a high-end feature film, with articulate natural fur on animals and restrained cinematic lighting.",
+      "实际附图": [
+        {
+          "序号": 1,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/星契交易所/views/01-内部会议室-入口看向主位-候选.png",
+          "可用路径": "../../../../../../../assets/scenes/星契交易所/views/01-内部会议室-入口看向主位-候选.png",
+          "用途": "会议室的建筑、材质、机位",
+          "sha256": "1d9c4a77cbd1dd516d87fc952a67227629f9cca9523121ccea73f3750c7f4c29"
+        },
+        {
+          "序号": 2,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/01-豹拉与华泰.png",
+          "可用路径": "附图/01-豹拉与华泰.png",
+          "用途": "左豹拉、右华泰，各列上脸下全身",
+          "sha256": "134ca1d786945e859376c7d5f419e11365bb8b5afa686cc7254a5e02fff19b46"
+        },
+        {
+          "序号": 3,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/02-中信与狼王.png",
+          "可用路径": "附图/02-中信与狼王.png",
+          "用途": "左中信、右狼王，各列上脸下全身",
+          "sha256": "5c061d1555faf9307a23f2feb8e0d9d130d577215a69a8c161346f4b17dcf3a5"
+        },
+        {
+          "序号": 4,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/03-银河与国泰海通.png",
+          "可用路径": "附图/03-银河与国泰海通.png",
+          "用途": "左银河、右国泰海通，各列上脸下全身",
+          "sha256": "cbb3273ee363073d6fbada2debeafd937b4e6af06c8b875ca47da6105b6ab4e0"
+        },
+        {
+          "序号": 5,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/站位姿势.png",
+          "可用路径": "附图/站位姿势.png",
+          "用途": "用户指定图的灰阶缩图，仅用于人物站坐、姿势与镜头方向",
+          "sha256": "38920fc7fe7970450504b61619c575ff02cb8c7c72db965e11d904106d4beb7e"
+        }
+      ],
+      "原生输出": "原生输出/全景底稿.png",
+      "尺寸": [
+        1672,
+        941
+      ],
+      "sha256": "35a9086b7f7d183a29c68d2d0683b04f6bed57401adba989e9101b0cc587fe19"
+    },
+    {
+      "镜头": "左侧三人细节",
+      "渠道": "内置 image_gen",
+      "任务": "exec-fe3ff5ce-bbfc-40f6-aa57-a9f468b48da6",
+      "实际提示词": "Render a HIGH RESOLUTION, precision-matched VFX detail plate of the exact sub-frame in Image 1, exact 3:2 horizontal framing. This is a tile from an existing larger newly composed shot, so its silhouette registration and every subject's scale, x/y, expression and eye angle must remain absolutely locked to IMAGE 1. Preserve even the fractional figures cut off at its edges. No reframing or zoom. What is needed is native, convincing fine surface detail on the faces and clothes: individually groomed, realistically fine hairs in clumps with tapered flyaways, eyelid margins and iris rings, tiny specular eye reflections, whisker roots and hairs, subtle nose grain, subdued wool weave, collar seams, materially distinct metals. Strong fine definition and natural exposure, no generic smooth cartoon face, no over-sharpen halos or noise. Preserve the original lens, screen lighting, local colors, exposure, wall geometry, and the absence of new people, items or markings. No panels, text or logos. Other references are authoritative ONLY for the characters' original high-quality material and identity; don't copy their poses, crop or backgrounds. REGISTER TO THE FIRST IMAGE, render as an actual high-sample cinematic CG VFX frame, not a pixel-enlargement. Image 2 left is the seated leopard, image 2 right is the wiry round-glasses wolf; image 3 is the broad scarred wolf in the back. Preserve all three poses and head positions from 1. The tiny terminal curve on the screen should follow a level high plateau in the plane of the screen.",
+      "实际附图": [
+        {
+          "序号": 1,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/左侧三人原位.png",
+          "可用路径": "附图/左侧三人原位.png",
+          "用途": "新全景的左侧原位裁片",
+          "sha256": "71b04d66639d7962165c5767e14995079175d1c15afe09a009e1521dee6242f1"
+        },
+        {
+          "序号": 2,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/01-豹拉与华泰.png",
+          "可用路径": "附图/01-豹拉与华泰.png",
+          "用途": "豹拉、华泰的脸与服装",
+          "sha256": "134ca1d786945e859376c7d5f419e11365bb8b5afa686cc7254a5e02fff19b46"
+        },
+        {
+          "序号": 3,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/02-资本猎手/狼队/中信证券/3d-turnaround.png",
+          "可用路径": "../../../../../../../assets/characters/02-资本猎手/狼队/中信证券/3d-turnaround.png",
+          "用途": "中信现行CG身份、刀疤和领针",
+          "sha256": "2204aa4329f55809540152f81455597b5e6a1c48d9b26977a5325cc2c29e22e6"
+        }
+      ],
+      "原生输出": "原生输出/左侧三人细节.png",
+      "尺寸": [
+        1536,
+        1024
+      ],
+      "sha256": "756388aa7718accf2aac56e969af17629368887863f5f037eb5db22496f55fe2"
+    },
+    {
+      "镜头": "狼王细节",
+      "渠道": "内置 image_gen",
+      "任务": "exec-cdf95cb0-6f98-4108-8512-4136aa033a16",
+      "实际提示词": "Render a HIGH RESOLUTION, precision-matched VFX detail plate of the exact sub-frame in Image 1, exact 3:2 horizontal framing. This is a tile from an existing larger newly composed shot, so its silhouette registration and every subject's scale, x/y, expression and eye angle must remain absolutely locked to IMAGE 1. Preserve even the fractional figures cut off at its edges. No reframing or zoom. What is needed is native, convincing fine surface detail on the faces and clothes: individually groomed, realistically fine hairs in clumps with tapered flyaways, eyelid margins and iris rings, tiny specular eye reflections, whisker roots and hairs, subtle nose grain, subdued wool weave, collar seams, materially distinct metals. Strong fine definition and natural exposure, no generic smooth cartoon face, no over-sharpen halos or noise. Preserve the original lens, screen lighting, local colors, exposure, wall geometry, and the absence of new people, items or markings. No panels, text or logos. Other references are authoritative ONLY for the characters' original high-quality material and identity; don't copy their poses, crop or backgrounds. REGISTER TO THE FIRST IMAGE, render as an actual high-sample cinematic CG VFX frame, not a pixel-enlargement. Image 2 provides the king's genuine face fur, narrow gold eyes, crown, mane and wool. In the target he is standing frontally as image 1, in the center; retain the exact scale of his crown, hair and shoulders. Other partial characters at left/right edges are just edge context. No change to star position or reframing.",
+      "实际附图": [
+        {
+          "序号": 1,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/狼王原位.png",
+          "可用路径": "附图/狼王原位.png",
+          "用途": "狼王原位裁片",
+          "sha256": "72aba6a139c1a7342c69e412d2ad78bdc9083cb4dc6eee121254ac1e1e4193fd"
+        },
+        {
+          "序号": 2,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/02-资本猎手/狼王/portraits/06-狼王特写.png",
+          "可用路径": "../../../../../../../assets/characters/02-资本猎手/狼王/portraits/06-狼王特写.png",
+          "用途": "狼王选定特写的面部与冠饰",
+          "sha256": "001b2a189cce186b6d5be78c864e4d4f2711d4b0a644e7acc37fb7503a417f71"
+        }
+      ],
+      "原生输出": "原生输出/狼王细节.png",
+      "尺寸": [
+        1536,
+        1024
+      ],
+      "sha256": "856d46182e29b43a718c25937b5524119d58cf99293b01119921314b19b82e1a"
+    },
+    {
+      "镜头": "右侧两狼细节",
+      "渠道": "内置 image_gen",
+      "任务": "exec-e685ef84-d3ce-417a-852f-db02f27527f1",
+      "实际提示词": "Render a HIGH RESOLUTION, precision-matched VFX detail plate of the exact sub-frame in Image 1, exact 3:2 horizontal framing. This is a tile from an existing larger newly composed shot, so its silhouette registration and every subject's scale, x/y, expression and eye angle must remain absolutely locked to IMAGE 1. Preserve even the fractional figures cut off at its edges. No reframing or zoom. What is needed is native, convincing fine surface detail on the faces and clothes: individually groomed, realistically fine hairs in clumps with tapered flyaways, eyelid margins and iris rings, tiny specular eye reflections, whisker roots and hairs, subtle nose grain, subdued wool weave, collar seams, materially distinct metals. Strong fine definition and natural exposure, no generic smooth cartoon face, no over-sharpen halos or noise. Preserve the original lens, screen lighting, local colors, exposure, wall geometry, and the absence of new people, items or markings. No panels, text or logos. Other references are authoritative ONLY for the characters' original high-quality material and identity; don't copy their poses, crop or backgrounds. REGISTER TO THE FIRST IMAGE, render as an actual high-sample cinematic CG VFX frame, not a pixel-enlargement. Image 2 left is the tall blue-suited wolf pictured LEFT here; image 2 right is the stocky burgundy-tied wolf on the RIGHT. Both keep precise eye-lines toward the door and relaxed hanging paws. Make their original facial identity and coat badges readable in the same frame geometry. No cigar.",
+      "实际附图": [
+        {
+          "序号": 1,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/右侧两狼原位.png",
+          "可用路径": "附图/右侧两狼原位.png",
+          "用途": "右侧两狼原位裁片",
+          "sha256": "64e3d3090501e58cf75a4702f950f43eba7513e389418c35557f8e0942bced43"
+        },
+        {
+          "序号": 2,
+          "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/010-主体重生/03-银河与国泰海通.png",
+          "可用路径": "附图/03-银河与国泰海通.png",
+          "用途": "银河、国泰海通的主体参考",
+          "sha256": "cbb3273ee363073d6fbada2debeafd937b4e6af06c8b875ca47da6105b6ab4e0"
+        }
+      ],
+      "原生输出": "原生输出/右侧两狼细节.png",
+      "尺寸": [
+        1536,
+        1024
+      ],
+      "sha256": "49e05ddc82c3b35475f8494e8d458c39d3a941da1c2755985ea1db7f3c4098ec"
+    }
+  ],
+  "处理": {
+    "环境底稿": "全景原生1672×941，居中裁为1664×936，通过Apple VideoToolbox图像超分辨率4倍，再Lanczos输出3840×2160的合成底稿。",
+    "局部生成": "三张原位裁片按基准1664×936的 x,y,w,h 分别为 [24,132,672,448]、[624,100,480,320]、[968,125,600,400]。三次细节生成都附上对应主体。",
+    "最终合成": "三个原生1536×1024细节画面按六张脸分别做相关性配准，将毛发、五官及冠饰等细节柔边合回底稿，保留底层光色与人物调度，成品为3840×2160。",
+    "配准数据": [
+      {
+        "name": "豹拉",
+        "cx": 206,
+        "cy": 420,
+        "rx": 91,
+        "ry": 106,
+        "score": 0.864699815986754,
+        "dx": 0.5,
+        "dy": -3.5,
+        "sx": 1,
+        "sy": 1
+      },
+      {
+        "name": "华泰证券",
+        "cx": 382,
+        "cy": 244,
+        "rx": 73,
+        "ry": 89,
+        "score": 0.8657944924661192,
+        "dx": 0.5,
+        "dy": -1.5,
+        "sx": 1,
+        "sy": 1
+      },
+      {
+        "name": "中信证券",
+        "cx": 557,
+        "cy": 237,
+        "rx": 78,
+        "ry": 83,
+        "score": 0.8658936586491301,
+        "dx": 0.5,
+        "dy": -1.5,
+        "sx": 1,
+        "sy": 1
+      },
+      {
+        "name": "狼王",
+        "cx": 870,
+        "cy": 241,
+        "rx": 93,
+        "ry": 97,
+        "score": 0.7217227947432157,
+        "dx": 0,
+        "dy": -2.5,
+        "sx": 1,
+        "sy": 1
+      },
+      {
+        "name": "银河证券",
+        "cx": 1095,
+        "cy": 243,
+        "rx": 76,
+        "ry": 89,
+        "score": 0.9131510789541524,
+        "dx": 0,
+        "dy": -0.5,
+        "sx": 1,
+        "sy": 1
+      },
+      {
+        "name": "国泰海通",
+        "cx": 1323,
+        "cy": 280,
+        "rx": 95,
+        "ry": 91,
+        "score": 0.8985172360475265,
+        "dx": 0,
+        "dy": -0.5,
+        "sx": 1,
+        "sy": 1
+      }
+    ]
+  },
+  "校验": {
+    "画面": "左近豹拉仍交叠双腿，一爪托脸。中信、华泰、狼王、银河和国泰海通五狼站在各自席位旁。右近紫椅留空。",
+    "细节": "按成品100%分别查看六张脸，可辨狼王冠饰与分束的鬃毛、华泰细圆眼镜、中信刀疤和豹拉的斑点与胡须。",
+    "采用状态": "旧稿姿势获认可，新成图待用户审阅。",
+    "输出文件": "../../../010-五狼起立迎客.png",
+    "尺寸": [
+      3840,
+      2160
+    ],
+    "sha256": "14d6c84e5da9bbcbe900af9e0122e11eaa935c98db14909efbfd7a261ccc918c",
+    "替换前sha256": "c6fd50f6586d94e86e63627ca5df3836009e65c802f29365049a5576ecca9263"
+  }
+}

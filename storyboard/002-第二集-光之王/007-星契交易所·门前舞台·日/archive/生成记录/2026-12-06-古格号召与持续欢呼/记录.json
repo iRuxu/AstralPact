@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-06",
+  "scene": "第七场 · 门前舞台",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/6389b464-fd0f-4ac5-8c0a-195d766f836a",
+  "materials": {
+    "keyframes": [
+      "005-古格号召站在光里.png",
+      "006-光束扫向欢呼人群.png"
+    ],
+    "light": {
+      "file": "已选日光全景.png",
+      "resourceId": "f1eb11a2-aec6-4fb2-a78f-208b687fb8f7",
+      "source": "本场已交付的 index.mp4 日光调色版末帧"
+    },
+    "voice": {
+      "file": "古格原片号召音色.wav",
+      "resourceId": "13f8c7cf-5608-49ca-8dd8-5b7de98a01ad",
+      "sourceResourceId": "fc955f37-162d-4b21-bc75-06ac78f8dc9b",
+      "sourceInterval": [
+        17.05,
+        22.55
+      ]
+    }
+  },
+  "earlier": {
+    "prompt": "画布提交词.txt",
+    "nodeId": "node_2pmm3rvcwq",
+    "submitId": "49751e17-6df3-4a41-998a-c2ced003a687",
+    "resourceId": "2ad2d6f2-17fd-4e75-a408-9a551b36babe",
+    "model": "seedance2.5",
+    "duration": 15,
+    "quoteCredits": 0,
+    "requestId": "20261206060740186371C953E0C38F35A2",
+    "sourceFile": "原生素材/第一稿.mp4"
+  },
+  "current": {
+    "prompt": "画布提交词-慢说版.txt",
+    "nodeId": "node_2pmm3rvcwq",
+    "submitId": "8b87dd6e-3ca5-4df5-9138-53bc6d27ab72",
+    "resourceId": "11a215a0-935b-4943-ab59-105edbf1b5f5",
+    "model": "seedance2.5",
+    "duration": 15,
+    "quoteCredits": 0,
+    "requestId": "20261206060826ADA4D6B9CBE430C0D7E1",
+    "sourceFile": "原生素材/补拍原生.mp4"
+  },
+  "singleOnStage": {
+    "prompt": "台上单人补拍词.txt",
+    "nodeId": "node_vhd0nm97p8",
+    "submitId": "de09a57f-e04a-427f-8857-313f4460ad62",
+    "resourceId": "3000f5fb-1615-4b41-99ba-4f28da40292e",
+    "referenceStageNode": "node_1a0cr1xg1b",
+    "referenceCharacterNode": "node_nqzegqdd5a",
+    "referenceVoice": {
+      "file": "古格慢说版六秒.wav",
+      "resourceId": "ff21168b-aa3e-4a64-b231-9a84338c51f2"
+    },
+    "model": "seedance2.5",
+    "quoteCredits": 0,
+    "duration": 6,
+    "state": "succeeded",
+    "requestId": "2026120606135798E71A1038A2B94F09FF",
+    "sourceFile": "原生素材/台上古格.mp4"
+  },
+  "finalEdit": {
+    "file": "dist/storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/补拍-古格号召与持续欢呼.mp4",
+    "originalCutSeconds": 17.05,
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "frames": 387,
+    "durationSeconds": 16.125,
+    "audio": "AAC 双声道 44.1 kHz",
+    "sha256": "bc3ecad8efdfc9b4eb37debaa35ead2e2c49c1cb708c046dace7a055a6a931bf",
+    "segments": [
+      {
+        "range": [
+          0,
+          6.375
+        ],
+        "picture": "台上古格.mp4 0–6秒，0–2.75秒画面和对白同步以0.88倍速播放，音高保持。",
+        "sound": "补拍原生.mp4 0–6秒，与台上单人生成所用的节奏参考同源。"
+      },
+      {
+        "range": [
+          6.375,
+          16.125
+        ],
+        "picture": "第一稿.mp4 5.25–15秒，原速连续全景。",
+        "sound": "同镜同期声。另取补拍原生.mp4 9.03–10.99秒的「永远的神」，适度衰减高低频、压低音量，在全景开始4.65秒后作为后排回喊叠入。"
+      }
+    ],
+    "speechCheck": [
+      {
+        "start": 0.0,
+        "end": 2.32,
+        "text": "不要光站在那里"
+      },
+      {
+        "start": 3.0,
+        "end": 4.42,
+        "text": "要站在"
+      },
+      {
+        "start": 5.0,
+        "end": 6.02,
+        "text": "光里"
+      },
+      {
+        "start": 7.0,
+        "end": 8.18,
+        "text": "光之王"
+      },
+      {
+        "start": 8.18,
+        "end": 9.96,
+        "text": "永远的神"
+      },
+      {
+        "start": 11.0,
+        "end": 12.52,
+        "text": "永远的神"
+      }
+    ],
+    "visualCheck": "抽帧连看，古格在台上单人近景举话筒、停顿、摊手。6.375秒切回日光全景，结尾画面与现场声持续。",
+    "review": "待用户审阅"
+  }
+}

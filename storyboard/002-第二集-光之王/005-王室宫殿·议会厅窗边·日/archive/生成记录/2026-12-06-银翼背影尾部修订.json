@@ -1,0 +1,127 @@
+{
+  "channel": "内置 image_gen",
+  "resolution": [
+    1672,
+    941
+  ],
+  "status": "待审阅",
+  "result": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/002-窗前银翼背影远景.png",
+  "previous": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/archive/2026-12-06-v002/002-窗前银翼背影远景.png",
+  "rounds": [
+    {
+      "prompt": "LOCAL INPAINT of reference 1, a finished film frame. Correct ONLY the anatomy and silhouette of the young silver dragon's single tail in the lower-left quadrant. Ref 2 rightmost back view supplies the scale pattern and hair texture; the rear view and side view show ONE limb with a silver scaled shaft and tapering silk-like tuft. Do not copy the reference's overlapping pose at the shoe. The problem in ref 1 is the apparent second white root attached to the right shoe and the awkward closed curl with an upright detached-looking plume. Redraw a natural relaxed tail in an OPEN sweeping pose with one visually traceable line from rump to freely ending tip. Its ONLY origin is the opening of the navy coat's center back vent at his sacrum, above and between his legs. Reveal a substantial tapered pearly silver dragon tail there; it descends diagonally toward screen-right in front of the camera-facing edge of his right thigh, clearing both calves and both shoes; then slowly levels off in a low graceful outward curve across the empty marble to the RIGHT. The distal third tapers continuously into a small fine silver-white tuft at the farthest-right free end. Let the tip extend outward, softly brushing or floating a little above the floor. Leave a clear strip of visible marble between BOTH shoes/heels and every part of the free tail at floor level. No return hook back to the foot, no loop, no fork, no second tail growing from trousers or shoe, no giant feather, no rope or horse's tail. Keep the two trouser legs, both black shoes, their contact shadows, coat, whole upper body, head shape, antlers, planted stance and character size in exactly the same positions. Preserve the bright day, shoulder, golden arch and balcony, geography, cyan grid, gold market curve, furniture, original floor reflection and the precise wide camera plate from ref 1. Only update the old tail and its shadow/reflection on the marble, photographically consistent. Output one seamless 16:9 high-end cinematic CG frame matching reference 1's exact full uncropped framing and detail. No labels, outlines, text or collage.",
+      "references": [
+        {
+          "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/002-窗前银翼背影远景.png",
+          "archivedCopy": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/archive/2026-12-06-v002/002-窗前银翼背影远景.png",
+          "use": "原远景，锁定机位和人物站姿"
+        },
+        {
+          "file": "assets/characters/03-权利阶层/银龙/3d-turnaround.png",
+          "use": "银翼背面尾根、银鳞与尾穗"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-f285a54d-304b-4d61-b884-d348922b7244.png",
+      "copy": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/archive/2026-12-06-v002/试修-尾部舒展.png",
+      "review": "尾端已离开鞋跟，尾身铺到地面的长度偏长。"
+    },
+    {
+      "prompt": "One surgical character correction in image 1, an existing 1672x941 wide CGI movie frame. Preserve the exact image-1 camera plate, keep the whole room panoramic landscape, full-body back view, body scale, two shoes, pose, coat, light, arch, chart and city. Repaint only the dragon tail and its shadow. Reference 2 (character model turnaround, particularly its back view) establishes a compact gently weighted silver S-tail with a central core of pearlescent overlapping scales, short fine silver mane along the top and a small tapered tuft at the tip. Reference 3 shows a first correction: take ONLY the idea of the single free tip separated from the shoes. Its tail is excessively long and flat across the floor. Make this new tail approximately the length and fullness of the MODEL SHEET, compact and suspended as in a relaxed standing pose. In image 1 use the clearly visible center vent in the navy coat as the anatomical origin. One substantial root sweeps out toward his right and down, tapering smoothly, with a mild open curve and a small fine tuft lifting gently at its furthest right tip at ankle height. The rightmost tuft should end about ONE torso width to the right of his right trouser leg, around 44 percent of the full canvas width, directly below the left half of the floating chart. End well before the canvas midpoint. Keep a visible palm-width of negative space to his shoes. Do not curl the tail back to touch a shoe, drag it along the floor for a long way, or form a closed loop. His tail should feel like a scaled living limb held a little off the ground with weight at its base, not hair trailing over the floor. The body narrows naturally from the rump to the free tip. Preserve the image 1 lighting, texture, fine detail and the original floor with only the necessary changed contact shadow. One seamless frame, no text.",
+      "references": [
+        {
+          "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/archive/2026-12-06-v002/002-窗前银翼背影远景.png",
+          "use": "原远景及其尾根位置"
+        },
+        {
+          "file": "assets/characters/03-权利阶层/银龙/3d-turnaround.png",
+          "use": "尾身比例、鳞片与尾穗"
+        },
+        {
+          "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/archive/2026-12-06-v002/试修-尾部舒展.png",
+          "use": "尾尖和鞋跟分离的关系"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-3a4e47e4-e9b8-409e-88d3-c471e4098e17.png",
+      "review": "尾根从后摆开衩伸出，鳞尾向右自然下弯，尾穗悬起，鞋跟与尾巴之间有清楚的空隙。"
+    }
+  ],
+  "postprocess": {
+    "description": "将第二次修图中的尾巴和地面影子局部合成回原帧。用 12 像素羽化过渡，遮罩外保留原图 RGB 像素。",
+    "polygon": [
+      [
+        522,
+        563
+      ],
+      [
+        564,
+        566
+      ],
+      [
+        579,
+        622
+      ],
+      [
+        610,
+        666
+      ],
+      [
+        691,
+        693
+      ],
+      [
+        780,
+        686
+      ],
+      [
+        829,
+        699
+      ],
+      [
+        844,
+        774
+      ],
+      [
+        829,
+        850
+      ],
+      [
+        764,
+        917
+      ],
+      [
+        707,
+        939
+      ],
+      [
+        524,
+        939
+      ],
+      [
+        520,
+        898
+      ],
+      [
+        530,
+        854
+      ],
+      [
+        536,
+        814
+      ],
+      [
+        536,
+        767
+      ],
+      [
+        529,
+        708
+      ],
+      [
+        517,
+        647
+      ]
+    ]
+  },
+  "sha256": "29c0a1151480129cfdcfbb083dfb753e4faa34c4d926d9d8fdaa799bf824ab59",
+  "previousSha256": "a3d7fb8378146af2c2b15d23db2c80954c3a919391b4e4f05d9ccdf3783e24ab"
+}

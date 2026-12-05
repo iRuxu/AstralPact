@@ -1,0 +1,30 @@
+{
+  "id": "008-古格从走廊推门",
+  "references": [
+    {
+      "input": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/007-古格开门入场.png",
+      "role": "古格造型、日景与开门方向"
+    },
+    {
+      "input": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/星契交易所/views/02-内部会议室-主位看向入口-候选.png",
+      "role": "门扇、门框造型"
+    }
+  ],
+  "prompt": "One standalone landscape 16:9 still from the same polished 3D animated feature film, realistic caustics and contact shadows, delicate fur and cloth, no text, panels, subtitles or watermark. Before-state for reference 1: SAME locked camera in the meeting room facing SOUTH, same daylight, left windows and high horizontal plateau graph on right. This image shows the fox woman actually PUSHING THROUGH THE DOOR FROM OUTSIDE, caught mid-action, not in the room yet. The two substantial deep-violet, curved-gold-trim swing door leaves hinged at opposite sides of the fixed gold jamb have swung partway INTO this room (about 30–40°), both leaves foreshortened, making a narrow wedge of bright corridor between their free edges. One tiny hint of crimson at the gap first becomes the same mature red fox woman's recognizable head and one shoulder in the gap, her slim fox hands visibly pressing against the inside-facing free edges to widen the opening. Both forearms connect anatomically to her torso, no detached hands. Her torso and long dark-red embroidered gown are partially occluded BEHIND the opaque panels, feet and hem still ON THE CORRIDOR SIDE OF THE THRESHOLD. She is several meters farther away and much smaller than the woman in image 1. Keep jewel at same relative size. Floor in front completely clear of characters. Image 1 governs the design, camera, lighting and identity. Image 2 only for same doors' purple panels and jamb. Show the contact between her hands and moving doors clearly; do not depict already open doors or a centered full-body pinup standing inside.",
+  "channel": "内置 image_gen",
+  "output": "002-质疑与古格入场/008-古格从走廊推门.png",
+  "task": "exec-c067dfc6-d206-4de1-9e50-b09ba695d64b",
+  "nativeSize": [
+    1672,
+    941
+  ],
+  "size": [
+    1664,
+    936
+  ],
+  "postprocessing": "居中裁去不足一圈的边缘像素，输出精确 16:9 的 1664×936 PNG，无缩放。",
+  "sha256": "27fd6fb0f90dfd07fbd33d5b30e5973abe5522bd3b2d0e9505d3ac72d9ac953d",
+  "check": "古格仍在门后，头肩与扶住门边的爪从缝中可见。",
+  "status": "待审阅",
+  "review": "初稿门后人物的身高偏小。跨门槛图完成后，以该图反向核对人物耳高和门把高度，修订推门帧。"
+}

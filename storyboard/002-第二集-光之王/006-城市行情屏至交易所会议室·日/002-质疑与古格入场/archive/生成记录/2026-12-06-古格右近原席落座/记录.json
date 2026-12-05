@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-06",
+  "status": "已核对尺寸、长桌右近原席与动作衔接，待用户审阅",
+  "method": "010原图取右侧3008×1692，坐标(832,225)。011姿势底图裁1310×737，坐标(362,98)，配准至1672×941。各帧再取1664×936，坐标(4,2)，通过苹果VideoToolbox四倍超分到6656×3744。头颈细节另行原生生成。以010实际裁片作固定布景，在3840×2160画布对位合成古格姿势与头颈；过渡帧保留原椅轨。",
+  "composition": "原座合成.mjs",
+  "superResolution": "四倍超分.m",
+  "jobs": {
+    "A": {
+      "task": "exec-2178e458-6aa0-4d9e-99c9-6b51fb7fc2e5",
+      "channel": "内置 image_gen",
+      "image": "原生图/011-扶住椅背.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "36f2edaf596e537d10867f21efaf0cf9a759bc4dc6eeb79a12c22e619ae980ba",
+      "references": [
+        {
+          "file": "附图/010-右近原座.png",
+          "purpose": "010右近席原位和固定机位",
+          "sha256": "c7ac3b984c5aeaa8dcd5698ac4f15c9d0ebc642d6eb3ebcb7ef6a07928753277"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "purpose": "古格面部、毛发、细颈饰和小红宝石",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/3d-turnaround.png",
+          "purpose": "古格衣裙、尾巴及全身比例",
+          "sha256": "9885eff0502dc29f6bd60f39721eb2a86a4da1d778aa3e0492c775b5c3a0918f"
+        },
+        {
+          "file": "../../../010-五狼起立迎客.png",
+          "purpose": "010全景光线、座次和角色站位",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        }
+      ],
+      "prompt": "Make ONE 16:9 still from this film. This is a tightly constrained photographic INPAINT of IMAGE 1, an exact crop from shot 010 already containing the only correct empty armchair. Use image 1 itself as a LOCKED PIXEL BACKPLATE. Keep the original lens, all furniture, table, chair and the standing wolves at the same scale and XY; you may overlap them with the added character. Preserve even cut-off figures at the edges. Critical spatial requirement: the far-right gold armchair WITH THE PURPLE SEAT in the LOWER RIGHT CORNER of IMAGE 1 is the reserved seventh seat, directly at the near-right rounded corner of the long table, immediately in front of the heavyset wolf with red pocket square. The tip of the table is x71% y77%; left chair arm x73% and seat cushion center x82%, y89%. These existing shapes are immovable reference marks. The chair belongs WITH the table and MUST REMAIN at its original position and angle, within a paw-width of the table's gold rim. Retain its EXACT cushion, both armrails, backrest and gold legs, size, orientation. Do not pull it away from the table, do not set a separate chair at the window and do not move the table. Keep the paper proposal at lower left. Do not remove or move the wolf king, the slim blue-tied wolf or heavy wolf; small real occlusions by foreground vixen are appropriate. Add only ONE character: Guge, an elegant mature anthropomorphic red fox as the actual approved character in IMAGE 2 (adult narrow fox face, wrists, pale cream muzzle, amber eyes, copper wavy hair, fine gold choker and small oval deep-red ruby at its original scale). IMAGE 3 is exact full-body outfit: embroidered wine-red velvet, small dark shoes, one orange tail with a cream tip. Match the precise material sharpness, fur finish, light on the silver wolves, restrained gold and amethyst colour of the locked background; realistic weight, fur, jacket weave and gold stitch. Her eyes face left into the meeting. Image 4 is only a reminder of the full room context for the seventh place; stay on image 1's framing. No camera motion, captions or panel strips. Target 3840x2160. Earlier standing pose: ADD THE RED FOX STANDING at the short-end side of the EXISTING very near-right empty chair, very close to the table. Seen in three-quarter profile facing screen LEFT, her outside paw curls over the TOP EDGE of that existing backrest at approx x90%, y53%, and other paw rests lightly on the original rounded TABLE corner at approx x69%, y76%. Her trunk is close enough that both contacts are natural: front-side position between camera and chair, see a glimpse of original empty purple seat beyond her dress. Ears, both arms and gold collar clearly legible, even if lower hem outside frame; standing, NOT sitting. Her shoes are on the same rug as the near-right chair. Keep all of the right edge wall and all original architectural and chair coordinates. Do not isolate the guest on open floor; a chair and the exact adjacent tabletop corner are both within her reach."
+    },
+    "M": {
+      "task": "exec-510f79f7-3d66-4a62-a946-3c9df11bb86f",
+      "channel": "内置 image_gen",
+      "image": "原生图/过渡-转身屈膝.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "612fd4ba89a17b9ed6067831e71712bbdf592970c765fa948afa0a06273de354",
+      "references": [
+        {
+          "file": "原生图/012-坐定.png",
+          "purpose": "右近席坐定底图和椅子位置",
+          "sha256": "aaeeb46c9f960e0eb811b4800324952079ba3863ea72d7c6a4b41c18aa7fe5ca"
+        },
+        {
+          "file": "附图/扶椅对位.png",
+          "purpose": "对齐后的011扶椅姿态和镜头",
+          "sha256": "733a4f3d2b14702596818648e3a9adc7844cea1489fd83817298c70707a34fc0"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "purpose": "古格脸、服装和配饰",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "prompt": "Render the middle animation keyframe physically BETWEEN Image 2 (standing) and Image 1 (seated). ONE 16:9 image. Lock the camera background and ALL chairs and table to image 1. The big round gold-rimmed table touches the edge of Guge's RIGHT NEAR chair, directly IN FRONT of the stout grey wolf in a striped suit. That is the ONLY seat she may use; it remains against the table, no moving it or any other furniture or wolves. Her body is clearly TURNING AND LOWERING into this same armchair, as observed from the same camera. Work backwards about half a second from image 1. She has released the top of the chair back, stepped around the open front of its arms, her hips aligned BETWEEN its arms a clear hand's breadth ABOVE the purple cushion. Her feet are planted toward the table, knees noticeably flexed, her upper body inclines slightly forward over the near table corner to balance. One paw supports her on the near gold armrest, the other gathers the red velvet just above her knee or lightly rests against the table edge. A visible sliver of purple seat below the fabric shows she is still lowering; weight transferring into the chair, not fully resting yet, not standing beside it. Head and ears are at a height between the two reference poses with a modest chin dip. Her upper arm and the chair rail remain visibly separate. Keep the chair directly under her hips, gold table rim immediately in front of her; no aisle invented between table and chair. The fat wolf remains in place just beyond her seat, king and other wolves still standing; loose paper on leopard's side. Same 3D physically groomed fur/velvet, tiny original deep-red ruby and thin collar as identity ref IMAGE 3. Warm gold and amethyst daylight and crisp seat leather as the other frames. No added animals, words or extra empty chairs. One widescreen film still; target 3840x2160."
+    },
+    "B": {
+      "task": "exec-104b4f89-22dd-4cf4-b05a-5b0cfcf10eb9",
+      "channel": "内置 image_gen",
+      "image": "原生图/012-坐定.png",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "aaeeb46c9f960e0eb811b4800324952079ba3863ea72d7c6a4b41c18aa7fe5ca",
+      "references": [
+        {
+          "file": "附图/010-右近原座.png",
+          "purpose": "010右近席原位和固定机位",
+          "sha256": "c7ac3b984c5aeaa8dcd5698ac4f15c9d0ebc642d6eb3ebcb7ef6a07928753277"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "purpose": "古格面部、毛发、细颈饰和小红宝石",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/3d-turnaround.png",
+          "purpose": "古格衣裙、尾巴及全身比例",
+          "sha256": "9885eff0502dc29f6bd60f39721eb2a86a4da1d778aa3e0492c775b5c3a0918f"
+        },
+        {
+          "file": "../../../010-五狼起立迎客.png",
+          "purpose": "010全景光线、座次和角色站位",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        }
+      ],
+      "prompt": "Make ONE 16:9 still from this film. This is a tightly constrained photographic INPAINT of IMAGE 1, an exact crop from shot 010 already containing the only correct empty armchair. Use image 1 itself as a LOCKED PIXEL BACKPLATE. Keep the original lens, all furniture, table, chair and the standing wolves at the same scale and XY; you may overlap them with the added character. Preserve even cut-off figures at the edges. Critical spatial requirement: the far-right gold armchair WITH THE PURPLE SEAT in the LOWER RIGHT CORNER of IMAGE 1 is the reserved seventh seat, directly at the near-right rounded corner of the long table, immediately in front of the heavyset wolf with red pocket square. The tip of the table is x71% y77%; left chair arm x73% and seat cushion center x82%, y89%. These existing shapes are immovable reference marks. The chair belongs WITH the table and MUST REMAIN at its original position and angle, within a paw-width of the table's gold rim. Retain its EXACT cushion, both armrails, backrest and gold legs, size, orientation. Do not pull it away from the table, do not set a separate chair at the window and do not move the table. Keep the paper proposal at lower left. Do not remove or move the wolf king, the slim blue-tied wolf or heavy wolf; small real occlusions by foreground vixen are appropriate. Add only ONE character: Guge, an elegant mature anthropomorphic red fox as the actual approved character in IMAGE 2 (adult narrow fox face, wrists, pale cream muzzle, amber eyes, copper wavy hair, fine gold choker and small oval deep-red ruby at its original scale). IMAGE 3 is exact full-body outfit: embroidered wine-red velvet, small dark shoes, one orange tail with a cream tip. Match the precise material sharpness, fur finish, light on the silver wolves, restrained gold and amethyst colour of the locked background; realistic weight, fur, jacket weave and gold stitch. Her eyes face left into the meeting. Image 4 is only a reminder of the full room context for the seventh place; stay on image 1's framing. No camera motion, captions or panel strips. Target 3840x2160. Final seated pose: INSERT Guge directly INTO THIS VERY SAME existing near-right armchair. The rear purple chairback is BEHIND her upper back and the intact gold armrails enclose her at hip level; her lap covers the ORIGINAL cushion at x82%, y88%. Her near-side forearm can rest on the gold armrail, her other paw rests naturally ON the adjacent purple table just inside its gold edge at x69–70%, y76%; BOTH these contact points should be visible at once. Torso in side three-quarter view facing inward to screen LEFT at the king, ears and both eyes seen in profile/three-quarter view, calm mature expression, closed lips. Seated comfortably, her shoulders drop below the heavy standing wolf's shoulders. Tail down outside the near chair leg, no intersection. Keep original chair feet, backrest rim, left table corner and neighbor wolf's position. No separate free-floating chair near the window, no foreground empty chair in front of her or beside her. This original seventh seat is occupied in the final image. Do not replace any wolf with the fox. Head rests visibly in front of its matching chairback, she is close enough to touch the table with a bent elbow."
+    },
+    "DA": {
+      "task": "exec-b1cc9680-c2cd-48d1-b932-9045522954be",
+      "channel": "内置 image_gen",
+      "image": "原生图/011-头颈细节.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "e51c31438bee65be66801ef9ef40e9acaa3dede08ead708e159a7f32ecac09de",
+      "references": [
+        {
+          "file": "附图/A-头颈位置.png",
+          "purpose": "本帧原位头颈裁片和姿势",
+          "sha256": "49e667d9bb9d700253140168f759451290442e8bf1a273aebbe631193b1debe7"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "purpose": "古格毛发、眼睛及配饰材质",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "prompt": "Render a square VFX high detail tile for a 4K production shot. Image 1 is the exact crop, existing anatomy, muzzle tip, ears, eye and ruby coordinates that must register to all four borders of that tile. Image 2 is the authoritative mature red fox identity, physical fur grooming, amber eyes, cheek whiskers, hair waves, and small refined jewelry. Bring the material focus and hair-by-hair detail of image 2 into the side view of image 1, keeping the exact pose, proportions, apparent ruby and collar size, expression, tiny specular highlight, 3D side-lit daylight, dark burgundy velvet, precise flame embroidery and room exposure. Her neck is upright and her muzzle points to screen left; the right-hand pose on the back edge stays exactly as cropped. Preserve the true spatial relation to any grey wolf, chair or bay present at the edges of image 1. No zoom, reframing, extra jewelry, subtitles, panels or effects. One optically crisp, high-sample square spatial detail plate for precise compositing."
+    },
+    "DM": {
+      "task": "exec-ac913ae4-254f-4342-a22b-f2ba62d9acf5",
+      "channel": "内置 image_gen",
+      "image": "原生图/过渡-头颈细节.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "243aa1aa665ade3d42e16ec27fe76ea8eb6c2ed19ab4f4fa13a05b2643445628",
+      "references": [
+        {
+          "file": "附图/M-头颈位置.png",
+          "purpose": "本帧原位头颈裁片和姿势",
+          "sha256": "747459790fe5eb2dc25b810a02679f52504cfeddec2c144eb4ddbc7cd56c27bf"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "purpose": "古格毛发、眼睛及配饰材质",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "prompt": "Render a square VFX high detail tile for a 4K production shot. Image 1 is the exact crop, existing anatomy, muzzle tip, ears, eye and ruby coordinates that must register to all four borders of that tile. Image 2 is the authoritative mature red fox identity, physical fur grooming, amber eyes, cheek whiskers, hair waves, and small refined jewelry. Bring the material focus and hair-by-hair detail of image 2 into the side view of image 1, keeping the exact pose, proportions, apparent ruby and collar size, expression, tiny specular highlight, 3D side-lit daylight, dark burgundy velvet, precise flame embroidery and room exposure. Maintain the precise inclined head angle, eyelids looking down and left, both ears pointing back with the bent torso; keep loose copper waves flowing in the direction shown. Preserve the true spatial relation to any grey wolf, chair or bay present at the edges of image 1. No zoom, reframing, extra jewelry, subtitles, panels or effects. One optically crisp, high-sample square spatial detail plate for precise compositing."
+    },
+    "DB": {
+      "task": "exec-888733a4-bf2c-4fb4-ab7a-f954fede92d2",
+      "channel": "内置 image_gen",
+      "image": "原生图/012-头颈细节.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "7cc04da22a5ad7fda3b4f6d16235d47d8d6ea89f5b4fbf35e675daa93eb0c9fb",
+      "references": [
+        {
+          "file": "附图/B-头颈位置.png",
+          "purpose": "本帧原位头颈裁片和姿势",
+          "sha256": "4ba3e16676fa02b456670dd006dd2ed1b90d9d08d15b0f2222eff76c28afb2fd"
+        },
+        {
+          "file": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "purpose": "古格毛发、眼睛及配饰材质",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "prompt": "Render a square VFX high detail tile for a 4K production shot. Image 1 is the exact crop, existing anatomy, muzzle tip, ears, eye and ruby coordinates that must register to all four borders of that tile. Image 2 is the authoritative mature red fox identity, physical fur grooming, amber eyes, cheek whiskers, hair waves, and small refined jewelry. Bring the material focus and hair-by-hair detail of image 2 into the side view of image 1, keeping the exact pose, proportions, apparent ruby and collar size, expression, tiny specular highlight, 3D side-lit daylight, dark burgundy velvet, precise flame embroidery and room exposure. Preserve the seated posture in profile facing LEFT, closed lips and eye line raised to the standing king. Preserve the true spatial relation to any grey wolf, chair or bay present at the edges of image 1. No zoom, reframing, extra jewelry, subtitles, panels or effects. One optically crisp, high-sample square spatial detail plate for precise compositing."
+    }
+  },
+  "frames": {
+    "A": {
+      "file": "../../../011-古格扶住椅背.png",
+      "sha256": "d0329db16ec1125f462aa3feee00f41bcb7a83cc29f700adf0d62e2769208af4",
+      "size": [
+        3840,
+        2160
+      ],
+      "poseTask": "A",
+      "detailTask": "DA",
+      "detailCrop_whxy": [
+        432,
+        432,
+        1216,
+        77
+      ]
+    },
+    "M": {
+      "file": "../../../动作参考/古格转身屈膝入座.png",
+      "sha256": "eed4380fdf33bebf43e39b7390df0b66a3c180638ce62291ef947a503f31a900",
+      "size": [
+        3840,
+        2160
+      ],
+      "poseTask": "M",
+      "detailTask": "DM",
+      "detailCrop_whxy": [
+        480,
+        480,
+        1000,
+        217
+      ]
+    },
+    "B": {
+      "file": "../../../../003-财富效应/012-古格右近席坐定.png",
+      "sha256": "f02c67e54f9f024c00d16ef10641b249443996f3af0949b495450f97e27e6399",
+      "size": [
+        3840,
+        2160
+      ],
+      "poseTask": "B",
+      "detailTask": "DB",
+      "detailCrop_whxy": [
+        432,
+        432,
+        1220,
+        241
+      ]
+    }
+  }
+}

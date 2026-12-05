@@ -1,0 +1,171 @@
+{
+  "阶段": [
+    {
+      "阶段": "坐姿全景底稿",
+      "渠道": "内置 image_gen",
+      "提示词": "Single locked-camera cinematic 3D film still, widescreen 16:9, target 3840×2160. Create the SEATED earlier animation keyframe paired exactly with IMAGE 1, which is the final approved standing frame. Treat Image 1 as a literal locked photographic background plate and an absolute colour/lighting/material/character reference. Inpaint the five standing wolves to show the SAME five wolves sitting correctly in their own already-existing seats a few seconds earlier. Keep in pixel registration with image 1: fixed camera, lens, horizon, gold chandelier and gems, 8-point star and orbital inlay, right blue-day bay and its arches, left glowing stock graph with flat high terminal segment, blank floor shadows, ceiling, carpet, tabletop edge and gold table feet, the empty near-right chair, and seated near-left leopard. Preserve its exact tone mapping, white balance and color palette: nuanced softer honey-gold metal, deep subdued amethyst stone with restrained magenta, realistic silver fur, charcoal worsted suits, daylight bounced from windows. Keep the same material grain, light direction, raytraced reflections and deep focus. Do NOT inherit the hotter brighter orange metal, purple tint in shadows, frontal skin/fur smoothing or wider lens of Image 2. Do not make it glossy cartoon or add bloom.\nOnly for seated staging and identities, consult IMAGE 2: exactly six adult animals ALL fully seated, seven seats, one empty near right. Left from front to back: original relaxed spotted leopard sitting cross-legged, one paw at chin, unchanged from IMAGE 1; slim grey spectacled Huatai wolf in charcoal with red tie, then broad scarred Zhongxin wolf with discreet red pin. Far head of table: same crowned silver-maned wolf king SEATED deep in his own throne, paws relaxed on the table, gaze angled toward leopard to begin his worried question. Right from back to front: lean navy-suited Yinhe blue-tie wolf, then heavyset Guotai wolf in a charcoal pinstripe suit with burgundy tie and pocket square, then empty chair beside camera for absent fox. The four junior wolves sit naturally in strictly those places, at table height with forearms on table, gaze inward or in direction of the screen as in Image 2. Eyes, muzzle, outfits and lapel pins of EACH wolf match IMAGE 1. Preserve original believable adult proportions. When sitting, the wolf king's face must drop by a seated torso height below standing eye level and his hips rest on the original head chair. The long polished table is already set with its small closed folders. There is NO loose cream proposal sheet yet at this earlier point in the script; restore the uninterrupted purple table surface in that spot and put the near-left closed dark folio as in the seated image. Keep the empty foreground right chair entirely unoccupied. Maximum native face/fur detail, individual grouped fur strands and clear warm eye reflections. No lettering, captions, watermarks, comparison panels or other characters. Deliver only the single earlier seated shot, without drawing either reference as an inset.",
+      "附图顺序": [
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "核对文件": "../../../../002-质疑与古格入场/010-五狼起立迎客.png",
+          "用途": "机位、人物身份、布景、日光与材质的唯一匹配基准",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/001-高位横盘与新的题材/002-第二轮会议全景.png",
+          "核对文件": "../../2026-12-06-v001/002-第二轮会议全景.png",
+          "用途": "六人座次、角色表演、空席和提案前桌面状态",
+          "sha256": "9af5baab81bbf2a1d177a5e69ec3d14220265f757276cb8436b51ef5fc1f3fbd"
+        }
+      ],
+      "原生图": "坐姿全景底稿.png",
+      "原生尺寸": [
+        1672,
+        941
+      ],
+      "任务": "exec-4912dcbd-e2c9-42d4-a925-0113a8e3fe43",
+      "sha256": "59d8c7a64140ed9b731b12f2ac50a5c8a9e97e3428a601c7923d39aaed79458f"
+    },
+    {
+      "阶段": "左侧华泰与中信",
+      "渠道": "内置 image_gen",
+      "提示词": "High-fidelity production VFX detail tile matching two adjacent animation keyframes. IMAGE 1 is the seated pose and exact crop. Keep the camera, scale, framing and screen coordinates of all contours, faces, ears, clothes, props, chair and hands precisely fixed to image 1, including the unremarkable background. IMAGE 2 is the definitive on-set character model, rendered colours, nuanced physically groomed fur, clothing textures, identities and details at the next standing beat. Re-render the seated characters in image 1 with that exact image 2 realistic film illumination, physical silver fur, natural black noses with fine pores, amber eyes and nonuniform whiskers, restrain purple spill, gold is understated. Natural quiet forepaws with fingertips on tabletop. Do not turn their heads toward the lens. Resolve realistic short and long fur hairs, dark charcoal tailored wool with thread and facial anatomy, achieve the optical clarity of reference 2. This is a registered detail plate for a 4K master. Nothing may be zoomed, recentered, stretched, split into panels or annotated. No golden light bloom, no graphic cartoon lines, no plastic fur. Output a 3:2 landscape still. Left Huatai is slim, wears thin round gold glasses and has clean grey and cream cheeks with ZERO red scar or marking on either cheek. Only RIGHT Zhongxin is broad-shouldered and has the distinctive red facial scar along the cheek and a very small red-and-white pin taken exactly from reference 2. Their poses are seated facing inward as in image 1.",
+      "附图顺序": [
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/002-对齐010/left-坐姿.png",
+          "核对文件": "附图/left-坐姿.png",
+          "用途": "坐姿局部，锁定姿态、视线及画面位置",
+          "sha256": "8f2dec8ca1f199d9a45c1815f613673fa77765aa9206e0c114a56d37ad6105d0"
+        },
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/002-对齐010/left-010.png",
+          "核对文件": "附图/left-010.png",
+          "用途": "010原尺寸局部，锁定人物毛发、面部特征和衣饰",
+          "sha256": "6987678a09e848f8b3fa80feb63fb839d29b6960696f1a658504ca7d2a1cfcb7"
+        }
+      ],
+      "原生图": "左侧华泰与中信.png",
+      "原生尺寸": [
+        1536,
+        1024
+      ],
+      "任务": "exec-90cdf423-8957-4a10-936d-7d0d5b820d61",
+      "sha256": "78d0a3ded777e1ea16d82229d91c267a3c5f2234a022f4e7ef8046be1bc41764",
+      "裁片宽高及左上角": {
+        "坐姿": [
+          480,
+          320,
+          275,
+          263
+        ],
+        "010": [
+          912,
+          608,
+          706,
+          330
+        ]
+      }
+    },
+    {
+      "阶段": "主位狼王",
+      "渠道": "内置 image_gen",
+      "提示词": "High-fidelity production VFX detail tile matching two adjacent animation keyframes. IMAGE 1 is the seated pose and exact crop. Keep the camera, scale, framing and screen coordinates of all contours, faces, ears, clothes, props, chair and hands precisely fixed to image 1, including the unremarkable background. IMAGE 2 is the definitive on-set character model, rendered colours, nuanced physically groomed fur, clothing textures, identities and details at the next standing beat. Re-render the seated characters in image 1 with that exact image 2 realistic film illumination, physical silver fur, natural black noses with fine pores, amber eyes and nonuniform whiskers, restrain purple spill, gold is understated. Natural quiet forepaws with fingertips on tabletop. Do not turn their heads toward the lens. Resolve realistic short and long fur hairs, dark charcoal tailored wool with thread and facial anatomy, achieve the optical clarity of reference 2. This is a registered detail plate for a 4K master. Nothing may be zoomed, recentered, stretched, split into panels or annotated. No golden light bloom, no graphic cartoon lines, no plastic fur. Output one square 1:1 tile. The only subject is the regal seated wolf king from image 2, unscarred muzzle, ruby crown, long natural silver mane, black-gold jacket, burgundy patterned waistcoat. As in image 1 his head, eyes and muzzle turn subtly toward screen left to address the leopard and his paws rest together on the table.",
+      "附图顺序": [
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/002-对齐010/king-坐姿.png",
+          "核对文件": "附图/king-坐姿.png",
+          "用途": "坐姿局部，锁定姿态、视线及画面位置",
+          "sha256": "9a986e73e532376e708293185fca0ecc5731515696541e37c284add84d0adeb4"
+        },
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/002-对齐010/king-010.png",
+          "核对文件": "附图/king-010.png",
+          "用途": "010原尺寸局部，锁定人物毛发、面部特征和衣饰",
+          "sha256": "155a98408ecc012ff89640813acdd21d2d776084943342a2a85075ba19079788"
+        }
+      ],
+      "原生图": "主位狼王.png",
+      "原生尺寸": [
+        1254,
+        1254
+      ],
+      "任务": "exec-fb8eefab-d9f6-44c0-aa3f-e55bc037043b",
+      "sha256": "d85c8f214fb6b03a9bd81f6bd53f61c1906e4d6b15fa83b8309ccb3beccd712b",
+      "裁片宽高及左上角": {
+        "坐姿": [
+          320,
+          320,
+          686,
+          266
+        ],
+        "010": [
+          680,
+          680,
+          1650,
+          342
+        ]
+      }
+    },
+    {
+      "阶段": "右侧银河与国泰海通",
+      "渠道": "内置 image_gen",
+      "提示词": "High-fidelity production VFX detail tile matching two adjacent animation keyframes. IMAGE 1 is the seated pose and exact crop. Keep the camera, scale, framing and screen coordinates of all contours, faces, ears, clothes, props, chair and hands precisely fixed to image 1, including the unremarkable background. IMAGE 2 is the definitive on-set character model, rendered colours, nuanced physically groomed fur, clothing textures, identities and details at the next standing beat. Re-render the seated characters in image 1 with that exact image 2 realistic film illumination, physical silver fur, natural black noses with fine pores, amber eyes and nonuniform whiskers, restrain purple spill, gold is understated. Natural quiet forepaws with fingertips on tabletop. Do not turn their heads toward the lens. Resolve realistic short and long fur hairs, dark charcoal tailored wool with thread and facial anatomy, achieve the optical clarity of reference 2. This is a registered detail plate for a 4K master. Nothing may be zoomed, recentered, stretched, split into panels or annotated. No golden light bloom, no graphic cartoon lines, no plastic fur. Output a 3:2 landscape still. Left is the lean narrow snouted navy-suited wolf with blue tie and small orbit-star pin. Right is the large jowled wolf with the distinctly blue-and-white silver small sail badge, burgundy pocket square and red tie. Keep their heads inclined inward to screen left and both remain seated, large jacket draping over the heavy belly.",
+      "附图顺序": [
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/002-对齐010/right-坐姿.png",
+          "核对文件": "附图/right-坐姿.png",
+          "用途": "坐姿局部，锁定姿态、视线及画面位置",
+          "sha256": "e6944ba216e12f9b24f5d8c435fc18c9f55e1bfca7cc174651d9f7722f3dc843"
+        },
+        {
+          "输入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/002-对齐010/right-010.png",
+          "核对文件": "附图/right-010.png",
+          "用途": "010原尺寸局部，锁定人物毛发、面部特征和衣饰",
+          "sha256": "cc94be97edc4b68e9b628702464ae0c409cdb831062a82543580c33bb920abbc"
+        }
+      ],
+      "原生图": "右侧银河与国泰海通.png",
+      "原生尺寸": [
+        1536,
+        1024
+      ],
+      "任务": "exec-dff36e0d-8ce6-4f81-8dcc-bc6ac14ad3fc",
+      "sha256": "c11fc7210e158c85d470dc23db4155beec6cbb2bf76031d5b29f14211012b7c6",
+      "裁片宽高及左上角": {
+        "坐姿": [
+          540,
+          360,
+          954,
+          254
+        ],
+        "010": [
+          1134,
+          756,
+          2305,
+          330
+        ]
+      }
+    }
+  ],
+  "后处理": "全景底稿中心取 1664×936（左4、上2），经 Apple VideoToolbox 4倍超分后采样到3840×2160。用三张局部细节图补绘五只狼的头脸和衣领，以010原始4K像素保留吊灯、西墙行情屏、窗景、豹拉、近端桌沿和空椅。两份交付仅在豹拉面前的纸面区域采用不同状态。",
+  "合成": "node 配准合成.mjs <010原图> <坐姿底稿超分图> <左侧细节> <狼王细节> <右侧细节> <输出路径> [方案在桌]",
+  "输出": [
+    {
+      "路径": "../../../002-第二轮会议全景.png",
+      "尺寸": [
+        3840,
+        2160
+      ],
+      "sha256": "32a9e92845cb13768f076ec39dc5c4f49ffdbb68fc3ea8245341dbc7784c773e"
+    },
+    {
+      "路径": "../../../../002-质疑与古格入场/即梦上传/002-第二轮会议全景.png",
+      "尺寸": [
+        3840,
+        2160
+      ],
+      "sha256": "7ffe62d226471a828bfeed810dfe346b619f0d6f9a3d7bebb0b9f8f6c2a4ebe9"
+    }
+  ],
+  "核查": "两张成图均为六人全坐、一席空置。010原件校验值一致，已核验固定背景取样区相同、第二段方案所在区域逐像素一致。待用户审阅。"
+}

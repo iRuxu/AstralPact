@@ -1,0 +1,35 @@
+{
+  "对象": "../../../补拍/古格坐稳抬眼.png",
+  "状态": "已生成并核对，待用户审阅",
+  "渠道": "内置 image_gen",
+  "任务": "exec-2ebfe500-9ccb-405f-99b7-714629072f62",
+  "附图": [
+    {
+      "顺序": 1,
+      "文件": "../../../011-古格扶住椅背.png",
+      "用途": "单人扶椅前镜，锁定原座、方向、窗光、服装和颈饰比例。",
+      "sha256": "3838d9c5fcd04037d57c4d9f4518f5e1f90485cff1288038d74999f503aea302"
+    },
+    {
+      "顺序": 2,
+      "文件": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+      "用途": "角色面部、毛发、披肩和刺绣细节。",
+      "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+    }
+  ],
+  "透明背景": false,
+  "提示词": "Create a single new theatrical 3D CG dialogue pickup frame, a precise match cut forward in time from reference 1. 3840×2160 UHD 16:9 landscape. The ONLY character in the shot is Guge, the adult anthropomorphic red vixen pictured in both references. Image 1 is the preceding film frame and is authoritative for framing direction, subject identity, wardrobe fit, the restrained size of her fine antique-gold choker and SMALL dark red oval ruby, near-right window-side seat and daylight. Image 2 locks her elegant slightly elongated fox muzzle, amber eyes, white cheek and throat fur, copper wavy hair, burgundy velvet and raised gold embroidery. Retain the natural realistic fox face and expressive eyelids; high-fidelity fine groomed strands, controlled cinematic daylight and gold reflections.\nNOW she has finished sitting down in that exact purple upholstered gold-edged chair that she touched in image 1, at the purple polished conference table within easy reach. This is the instant of stillness just BEFORE she speaks. She is comfortably, unmistakably seated BETWEEN the arms: lower seated shoulder line, chairback immediately behind her torso, gold crest visible behind the shoulder, one elbow bent loosely with the paw at rest ON the armrest at her hip. Her other forearm is relaxed with fingertips lightly on the nearby glossy tabletop. Let the lower third show these contacts clearly, with the near table rim on screen left entering diagonally, enough of the bent forearm and lap to read seated posture. Do not show an empty chair next to her. Film from a slightly lowered seated eye-height medium shot, her head and torso on the right half, tail and shoes below the frame, ear tips complete with comfortable headroom. Her head turns subtly toward frame LEFT, amber eyes gently lifted to a taller OFFSCREEN standing interlocutor, mouth softly CLOSED at rest, calm self-assurance, absolutely no broad grin. Her upper eyelids and iris must look a few degrees UP and LEFT not down to the table or directly into camera. Same sunny blue bay, distant bridge and gold Gothic window arches on screen RIGHT; original amethyst wall and star detail on screen left, seat-side perspective consistent with image 1. Preserve physically plausible daylight and warm burgundy values. Tiny restrained specular point confined to ONE ruby facet. Only Guge. No onlookers, other bodies, reflections of people, loose paper in front of her, new props, magical light, flare, text, subtitle, labels, panels or typography. One camera exposure. Render with crisp microtexture and an immediately readable silhouette at movie close-up quality.",
+  "原生文件": "原生图.png",
+  "原生像素": [
+    1672,
+    941
+  ],
+  "原生散列": "898b51a09736fe8c03ea56b37abdcfd79a8f2111ddb8fdc9a4176038fc01e9ac",
+  "交付像素": [
+    3840,
+    2160
+  ],
+  "交付散列": "760e12e5e7b9e8468923bb20873d3d3ba959a65a05ed922ebc029cacb7b607a9",
+  "处理": "从原图(4,2)取1664×936，Apple VideoToolbox图像模式四倍超分到6656×3744，经Lanczos缩小到3840×2160，10位4:4:4亮度通道5×5、系数0.32轻锐化，RGB PNG。",
+  "核对": "单人，肩后贴紫色椅背，一爪搭扶手，一爪搭桌缘；闭口，眼神向画外左前方。全图和百分百眉眼局部已查。"
+}

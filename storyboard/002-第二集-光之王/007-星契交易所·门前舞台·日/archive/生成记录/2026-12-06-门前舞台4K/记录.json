@@ -1,0 +1,1044 @@
+{
+  "date": "2026-12-06",
+  "channel": "内置 image_gen 和 Apple VideoToolbox 图像超分",
+  "parameters": "生成端未公开模型版本、seed 与质量档位。仅单人素材请求透明背景。",
+  "postprocessing": {
+    "all": "1672×941 原图底部临时延边 3 像素至 1672×944，Apple VideoToolbox 图像超分 4 倍，移除补边后以 Lanczos 缩放全幅至 3840×2160。用原图的低频色彩校正超分结果（高斯 σ=1.6 输出像素）。",
+    "close": "002–005 用 Vision revision 1 稠密光流把放大的生成局部配准到原位，在主体范围内羽化合入高频差值（σ=4 个输出像素）。",
+    "wide": "001、006 另用原舞台裁片和已采用的舞台资产生成无人底片，对原表演者遮挡区域作配准融合。每位新演员取自独立的资产库图生图原生输出，去除透明边后等比缩放，按原镜站位合成，脚底添加接触阴影。为衔接原分镜，006 的青丘单人素材作水平翻转，使挥手在画面右侧。两张三人同绘稿均未使用。"
+  },
+  "generated": [
+    {
+      "keyframe": "001-交易所门前明星登台.png",
+      "id": "001-台上三人",
+      "role": "原位细节补绘",
+      "status": "用户指出人物面容或比例不符，未进入现行关键帧",
+      "included": false,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate. Image 3 is the character material reference for Youzi, green-clad veiled presenter; the pose, face angle and light must follow image 1. Image 4 is the character material reference for Qingqiu, white fox celebrity; the pose, face angle and light must follow image 1. Image 5 is the character material reference for Guge, red fox speaker; the pose, face angle and light must follow image 1. Lock the full figures, relative heights, spacing and facial angles of the three performers from the stage shot. Left Youzi, center Qingqiu, right Guge. Exactly keep each dress and hand gesture, the framed diamond-ring picture and the gold star. Restore eyes, fine hair, pearls, diamond, fur, velvet and gold thread to suit the wide shot. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/001-台上三人.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "dd8fce3e09260f4ae4c72a640f438fd446220410b91f60c165abafc105a8bd73"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "path": "assets/characters/02-资本猎手/悠姿/portraits/02-面纱四分之三近景.png",
+          "role": "悠姿面纱四分之三近景，提供表面材质",
+          "sha256": "46aca9613dcac45c4cb93d908455251c12fbaf0db6f9aa668c916eb1377dd295"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/狐仙/portraits/01-青丘侧颜.png",
+          "role": "青丘侧颜，提供脸部、毛发与首饰材质",
+          "sha256": "7892fb1c88913ac7a2ce273b4ee3d010d78dddf200667df43a7564dd30958d71"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "role": "古格正面角色图，提供赤狐的面部与材质",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "sourceRect": [
+        1070,
+        425,
+        558,
+        372
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/001-交易所门前明星登台.png",
+      "returned": "exec-f652fe79-10f2-46b1-8ffe-e4536c07a71d.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/001-台上三人.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "928dc6e7dd54011173567563b006d4d41c81b00300dc54ba62af1956b121e5d8"
+    },
+    {
+      "keyframe": "002-青丘举手钻戒闪光.png",
+      "id": "002-青丘与钻戒",
+      "role": "原位细节补绘",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate. Image 3 is the character material reference for Qingqiu, white fox celebrity; the pose, face angle and light must follow image 1. Keep the delicate white fox face in three-quarter view, exact smile, upright ears, lavender coiffure, crown, fringe of pearls, raised hand and ring on the same finger. Resolve natural short white fur, the clean catchlights of the amber eyes, strands of hair, pearl lustre, and individual clear facets without enlarging or redesigning the ring. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/002-青丘与钻戒.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "24ae380cbbbbdfaa0017a121b93c0126359ab7a34ef63981c20e844136eee120"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/狐仙/portraits/01-青丘侧颜.png",
+          "role": "青丘侧颜，提供脸部、毛发与首饰材质",
+          "sha256": "7892fb1c88913ac7a2ce273b4ee3d010d78dddf200667df43a7564dd30958d71"
+        }
+      ],
+      "sourceRect": [
+        369,
+        7,
+        798,
+        532
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/002-青丘举手钻戒闪光.png",
+      "returned": "exec-de5b0d88-0f9e-4806-8fe0-368d71561921.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/002-青丘与钻戒.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "93ed793ad6806f61206132ece5911bdc265b49186d9fb81e65f18ac0c5bb6151"
+    },
+    {
+      "keyframe": "003-悠姿展示五十万宣传.png",
+      "id": "003-悠姿与面纱",
+      "role": "原位细节补绘",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate. Image 3 is the character material reference for Youzi, green-clad veiled presenter; the pose, face angle and light must follow image 1. Exact masked presenter on the left of the sign. Keep her original face, scale, gaze, emerald coiffure, snake pin, sheer dark face veil, arm angle and partial poster edge. Restore gold slit eyes and fine eyelash, mesh weave, hair and green scales. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/003-悠姿与面纱.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "bcdb3d93af57b617336c9d935263a6e2cc00ea6e9dbe23de29691249681654eb"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "path": "assets/characters/02-资本猎手/悠姿/portraits/02-面纱四分之三近景.png",
+          "role": "悠姿面纱四分之三近景，提供表面材质",
+          "sha256": "46aca9613dcac45c4cb93d908455251c12fbaf0db6f9aa668c916eb1377dd295"
+        }
+      ],
+      "sourceRect": [
+        310,
+        0,
+        690,
+        460
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/003-悠姿展示五十万宣传.png",
+      "returned": "exec-6d9551b5-97de-4e04-818b-a7b8b69f0038.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/003-悠姿与面纱.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "efbea21e2230ef5c9b8ca2b2614b1ac577f2c496f44ea795068b7dc226078417"
+    },
+    {
+      "keyframe": "003-悠姿展示五十万宣传.png",
+      "id": "003-牌中青丘肖像",
+      "role": "原位细节补绘",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate. Image 3 is the character material reference for Qingqiu, white fox celebrity; the pose, face angle and light must follow image 1. This is the cropped artwork on the physical publicity board. Preserve the photo of Qingqiu looking left, SAME raised hand by her face, furry profile, ornaments, pale golden fur and embroidered violet silk. Keep the gold frame at the same crop. Do not add type or extend the picture. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/003-牌中青丘肖像.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "8b25ceb0574882755ea346a8d40eb48387d08af3bd75c489da6ba2ffb42bad97"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/狐仙/portraits/01-青丘侧颜.png",
+          "role": "青丘侧颜，提供脸部、毛发与首饰材质",
+          "sha256": "7892fb1c88913ac7a2ce273b4ee3d010d78dddf200667df43a7564dd30958d71"
+        }
+      ],
+      "sourceRect": [
+        860,
+        52,
+        444,
+        296
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/003-悠姿展示五十万宣传.png",
+      "returned": "exec-5bd11ee5-85e6-4419-a02b-e4235da3a465.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/003-牌中青丘肖像.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "ec09cf6bc7d6e1951b57651d4550f5943cb796d6d183f7595335703f2248609f"
+    },
+    {
+      "keyframe": "004-鹿水獭仓鼠仰望.png",
+      "id": "004-鹿与水獭",
+      "role": "原位细节补绘",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate.  Exact two foreground animal spectators, deer looking up and otter looking up, original facial proportions, gaze, whiskers, brow, pose, card fragments and crowd spacing. Reconstruct strands of deer and otter fur, iris textures, and individual whiskers in the existing direction. Keep the source depth of field. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/004-鹿与水獭.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "1f33a48eb4f225ac859cb9e8a62d2ae972363d6aa942d37e39a94fe60fde0ae7"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        }
+      ],
+      "sourceRect": [
+        60,
+        20,
+        900,
+        600
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/004-鹿水獭仓鼠仰望.png",
+      "returned": "exec-8dc361e2-9460-467e-843f-11b560c80233.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/004-鹿与水獭.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "4e975adeae56d1a61b67b5a530b1f638518ed6e1edef3fc350b4136b9074723b"
+    },
+    {
+      "keyframe": "004-鹿水獭仓鼠仰望.png",
+      "id": "004-仓鼠与星契",
+      "role": "原位细节补绘",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate.  Match the foreground hamster expression, whiskers, paws and sleeve, nearby otter paws and small star card, retaining their exact shape, angle and existing eight-point star artwork. Restore fine close-up fur, wool and delicate engraved edges, retain focus falloff. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/004-仓鼠与星契.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "bdea7f865e774248a7881f71c6d12226eb16adb0e0e0bacfb09cb478fa351929"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        }
+      ],
+      "sourceRect": [
+        820,
+        265,
+        720,
+        480
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/004-鹿水獭仓鼠仰望.png",
+      "returned": "exec-e2edb63d-a714-45d5-b938-b5501dc68433.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/004-仓鼠与星契.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "793f66e42da4298f3fbdab64a7aa41bd11d0374b0347003ba79fb41ec31a3b7c"
+    },
+    {
+      "keyframe": "005-古格号召站在光里.png",
+      "id": "005-古格与话筒",
+      "role": "原位细节补绘",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate. Image 3 is the character material reference for Guge, red fox speaker; the pose, face angle and light must follow image 1. Match the red fox speaker exactly: both ears, her open speaking mouth, visible teeth, amber eyes, copper-red flowing hair, microphone and the small oval necklace. Keep the existing expression, jaw angle, gaze and dress. Restore copper guard hairs, eye catchlights, velvet pile, microphone grille structure and gold thread. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/005-古格与话筒.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "f84e5af0389a4fbce03092399eb31b5b30ea029119e02d715d48cdc6b7f9d1a7"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "role": "古格正面角色图，提供赤狐的面部与材质",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "sourceRect": [
+        729,
+        0,
+        810,
+        540
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/005-古格号召站在光里.png",
+      "returned": "exec-e10058a7-1caf-4cf3-adbe-491f15bebf57.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/005-古格与话筒.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "15fb0c9a039e1e357909b046c67aff245745e0a5b63351026fa3649285549abf"
+    },
+    {
+      "keyframe": "006-光束扫向欢呼人群.png",
+      "id": "006-舞台谢幕",
+      "role": "原位细节补绘",
+      "status": "用户指出人物面容或比例不符，未进入现行关键帧",
+      "included": false,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Create ONE precision-registered 3:2 landscape high-resolution VFX detail plate for a 4K CG feature-film still. IMAGE 1 is a crop of the existing keyframe, the absolute authority for content and geometry. Re-render its fine material detail keeping the camera, crop boundaries, scale, position of every feature, colour, daylight, light direction, and expression locked. IMAGE 2 is a technical optical-definition reference ONLY: match the clean resolving power of its eyes, fur, textiles and architectural detail at 100 percent. Do not bring its subjects, indoor lighting or room into this plate. Image 3 is the character material reference for Youzi, green-clad veiled presenter; the pose, face angle and light must follow image 1. Image 4 is the character material reference for Qingqiu, white fox celebrity; the pose, face angle and light must follow image 1. Image 5 is the character material reference for Guge, red fox speaker; the pose, face angle and light must follow image 1. Exact three performers and their original action on the stage in the closing wide shot: green-clad veiled presenter left, pale fox celebrity center waving, red fox on the right addressing the crowd. Match all poses, faces, distance, heights and garment folds. Keep the framed portrait of Qingqiu as is. Restore facial detail, cuffs, fur and fibres of the stage costumes. No new design, moved features, new companions, new text, signage, framing, borders, extra limbs, spurious sharpening haloes or coarse noise. Only return the enhanced exact crop from image 1.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/006-舞台谢幕.png",
+          "role": "修订前分镜原位裁片，限定本镜布局及表演",
+          "sha256": "f4797b10e2d7509b088fdc6fbcafa7cd0ef9562bb02ab568cf0e820b5d46c284"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "用户指定的《五狼起立迎客》，仅参考成图的光学清晰度和材质分辨率",
+          "sha256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        },
+        {
+          "path": "assets/characters/02-资本猎手/悠姿/portraits/02-面纱四分之三近景.png",
+          "role": "悠姿面纱四分之三近景，提供表面材质",
+          "sha256": "46aca9613dcac45c4cb93d908455251c12fbaf0db6f9aa668c916eb1377dd295"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/狐仙/portraits/01-青丘侧颜.png",
+          "role": "青丘侧颜，提供脸部、毛发与首饰材质",
+          "sha256": "7892fb1c88913ac7a2ce273b4ee3d010d78dddf200667df43a7564dd30958d71"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "role": "古格正面角色图，提供赤狐的面部与材质",
+          "sha256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "sourceRect": [
+        972,
+        195,
+        636,
+        424
+      ],
+      "sourceBefore": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/006-光束扫向欢呼人群.png",
+      "returned": "exec-ab5499d9-eb50-407a-9684-3f91b624ce5e.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/006-舞台谢幕.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "6e7155f2f33ef533f69adf2102263eea2a65bc666f79454823dc0dee60b2a365"
+    },
+    {
+      "keyframe": "001-交易所门前明星登台.png",
+      "id": "001-悠姿单人",
+      "role": "按角色库独立生成全身",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": true,
+      "prompt": "Edit IMAGE 1, the studio character master. Create ONE full-length single-actor movie VFX character cutout of exactly this adult character. For facial structure, IMAGE 2 is a direct face crop from the project character library. Preserve eye geometry, the distance between eyes, snout and chin shape, skull and ear heights, jaw width, forehead features, exact head width, neck length, shoulder width, torso, forearm and leg length, costume tailoring. The vertical proportions and head-to-body scale must exactly match IMAGE 1. Treat this as a small pose and lighting edit to an existing 3D asset. Maintain the naturally elongated adult proportions. Do not redesign or make a caricature, do not enlarge eyes or head, do not shorten the body. Youzi, adult woman with gold slit eyes, NO animal muzzle, distinctive snake glyph on her forehead, dark green updo, gold snake hairpin. A clearly visible DARK SEMITRANSPARENT green-black fabric veil runs across the bridge of her nose and covers her entire lower face, mouth and chin, matching image 1. Preserve emerald shoulder scales and the actual long fitted emerald gown, long adult legs and delicate gold heels. Stand with weight shifted slightly, one hand resting on the hip and the other at the front of the waist. Her face turns very slightly toward camera-right, looking at the stage audience. Eye-level stage front camera, slight view from below, brilliant outdoor daytime. Warm sun from high camera-left, faint violet reflected light by lower hems, soft sky fill on the shadow side. Entire figure from head ornaments to feet and to the very end of the skirt, all fully inside portrait frame with margin. Output true transparent background; no floor, platform, stage, cast shadow, coloured backdrop, other characters, text, labels, comparison views or frames.",
+      "refs": [
+        {
+          "path": "assets/characters/02-资本猎手/悠姿/portraits/01-双腿面纱全身-探索v1.png",
+          "role": "角色库全身图，固定身形、头身关系及衣装",
+          "sha256": "fba5a1eeec9ac8fbb5b6ba85b338ec01748712e491a48fc421e14ce5d4645b86"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/悠姿-资产面部.png",
+          "role": "直接截取自角色库的脸部，固定眼型、下颌、口鼻或面纱",
+          "sha256": "de79abdd129bbc0ad30af1e9a4f93e4b2e4e2100aa9536a074cd2f1c77918075"
+        }
+      ],
+      "referenceSource": {
+        "body": "assets/characters/02-资本猎手/悠姿/portraits/01-双腿面纱全身-探索v1.png",
+        "bodyCrop": null,
+        "face": "assets/characters/02-资本猎手/悠姿/portraits/01-双腿面纱全身-探索v1.png",
+        "faceCrop": [
+          280,
+          0,
+          470,
+          420
+        ]
+      },
+      "returned": "exec-a5d91a7f-24b6-4477-a8ba-a0e296371082.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/001-悠姿单人.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "hasAlpha": true,
+      "sha256": "252d4b54407aaf0c03836372e957d2421507111d724cf60e30f9a54b45798438"
+    },
+    {
+      "keyframe": "001-交易所门前明星登台.png",
+      "id": "001-青丘单人",
+      "role": "按角色库独立生成全身",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": true,
+      "prompt": "Edit IMAGE 1, the studio character master. Create ONE full-length single-actor movie VFX character cutout of exactly this adult character. For facial structure, IMAGE 2 is a direct face crop from the project character library. Preserve eye geometry, the distance between eyes, snout and chin shape, skull and ear heights, jaw width, forehead features, exact head width, neck length, shoulder width, torso, forearm and leg length, costume tailoring. The vertical proportions and head-to-body scale must exactly match IMAGE 1. Treat this as a small pose and lighting edit to an existing 3D asset. Maintain the naturally elongated adult proportions. Do not redesign or make a caricature, do not enlarge eyes or head, do not shorten the body. Qingqiu, the very slender mature white gold fox celebrity from the asset. Her sharp tall ears, almond eyes, long narrow tapered fox muzzle and black nose must exactly match the character model; keep the Chinese lavender gold dress, tails, coiffure, jewellery and the large clear faceted solitaire ON the same finger in its mounting. Turn face into a camera-right THREE-QUARTER profile, smile softly with lips closed. Raise the ring hand delicately to shoulder height near the right of the frame in a greeting, other paw remains at her waist. Keep the diamond on its proper finger. Eye-level stage front camera, slight view from below, brilliant outdoor daytime. Warm sun from high camera-left, faint violet reflected light by lower hems, soft sky fill on the shadow side. Entire figure from head ornaments to feet and to the very end of the skirt, all fully inside portrait frame with margin. Output true transparent background; no floor, platform, stage, cast shadow, coloured backdrop, other characters, text, labels, comparison views or frames.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/青丘-全身资产正面.png",
+          "role": "角色库全身图，固定身形、头身关系及衣装",
+          "sha256": "59a87f38035ae4c1e8a31a66468b7fe44861b26354d9afc645db7a8b7a3c18d4"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/青丘-资产面部.png",
+          "role": "直接截取自角色库的脸部，固定眼型、下颌、口鼻或面纱",
+          "sha256": "fc0e98b05f7928870eaac152288a2ced0d48363e0b7ab29daef2581388cbb2a2"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/狐仙/portraits/01-青丘侧颜.png",
+          "role": "青丘侧颜特写，补充狐吻、盘发与首饰侧向结构",
+          "sha256": "7892fb1c88913ac7a2ce273b4ee3d010d78dddf200667df43a7564dd30958d71"
+        }
+      ],
+      "referenceSource": {
+        "body": "assets/characters/05-市场舆论/狐仙/3d-turnaround.png",
+        "bodyCrop": [
+          0,
+          0,
+          510,
+          1024
+        ],
+        "face": "assets/characters/05-市场舆论/狐仙/3d-turnaround.png",
+        "faceCrop": [
+          108,
+          0,
+          305,
+          260
+        ]
+      },
+      "returned": "exec-9fdba32a-7c45-459e-872c-90b63ff9538c.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/001-青丘单人.png",
+      "dimensions": [
+        885,
+        1777
+      ],
+      "hasAlpha": true,
+      "sha256": "6b76a776fd15f6808ab4ba425dc8105605bdbaae2abe92f713f09cb62fe4563a"
+    },
+    {
+      "keyframe": "001-交易所门前明星登台.png",
+      "id": "001-古格单人",
+      "role": "按角色库独立生成全身",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": true,
+      "prompt": "Edit IMAGE 1, the studio character master. Create ONE full-length single-actor movie VFX character cutout of exactly this adult character. For facial structure, IMAGE 2 is a direct face crop from the project character library. Preserve eye geometry, the distance between eyes, snout and chin shape, skull and ear heights, jaw width, forehead features, exact head width, neck length, shoulder width, torso, forearm and leg length, costume tailoring. The vertical proportions and head-to-body scale must exactly match IMAGE 1. Treat this as a small pose and lighting edit to an existing 3D asset. Maintain the naturally elongated adult proportions. Do not redesign or make a caricature, do not enlarge eyes or head, do not shorten the body. Guge, mature red fox with the exact angular long upper muzzle, amber gaze, cream lower muzzle, dark tear-line and specific copper-red mane and ears from image 2. Keep body ratio, the burgundy dress with a velvet shoulder mantle and the small oval ruby at its collar. Stand still facing the audience almost head-on. Both hands gather at lower chest height holding ONE black handheld microphone, not speaking. Eye-level stage front camera, slight view from below, brilliant outdoor daytime. Warm sun from high camera-left, faint violet reflected light by lower hems, soft sky fill on the shadow side. Entire figure from head ornaments to feet and to the very end of the skirt, all fully inside portrait frame with margin. Output true transparent background; no floor, platform, stage, cast shadow, coloured backdrop, other characters, text, labels, comparison views or frames.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/古格-全身资产正面.png",
+          "role": "角色库全身图，固定身形、头身关系及衣装",
+          "sha256": "cdce283dd8c8d005c749f997c5a6dfd9a681a5058ec26885821cb93ce62a59c9"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/古格-资产面部.png",
+          "role": "直接截取自角色库的脸部，固定眼型、下颌、口鼻或面纱",
+          "sha256": "93fc9bdf5ade2796bf97d56ade407955e0aeb4068e0362e82c7f84704b2287fa"
+        }
+      ],
+      "referenceSource": {
+        "body": "assets/characters/05-市场舆论/古格/3d-turnaround.png",
+        "bodyCrop": [
+          0,
+          0,
+          548,
+          1024
+        ],
+        "face": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+        "faceCrop": [
+          230,
+          0,
+          585,
+          567
+        ]
+      },
+      "returned": "exec-a866e01c-7649-41d7-a301-428c9f2d48f2.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/001-古格单人.png",
+      "dimensions": [
+        918,
+        1714
+      ],
+      "hasAlpha": true,
+      "sha256": "eab1e3dd81e829faf579539479ff5b616dd56228d2f4dd22275b425b176dc2fb"
+    },
+    {
+      "keyframe": "006-光束扫向欢呼人群.png",
+      "id": "006-悠姿单人",
+      "role": "按角色库独立生成全身",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": true,
+      "prompt": "Edit IMAGE 1, the studio character master. Create ONE full-length single-actor movie VFX character cutout of exactly this adult character. For facial structure, IMAGE 2 is a direct face crop from the project character library. Preserve eye geometry, the distance between eyes, snout and chin shape, skull and ear heights, jaw width, forehead features, exact head width, neck length, shoulder width, torso, forearm and leg length, costume tailoring. The vertical proportions and head-to-body scale must exactly match IMAGE 1. Treat this as a small pose and lighting edit to an existing 3D asset. Maintain the naturally elongated adult proportions. Do not redesign or make a caricature, do not enlarge eyes or head, do not shorten the body. Youzi, adult woman with gold slit eyes, NO animal muzzle, distinctive snake glyph on her forehead, dark green updo, gold snake hairpin. A clearly visible DARK SEMITRANSPARENT green-black fabric veil runs across the bridge of her nose and covers her entire lower face, mouth and chin, matching image 1. Preserve emerald shoulder scales and the actual long fitted emerald gown, long adult legs and delicate gold heels. Stand poised, one hand on hip, other arm relaxed down as in the master. Her head turns slightly toward the crowd in front. Eye-level stage front camera, slight view from below, brilliant outdoor daytime. Warm sun from high camera-left, faint violet reflected light by lower hems, soft sky fill on the shadow side. Entire figure from head ornaments to feet and to the very end of the skirt, all fully inside portrait frame with margin. Output true transparent background; no floor, platform, stage, cast shadow, coloured backdrop, other characters, text, labels, comparison views or frames.",
+      "refs": [
+        {
+          "path": "assets/characters/02-资本猎手/悠姿/portraits/01-双腿面纱全身-探索v1.png",
+          "role": "角色库全身图，固定身形、头身关系及衣装",
+          "sha256": "fba5a1eeec9ac8fbb5b6ba85b338ec01748712e491a48fc421e14ce5d4645b86"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/悠姿-资产面部.png",
+          "role": "直接截取自角色库的脸部，固定眼型、下颌、口鼻或面纱",
+          "sha256": "de79abdd129bbc0ad30af1e9a4f93e4b2e4e2100aa9536a074cd2f1c77918075"
+        }
+      ],
+      "referenceSource": {
+        "body": "assets/characters/02-资本猎手/悠姿/portraits/01-双腿面纱全身-探索v1.png",
+        "bodyCrop": null,
+        "face": "assets/characters/02-资本猎手/悠姿/portraits/01-双腿面纱全身-探索v1.png",
+        "faceCrop": [
+          280,
+          0,
+          470,
+          420
+        ]
+      },
+      "returned": "exec-6e489afb-0266-442b-a79b-688c6f553b86.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/006-悠姿单人.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "hasAlpha": true,
+      "sha256": "4f00245f9f18361a19e266051a3f77af75494136f8a6cd2468ab008a3683787b"
+    },
+    {
+      "keyframe": "006-光束扫向欢呼人群.png",
+      "id": "006-青丘单人",
+      "role": "按角色库独立生成全身",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": true,
+      "prompt": "Edit IMAGE 1, the studio character master. Create ONE full-length single-actor movie VFX character cutout of exactly this adult character. For facial structure, IMAGE 2 is a direct face crop from the project character library. Preserve eye geometry, the distance between eyes, snout and chin shape, skull and ear heights, jaw width, forehead features, exact head width, neck length, shoulder width, torso, forearm and leg length, costume tailoring. The vertical proportions and head-to-body scale must exactly match IMAGE 1. Treat this as a small pose and lighting edit to an existing 3D asset. Maintain the naturally elongated adult proportions. Do not redesign or make a caricature, do not enlarge eyes or head, do not shorten the body. Qingqiu, the very slender mature white gold fox celebrity from the asset. Her sharp tall ears, almond eyes, long narrow tapered fox muzzle and black nose must exactly match the character model; keep the Chinese lavender gold dress, tails, coiffure, jewellery and the large clear faceted solitaire ON the same finger in its mounting. Face front, rotating only slightly toward camera-left. A poised modest smile and eyes open. Raise the ring hand to the right of her head in a gentle wave, palm to the audience, other paw at the waist. Elegant, dignified fox; avoid an open-mouthed cartoon grin. Eye-level stage front camera, slight view from below, brilliant outdoor daytime. Warm sun from high camera-left, faint violet reflected light by lower hems, soft sky fill on the shadow side. Entire figure from head ornaments to feet and to the very end of the skirt, all fully inside portrait frame with margin. Output true transparent background; no floor, platform, stage, cast shadow, coloured backdrop, other characters, text, labels, comparison views or frames.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/青丘-全身资产正面.png",
+          "role": "角色库全身图，固定身形、头身关系及衣装",
+          "sha256": "59a87f38035ae4c1e8a31a66468b7fe44861b26354d9afc645db7a8b7a3c18d4"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/青丘-资产面部.png",
+          "role": "直接截取自角色库的脸部，固定眼型、下颌、口鼻或面纱",
+          "sha256": "fc0e98b05f7928870eaac152288a2ced0d48363e0b7ab29daef2581388cbb2a2"
+        },
+        {
+          "path": "assets/characters/05-市场舆论/狐仙/portraits/01-青丘侧颜.png",
+          "role": "青丘侧颜特写，补充狐吻、盘发与首饰侧向结构",
+          "sha256": "7892fb1c88913ac7a2ce273b4ee3d010d78dddf200667df43a7564dd30958d71"
+        }
+      ],
+      "referenceSource": {
+        "body": "assets/characters/05-市场舆论/狐仙/3d-turnaround.png",
+        "bodyCrop": [
+          0,
+          0,
+          510,
+          1024
+        ],
+        "face": "assets/characters/05-市场舆论/狐仙/3d-turnaround.png",
+        "faceCrop": [
+          108,
+          0,
+          305,
+          260
+        ]
+      },
+      "returned": "exec-9fef21ab-5de9-4a07-ab97-e1b11330048d.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/006-青丘单人.png",
+      "dimensions": [
+        885,
+        1777
+      ],
+      "hasAlpha": true,
+      "sha256": "7b3636c737efea1494a4071d01f152204bdf29f667f1b26dffc925299970783e"
+    },
+    {
+      "keyframe": "006-光束扫向欢呼人群.png",
+      "id": "006-古格单人",
+      "role": "按角色库独立生成全身",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": true,
+      "prompt": "Edit IMAGE 1, the studio character master. Create ONE full-length single-actor movie VFX character cutout of exactly this adult character. For facial structure, IMAGE 2 is a direct face crop from the project character library. Preserve eye geometry, the distance between eyes, snout and chin shape, skull and ear heights, jaw width, forehead features, exact head width, neck length, shoulder width, torso, forearm and leg length, costume tailoring. The vertical proportions and head-to-body scale must exactly match IMAGE 1. Treat this as a small pose and lighting edit to an existing 3D asset. Maintain the naturally elongated adult proportions. Do not redesign or make a caricature, do not enlarge eyes or head, do not shorten the body. Guge, mature red fox with the exact angular long upper muzzle, amber gaze, cream lower muzzle, dark tear-line and specific copper-red mane and ears from image 2. Keep body ratio, the burgundy dress with a velvet shoulder mantle and the small oval ruby at its collar. Address the audience. One hand holds ONE dark handheld microphone at the mouth; the other extends to CAMERA LEFT in an open-palmed invitation. Her gaze follows that arm. Keep both sleeves, open fingers and microphone fully visible. Eye-level stage front camera, slight view from below, brilliant outdoor daytime. Warm sun from high camera-left, faint violet reflected light by lower hems, soft sky fill on the shadow side. Entire figure from head ornaments to feet and to the very end of the skirt, all fully inside portrait frame with margin. Output true transparent background; no floor, platform, stage, cast shadow, coloured backdrop, other characters, text, labels, comparison views or frames.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/古格-全身资产正面.png",
+          "role": "角色库全身图，固定身形、头身关系及衣装",
+          "sha256": "cdce283dd8c8d005c749f997c5a6dfd9a681a5058ec26885821cb93ce62a59c9"
+        },
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/古格-资产面部.png",
+          "role": "直接截取自角色库的脸部，固定眼型、下颌、口鼻或面纱",
+          "sha256": "93fc9bdf5ade2796bf97d56ade407955e0aeb4068e0362e82c7f84704b2287fa"
+        }
+      ],
+      "referenceSource": {
+        "body": "assets/characters/05-市场舆论/古格/3d-turnaround.png",
+        "bodyCrop": [
+          0,
+          0,
+          548,
+          1024
+        ],
+        "face": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+        "faceCrop": [
+          230,
+          0,
+          585,
+          567
+        ]
+      },
+      "returned": "exec-bc26facc-785c-4289-86d8-6afcb590b8a5.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/006-古格单人.png",
+      "dimensions": [
+        918,
+        1714
+      ],
+      "hasAlpha": true,
+      "sha256": "4bc080745b9b987b4a2e0f13b01259da4a680cd9d2bb80974ba2321ab0b3b4ba"
+    },
+    {
+      "keyframe": "001-交易所门前明星登台.png",
+      "id": "001-舞台空底",
+      "role": "原位清场",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Clean background plate for VFX compositing. Edit the exact camera crop of IMAGE 1. Remove only all THREE live performers and their loose hair, all of their costumes and tails from this section of stage; restore the physical set behind them including the curved purple stage backwall, gold orbital frame and star, upright fixtures and horizontal floor in perspective. IMAGE 2 shows the actual unoccupied asset for architecture only. Lock image 1 exact 3:2 frame, camera lens, set dimensions, star position, perspective, daylight, shadows and reflections of static structures, color and edges. Keep the original picture on the standing framed poster to the left, plants and all set elements in their original positions. The stage itself is completely empty with absolutely no live figures or animals in front of it. No writing, blur, new decor or change of view.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/001-台上三人.png",
+          "role": "原舞台裁片，限定视角、原宣传牌与舞台陈设",
+          "sha256": "dd8fce3e09260f4ae4c72a640f438fd446220410b91f60c165abafc105a8bd73"
+        },
+        {
+          "path": "assets/scenes/星契交易所/views/02-门前光之舞台-抬高版.png",
+          "role": "交易所资产库已采用的抬高舞台，供还原演员身后区域",
+          "sha256": "20b285acd6ba11aee5a5f0391daaea9bb9ff54fc34aead411a87a6a2cd3828c5"
+        }
+      ],
+      "returned": "exec-c5619eb3-2a36-48b3-8518-3120ec4893aa.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/001-舞台空底.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "4deafa191a607e8daf46509e77d922c939675e6087961048668c0db2d34b9658"
+    },
+    {
+      "keyframe": "006-光束扫向欢呼人群.png",
+      "id": "006-舞台空底",
+      "role": "原位清场",
+      "status": "用于本次交付，最终视觉效果待用户审阅",
+      "included": true,
+      "tool": "内置 image_gen",
+      "transparent_background": false,
+      "prompt": "Clean background plate for VFX compositing. Edit the exact camera crop of IMAGE 1. Remove only all THREE live performers and their loose hair, all of their costumes and tails from this section of stage; restore the physical set behind them including the curved purple stage backwall, gold orbital frame and star, upright fixtures and horizontal floor in perspective. IMAGE 2 shows the actual unoccupied asset for architecture only. Lock image 1 exact 3:2 frame, camera lens, set dimensions, star position, perspective, daylight, shadows and reflections of static structures, color and edges. Keep the original picture on the standing framed poster to the left, plants and all set elements in their original positions. The stage itself is completely empty with absolutely no live figures or animals in front of it. No writing, blur, new decor or change of view.",
+      "refs": [
+        {
+          "path": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/输入/006-舞台谢幕.png",
+          "role": "原舞台裁片，限定视角、原宣传牌与舞台陈设",
+          "sha256": "f4797b10e2d7509b088fdc6fbcafa7cd0ef9562bb02ab568cf0e820b5d46c284"
+        },
+        {
+          "path": "assets/scenes/星契交易所/views/02-门前光之舞台-抬高版.png",
+          "role": "交易所资产库已采用的抬高舞台，供还原演员身后区域",
+          "sha256": "20b285acd6ba11aee5a5f0391daaea9bb9ff54fc34aead411a87a6a2cd3828c5"
+        }
+      ],
+      "returned": "exec-85342273-bda1-401a-a061-c8ecc317a664.png",
+      "native": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/生成记录/2026-12-06-门前舞台4K/原生/006-舞台空底.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "hasAlpha": false,
+      "sha256": "88d0555f9a80e44e97faa816a7f8b9cbc5cc274cc42a00caf7ee50021ac4a917"
+    }
+  ],
+  "deliverables": [
+    {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/001-交易所门前明星登台.png",
+      "original": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/001-交易所门前明星登台.png",
+      "originalSHA256": "fa34e71851bc89e07797e0e516262405cdd86f0a6ef23a2666585128effbcc9d",
+      "originalDimensions": [
+        1672,
+        941
+      ],
+      "finalDimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "600f5458f8990a9d088f3e50e191eb88cf15a359ac4ba6ac16a82e50ec20b3a3",
+      "description": "全景保留原图的交易所、铜牛、入口、群众及舞台位置。清理舞台上原三人的占位后，分别从角色库生成悠姿、青丘、古格的全身画面，按旧镜人物脚底、头顶高度和横向站位等比放回。",
+      "details": [
+        {
+          "name": "悠姿",
+          "flipped": false,
+          "sourceBox": [
+            89,
+            5,
+            770,
+            1511
+          ],
+          "placed": [
+            2604,
+            1173,
+            248,
+            487
+          ],
+          "centerFraction": 0.5487646293888166
+        },
+        {
+          "name": "青丘",
+          "flipped": false,
+          "sourceBox": [
+            15,
+            8,
+            862,
+            1729
+          ],
+          "placed": [
+            2923,
+            1111,
+            274,
+            549
+          ],
+          "centerFraction": 0.47038327526132406
+        },
+        {
+          "name": "古格",
+          "flipped": false,
+          "sourceBox": [
+            29,
+            10,
+            862,
+            1670
+          ],
+          "placed": [
+            3265,
+            1100,
+            290,
+            562
+          ],
+          "centerFraction": 0.5087108013937283
+        }
+      ]
+    },
+    {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/002-青丘举手钻戒闪光.png",
+      "original": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/002-青丘举手钻戒闪光.png",
+      "originalSHA256": "8f18b56c5f6fc153e60443b5e809caf5d0ff284cfcfcddd51011e1f32426226b",
+      "originalDimensions": [
+        1672,
+        941
+      ],
+      "finalDimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "8434c3b2ed86303bd8fbc166cf0cf91e8018b51b9c6ec48b5a624cbc79b4fa38",
+      "description": "青丘抬手的近景。以旧图固定耳尖、面部朝向、手指与钻戒位置，合入单独补绘的白狐毛发与首饰纹理。",
+      "details": [
+        {
+          "id": "002-青丘与钻戒",
+          "registration": "Vision revision 1, VeryHigh",
+          "detailBandBlurSigma": 4,
+          "baseColorCorrectionSigma": 1.6,
+          "edgeFeatherPx": 36,
+          "maxWeight": 0.93,
+          "avgWeightInSubject": 0.732,
+          "lowBandLumaDifference": 10.24,
+          "subjectEllipses": [
+            [
+              0.407,
+              0.5,
+              0.405,
+              0.63
+            ],
+            [
+              0.84,
+              0.79,
+              0.155,
+              0.237
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/003-悠姿展示五十万宣传.png",
+      "original": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/003-悠姿展示五十万宣传.png",
+      "originalSHA256": "2aca19a7703525596d2df2ff58d92e13b891a2d8ff0d3545f1131220e59c15f2",
+      "originalDimensions": [
+        1672,
+        941
+      ],
+      "finalDimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "5ed1c619319805db56fb0231bbe45475b33e52bfc544b4792a4519406e738d56",
+      "description": "分别补绘悠姿面纱与宣传照中的青丘。宣传牌下半部的中文、数字和标点由旧图超分保留。",
+      "details": [
+        {
+          "id": "003-悠姿与面纱",
+          "registration": "Vision revision 1, VeryHigh",
+          "detailBandBlurSigma": 4,
+          "baseColorCorrectionSigma": 1.6,
+          "edgeFeatherPx": 36,
+          "maxWeight": 0.93,
+          "avgWeightInSubject": 0.75,
+          "lowBandLumaDifference": 7.02,
+          "subjectEllipses": [
+            [
+              0.426,
+              0.715,
+              0.312,
+              0.54
+            ],
+            [
+              0.428,
+              0.35,
+              0.225,
+              0.3
+            ]
+          ]
+        },
+        {
+          "id": "003-牌中青丘肖像",
+          "registration": "Vision revision 1, VeryHigh",
+          "detailBandBlurSigma": 4,
+          "baseColorCorrectionSigma": 1.6,
+          "edgeFeatherPx": 36,
+          "maxWeight": 0.93,
+          "avgWeightInSubject": 0.636,
+          "lowBandLumaDifference": 14.59,
+          "subjectEllipses": [
+            [
+              0.578,
+              0.49,
+              0.307,
+              0.472
+            ],
+            [
+              0.317,
+              0.74,
+              0.25,
+              0.29
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/004-鹿水獭仓鼠仰望.png",
+      "original": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/004-鹿水獭仓鼠仰望.png",
+      "originalSHA256": "5e553ac1d614d76348e7b4869e71e9398a589bb36e558fb414299aeccbe9e112",
+      "originalDimensions": [
+        1672,
+        941
+      ],
+      "finalDimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "18fc6a122f5b7ba73f37e8860345656ed9e83eb8c89fa62e6447156489f42dc5",
+      "description": "分两处补绘鹿、水獭、仓鼠和星契卡的细节。原图固定眼神、抬头动作与持卡位置。",
+      "details": [
+        {
+          "id": "004-鹿与水獭",
+          "registration": "Vision revision 1, VeryHigh",
+          "detailBandBlurSigma": 4,
+          "baseColorCorrectionSigma": 1.6,
+          "edgeFeatherPx": 36,
+          "maxWeight": 0.93,
+          "avgWeightInSubject": 0.769,
+          "lowBandLumaDifference": 7.16,
+          "subjectEllipses": [
+            [
+              0.268,
+              0.375,
+              0.39,
+              0.55
+            ],
+            [
+              0.87,
+              0.615,
+              0.3,
+              0.5
+            ]
+          ]
+        },
+        {
+          "id": "004-仓鼠与星契",
+          "registration": "Vision revision 1, VeryHigh",
+          "detailBandBlurSigma": 4,
+          "baseColorCorrectionSigma": 1.6,
+          "edgeFeatherPx": 36,
+          "maxWeight": 0.93,
+          "avgWeightInSubject": 0.738,
+          "lowBandLumaDifference": 6.91,
+          "subjectEllipses": [
+            [
+              0.695,
+              0.53,
+              0.36,
+              0.53
+            ],
+            [
+              0.159,
+              0.735,
+              0.2,
+              0.25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/005-古格号召站在光里.png",
+      "original": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/005-古格号召站在光里.png",
+      "originalSHA256": "e7a9f966b3a3fee245c13d663418e9c98a331e7f60c5c2d87da8eee21f0d6284",
+      "originalDimensions": [
+        1672,
+        941
+      ],
+      "finalDimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "578ff9e0e4965357bf0698e94779e51b11cd55f96c65352fa6de86572b7f7683",
+      "description": "用古格现行正面图补充铜红毛发、口鼻、颈饰与话筒材质，保持原图张口号召与伸手的姿势。",
+      "details": [
+        {
+          "id": "005-古格与话筒",
+          "registration": "Vision revision 1, VeryHigh",
+          "detailBandBlurSigma": 4,
+          "baseColorCorrectionSigma": 1.6,
+          "edgeFeatherPx": 36,
+          "maxWeight": 0.93,
+          "avgWeightInSubject": 0.728,
+          "lowBandLumaDifference": 8.33,
+          "subjectEllipses": [
+            [
+              0.489,
+              0.54,
+              0.382,
+              0.54
+            ],
+            [
+              0.62,
+              0.853,
+              0.2,
+              0.22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/006-光束扫向欢呼人群.png",
+      "original": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/archive/2026-12-06-v001/006-光束扫向欢呼人群.png",
+      "originalSHA256": "47d58bac5147f691778b7bd55addd7fd59515f74dae5f1d9e77f4a7ee1656617",
+      "originalDimensions": [
+        1672,
+        941
+      ],
+      "finalDimensions": [
+        3840,
+        2160
+      ],
+      "sha256": "bf21233a58b98d69a886c79f290f1626bfd07aac87657c243b9e7a36dd3d76d1",
+      "description": "原图保留台前人群、星契卡、光束、铜牛与构图。三位演员分别从角色库生成全身画面，在原舞台上合成青丘挥手、古格持话筒伸手号召及悠姿立于台侧的收尾。",
+      "details": [
+        {
+          "name": "悠姿",
+          "flipped": false,
+          "sourceBox": [
+            94,
+            7,
+            749,
+            1492
+          ],
+          "placed": [
+            2325,
+            654,
+            338,
+            673
+          ],
+          "centerFraction": 0.5548128342245989
+        },
+        {
+          "name": "青丘",
+          "flipped": true,
+          "sourceBox": [
+            8,
+            13,
+            862,
+            1713
+          ],
+          "placed": [
+            2656,
+            574,
+            377,
+            750
+          ],
+          "centerFraction": 0.49709639953542395
+        },
+        {
+          "name": "古格",
+          "flipped": false,
+          "sourceBox": [
+            13,
+            2,
+            891,
+            1682
+          ],
+          "placed": [
+            3131,
+            592,
+            389,
+            735
+          ],
+          "centerFraction": 0.5898876404494382
+        }
+      ]
+    }
+  ]
+}

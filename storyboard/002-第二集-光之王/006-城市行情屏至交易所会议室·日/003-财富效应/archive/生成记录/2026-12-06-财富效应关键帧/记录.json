@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-06",
+  "channel": "内置 image_gen",
+  "assetRoot": "参考文件路径相对于星契项目根目录，原生文件路径相对于本记录目录。",
+  "status": "本轮已生成并目视校核，待用户审阅。",
+  "target": "3840×2160，横屏 16:9，PNG，参照 010-五狼起立迎客。",
+  "post": "本轮通幅原生文件均为1672×941。FFmpeg 中心裁至1664×936（左4、上2），使用与002同一份 Apple VideoToolbox 4倍超分程序得到6656×3744，再用Lanczos采样至3840×2160。013以已对齐010的带纸版002作为原像素底板，把本轮右近座古格与1254×1254头脸细节按位置羽化合入。014–020为各自原生图的独立成片。",
+  "inputsKnown": {
+    "transparent_background": false
+  },
+  "inputsUnreported": [
+    "模型内部版本",
+    "seed",
+    "步数",
+    "采样器"
+  ],
+  "operations": [
+    {
+      "id": 13,
+      "name": "013-七人落座全景",
+      "task": "exec-ce41300a-8232-4c3c-bbb7-6ae282d3f4c0",
+      "native": "原生输出/013-七人落座全景.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/即梦上传/002-第二轮会议全景.png",
+          "role": "010 同机位六人坐姿与已摊开的纸质方案"
+        },
+        {
+          "order": 2,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/012-古格右近席坐定.png",
+          "role": "012 古格右近席坐姿和椅桌关系"
+        },
+        {
+          "order": 3,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+          "role": "011 古格身份、衣饰与东窗日光"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010 现行金紫配色、材质与清晰度"
+        }
+      ],
+      "prompt": "Locked-camera VFX insert into image 1. Image 1 is the exact frame to return: the SIX already seated animals, their faces, desk geometry, curved corner, furnishings, left chart, vanishing point and right-hand city must register with the original frame. At the existing EMPTY near-right purple armchair, place a seventh character: the adult red vixen from images 2 and 3. Image 2 shows her precise true seated posture in the same chair from a tighter lens and indicates her apparent size relative to that chair. Image 3 locks face, dress and small ruby. Image 4 is the lighting, finish and high-frequency fur benchmark only. At the near-right corner she sits comfortably back on the existing cushion, forearm can reach the tabletop, one elbow at the chair arm, eyes level towards the leopard opposite on the near left; dress falls inside the composition. Keep the stocky seated wolf immediately behind her visible; the other FOUR wolves including the crowned king and the leopard are in EXACTLY the seated poses of image 1. Preserve all the seated heads as well as the paper at front left and its drawn diagrams. Wide master from south door. Do not zoom in or copy the standing animals from images 2 or 4. There must be exactly seven heads, seven occupied chairs, no one standing, no extra furniture. Keep full breadth of windows. The key edit is the one seated red vixen, keep her face and warm velvet gold embroidery truly crisp. Near and far characters both in focus. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 14,
+      "name": "014-豹拉提出财富效应",
+      "task": "exec-58388fa3-160a-4743-858e-f35c3cac586b",
+      "native": "原生输出/014-豹拉提出财富效应.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/001-高位横盘与新的题材/004-豹拉推来新方案.png",
+          "role": "004 豹拉与方案、左近席镜头方向"
+        },
+        {
+          "order": 2,
+          "file": "assets/characters/02-资本猎手/豹拉/portraits/01-豹拉正面全身-探索v1.png",
+          "role": "豹拉物种、豹纹与细条纹西装"
+        },
+        {
+          "order": 3,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/即梦上传/002-第二轮会议全景.png",
+          "role": "010 同机位六人坐姿与已摊开的纸质方案"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010 现行金紫配色、材质与清晰度"
+        }
+      ],
+      "prompt": "Take the exact seated adult spotted leopard in 1, use 2 for identity and genuine fine pinstripe suit material; use 3 for his spatial position and the sheet of paper already flat on the front left, 4 for the series color and optical microdetail. Shoot a new waist/chest-up single of him at seated eye height, mildly off front, natural 60mm cinema lens, ears comfortably inside frame. His torso stays back in the purple chair. He has lifted his gaze from his proposal to the vixen opposite, looking SCREEN RIGHT rather than at the lens, just starting to speak in a measured private business tone. One relaxed spotted paw rests beside the stationary open sheet, no pushing or offering; the most subtle small articulation of the muzzle. The western wall with dark violet market chart and plateau behind him. His screen-right eyeline and neutral intelligent expression are crucial. Cloth soft charcoal with ultra-fine woven pinstripes, cream pocket square, burgundy tie, small gold chain at waist if visible, crisp rosetted cheeks and white whiskers in directed daylight. Single person. In frame only a low strip of dark amethyst tabletop and the existing paper, no new props. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 15,
+      "name": "015-古格说起青丘",
+      "task": "exec-1336a27a-9b94-4168-89b9-7b3f155b93f6",
+      "native": "原生输出/015-古格说起青丘.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+          "role": "011 古格身份、衣饰与东窗日光"
+        },
+        {
+          "order": 2,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/012-古格右近席坐定.png",
+          "role": "012 古格右近席坐姿和椅桌关系"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "role": "古格面部、毛发与礼服"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010 现行金紫配色、材质与清晰度"
+        }
+      ],
+      "prompt": "Create the countershot to a seated leopard. Image 1 fixes the same vixen face, wavy copper hair, subtle gold throat collar with original small oval red ruby and original wine-red velvet dress, and the east window; image 2 fixes the true deep seated position and scale; image 3 reinforces species and facial identity but keep the jewel scale seen in image 1; image 4 gives color, sharpness, fabrics and glass finish of this scene. She is already SITTING in the near-eastern gilded violet chair. A visually legible seated medium close single from table height, 65mm, chest-up at three-quarter angle; she leans a little toward the table, chin slightly down, eyes lifting SCREEN LEFT to her colleagues, lips parted a tiny bit with a confidential playful inflection as she drops a morsel of gossip. Emotion refined, not seductive posing; no wink, no exaggerated smile. Frame complete eartips and neckline, window daylight rakes the edge of her copper hair, sunny blue water beyond golden arched window, restrained contrast. Chairback behind shoulders (never a hand on chair back); the table is at her elbow level. No additional person, no empty chair crowding her. Focus absolutely on both amber eyes and the muzzle fur. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 16,
+      "name": "016-银河回头国泰欲言",
+      "task": "exec-51e3366a-49ed-485c-a1e5-1b481a0531a7",
+      "native": "原生输出/016-银河回头国泰欲言.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/即梦上传/002-第二轮会议全景.png",
+          "role": "010 同机位六人坐姿与已摊开的纸质方案"
+        },
+        {
+          "order": 2,
+          "file": "assets/characters/02-资本猎手/狼队/银河证券/3d-turnaround.png",
+          "role": "银河体态、深蓝衣与星轨胸针"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/02-资本猎手/狼队/国泰海通/3d-turnaround.png",
+          "role": "国泰海通身形、面部与胸针"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010 现行金紫配色、材质与清晰度"
+        }
+      ],
+      "prompt": "A cut-in with a 70mm cinema lens on JUST the TWO SEATED eastern-window coworkers seen together on the right of frame 1. Camera on the southwest side of table shooting diagonally northeast so the far lean wolf is screen LEFT, the near stocky wolf is screen RIGHT. Use image 1 for seats and exact relative order, 2 for the left tall slender silver wolf Yinhe with blue tie and star-orbit lapel pin, 3 for the right emphatically round stocky Guotai, red pocket square, burgundy tie, blue diagonal lapel pin, and 4 for daylight, fur, set finish. They are each in their own purple chair behind the same tabletop with gold edge, cropped to medium chest-up two-shot with precise faces at useful scale. The slender wolf has just turned away from the market screen to glance toward the seated vixen to their near side, at screen right and out of frame. The round wolf leans a fraction forward and has just parted his lips about to ask a question, ears pricked. A quiet impromptu reaction, no gestures, nothing in hands, no cigar, bare table edge. Golden bay windows behind them with blue water. Two different wolves, all strictly seated, no other faces. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 17,
+      "name": "017-狼王脱口追问",
+      "task": "exec-82951d95-95c9-4e21-a16d-52bcadbb6ed9",
+      "native": "原生输出/017-狼王脱口追问.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/005-狼王质疑可信度.png",
+          "role": "005 狼王主位、椅背和北墙"
+        },
+        {
+          "order": 2,
+          "file": "assets/characters/02-资本猎手/狼王/portraits/06-狼王特写.png",
+          "role": "狼王五官、冠与鬃毛"
+        },
+        {
+          "order": 3,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/即梦上传/002-第二轮会议全景.png",
+          "role": "010 同机位六人坐姿与已摊开的纸质方案"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010 现行金紫配色、材质与清晰度"
+        }
+      ],
+      "prompt": "Same crowned silver Wolf King in the high backed violet chair with the north star wall. Image 1 is his actual seated placement and boardroom setup; image 2 for facial identity, mane, eye details only; 3 for the table geometry and near-right listener, 4 for fabric, color, hair clarity. Make a distinct tight close single, seated medium close-up, 75mm lens from the same south-facing-north camera hemisphere. At a quiet meeting he has blurted 'How much?' before the others. His chest inclines forward a little, head and amber eyes turned just to SCREEN RIGHT toward the vixen sitting at the right near corner. One eyebrow rises slightly; mouth just open in a very brief natural question, no growl, no fangs bared, no angry frown. Slightly off-center left with room in the direction of gaze. Full gold crown, ears and headroom, ruby jewel in crown, charcoal jacket with crisp gold piping, red vest and tie, violet and gold chair, violet wall with orbit and a partial out-of-focus eight-pointed star at his back. Natural believable mane strand separation, directional daylight from east. Only him, no paper in front of him and no other character. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 18,
+      "name": "018-中信转头华泰等数",
+      "task": "exec-643abb40-5641-434b-8412-031d2bc1a9f4",
+      "native": "原生输出/018-中信转头华泰等数.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/即梦上传/002-第二轮会议全景.png",
+          "role": "010 同机位六人坐姿与已摊开的纸质方案"
+        },
+        {
+          "order": 2,
+          "file": "assets/characters/02-资本猎手/狼队/华泰证券/3d-turnaround.png",
+          "role": "华泰体态、衣装与眼镜"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/02-资本猎手/狼队/中信证券/3d-turnaround.png",
+          "role": "中信体态、刀疤与衣装"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010 现行金紫配色、材质与清晰度"
+        }
+      ],
+      "prompt": "Reaction cut-in of JUST the two west-side junior wolves who sit behind the leopard in image 1. Frame a seated medium two-shot, 65mm; looking from southeast toward the west wall, nearer lean wolf with VERY fine round eyeglasses (Huatai from image 2, fitted grey suit, narrow burgundy tie) on screen LEFT, further muscular scarred short-haired wolf (Zhongxin, image 3, charcoal three-piece suit, burgundy tie, his tiny three-red-one-white beveled enamel lapel pin) on screen RIGHT. Image 1 fixes seats and world geometry, image 4 fixes image quality, colors and optical finish. Ancient gold rim of the wall market screen and dark purple high plateau chart behind them; a little plum table surface at bottom. Seat eyelines diverge: Huatai keeps looking out across the table toward the near east seat, slightly toward camera/screen left, fixed on the fox waiting for her number, attentive and still; Zhongxin turns his muzzle toward the king on screen RIGHT at the north end, one ear angled to him. Calm, very small differences in their faces, no twins, no one speaks or points. Both clearly seated, heads fully visible. Two-shot only, no other people and no hand props. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": "13d",
+      "name": "013-古格原位细节",
+      "task": "exec-a2f55dc8-b85c-40da-a702-18b05645d260",
+      "native": "原生输出/013-古格原位细节.png",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/附图/013-古格面部原位.png",
+          "role": "013 原生图裁片，固定坐标"
+        },
+        {
+          "order": 2,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+          "role": "古格衣饰、东窗光色"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "role": "面部和毛发细节"
+        }
+      ],
+      "prompt": "Make ONE SQUARE photorealistic CG VFX texture insert. Image 1 is a precise 350x350 crop of our finished wide frame. Lock coordinate registration to every edge, ear tip, whisker pad, ruby, hairline, collar, chair and skyline. Use 2 for same actor in same lighting and 3 for her actual fine-grained mature fox facial identity and groom, not different jewelry. Deliver identical image 1 composition and pose with new optical detail, individual copper hairs, cream muzzle hairs, natural eyelid/contact detail, fine wine velvet nap and raised gold threads. Fix only resolution, match local highlights and gold hue. Eyes look horizontally left, mouth closed. Do not zoom, recenter or enlarge; preserve even the partial wolf on the left. No captions, no frames, no writing. 1:1 square."
+    },
+    {
+      "id": "15b",
+      "name": "015-古格说起青丘-补足耳尖",
+      "task": "exec-3a0d685f-ba11-423c-8542-8ffc573461b8",
+      "native": "原生输出/015-古格说起青丘-补足耳尖.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/校样/015-初稿.png",
+          "role": "本轮015初稿，保留座次与光线，拉宽景别"
+        },
+        {
+          "order": 2,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+          "role": "古格面部和服装"
+        },
+        {
+          "order": 3,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010清晰度及色彩"
+        }
+      ],
+      "prompt": "Reframe image 1 as an optically wider seated medium close shot at eye height, with BOTH geometric ear tips fully inside the canvas, generous visible air over the ears (a full 12 percent of frame height). Pull the camera back about 22%, showing her seated posture and more of violet tabletop at her elbow, original chairback immediately behind her. Raise her amber gaze to the eye level of the colleagues across the table at offscreen left, not down at the tabletop. A private bright bit of gossip in a real discussion: just barely parted mouth, subtle knowing smile, not sly toothy grin. Retain exact fox identity, fine choker / small red ruby and wine robe, velvet, copper waves, east window, bay and original angle of source, seated leaning slightly forward. Image 2 is the real character and room, 3 the scene color and 4K quality benchmark. Both ears FULLY VISIBLE with generous headroom. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 19,
+      "name": "019-古格含笑不答",
+      "task": "exec-2b614633-c4eb-4e37-b766-ea6d2e4769a9",
+      "native": "原生输出/019-古格含笑不答.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/校样/015-初稿.png",
+          "role": "本轮015初稿，承接人物和空间"
+        },
+        {
+          "order": 2,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+          "role": "古格角色与配饰"
+        },
+        {
+          "order": 3,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/012-古格右近席坐定.png",
+          "role": "古格右近席坐姿"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010色彩与清晰度"
+        }
+      ],
+      "prompt": "A later, distinctly different LISTENING reaction of this same adult vixen after the Wolf King has asked a short question from the far north end of the table. Image 1 establishes the previous east-window closeup and chair; 2 her identity, ruby and room; 3 her seat; 4 material clarity of the movie. New camera angle from slightly nearer the north end of the table, countershot from the King's seated point of view towards her. Clean seated bust closeup from three quarter almost frontal, camera at eyes, she is upright, lifted chin, gently looking toward the KING just off camera on SCREEN LEFT with a quiet closed-mouth smile, no teeth and no speech. Ears calm. Both ear tips entirely within frame with at least 9% of image height free above them. Her burgundy and gold shoulders and purple chair back, and soft east-window river light behind are visible. Do not include the king, hands, new jewels, magical glow or an upward angle. Create a held beat, unmistakably different head direction and mouth from image 1. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": "18b",
+      "name": "018-中信转头华泰等数-视线与领针",
+      "task": "exec-e858a0bc-3af8-47f5-9fab-307293bbf7b3",
+      "native": "原生输出/018-中信转头华泰等数-视线与领针.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/原生输出/018-中信转头华泰等数.png",
+          "role": "018首轮双人图，改变华泰视线"
+        },
+        {
+          "order": 2,
+          "file": "assets/characters/02-资本猎手/狼队/中信证券/portraits/三红一白领针-亮珐琅切角-特写.png",
+          "role": "中信已采用的三红一白亮珐琅切角领针"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/02-资本猎手/狼队/华泰证券/3d-turnaround.png",
+          "role": "华泰脸型、眼镜和衣装"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010材质和色彩"
+        }
+      ],
+      "prompt": "Continuity correction of image 1. Keep the exact seated two-wolf composition, camera, clothes, west-screen background and room palette. The LEFT thin wolf with the tiny round spectacles turns his head and muzzle to screen LEFT, toward the red fox diagonally across the table. We should see his nose pointing left and his pupils looking left, face three-quarters toward camera, interested. The RIGHT heavy scarred wolf remains pointing screen RIGHT toward the king, just as he is now. The two wolf muzzles point in OPPOSITE directions, an immediate read in silhouette. On the RIGHT wolf’s anatomic left lapel, replace the existing tiny badge with precisely image 2: THREE vertical polished red enamel strokes crossed by ONE horizontal ivory metallic stroke, third red stroke longer. It must stay very small, same footprint as in image 1. Image 3 supports left wolf identity; 4 series quality and color. Both seated, no one speaking. Preserve sharp fur and genuine cloth weave. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    },
+    {
+      "id": 20,
+      "name": "020-狼王靠回主位",
+      "task": "exec-1fa6d8a8-c5cc-4585-b9fa-b0511b8f1dd1",
+      "native": "原生输出/020-狼王靠回主位.png",
+      "nativeSize": [
+        1672,
+        941
+      ],
+      "references": [
+        {
+          "order": 1,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/原生输出/017-狼王脱口追问.png",
+          "role": "017的主位、视线与前倾动作起点"
+        },
+        {
+          "order": 2,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/005-狼王质疑可信度.png",
+          "role": "狼王主位家具"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/02-资本猎手/狼王/portraits/06-狼王特写.png",
+          "role": "狼王身份与鬃毛"
+        },
+        {
+          "order": 4,
+          "file": "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "role": "010色彩与清晰度"
+        }
+      ],
+      "prompt": "Produce the END keyframe for the same king after the question in image 1. Same lens side and same violet gold throne chair at the north end and the exact same wolf, jacket, crown, pin and jewel. He now visibly releases the tension and LEANS BACK into his chair, shoulders sink, chest rises away from the tabletop, a warm short amused closed-mouth half-smile in his muzzle and cheeks after saying 'save the figure for the stage.' Thoughtful self-recognition, never laughing open-mouthed. Seated slightly wider medium shot than 1, from mid torso to full crown with comfortable 10% free above both ears, show his weight meeting the chair. One relaxed hand low on his armrest, screen-right gaze still toward the seated vixen. His formerly braced fingers are relaxed. His mouth is now closed. Frame him in warm east daylight against the physically same faceted amethyst star wall and golden orbit; image 2 references the same furniture, 3 identity only, 4 scene finish. Single individual. Hold this one quiet decisive endpoint ready for a hard cut to an outdoor stage. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+    }
+  ],
+  "frames": [
+    {
+      "file": "013-七人落座全景.png",
+      "source": "013-七人落座全景.png",
+      "id": 13,
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "014-豹拉提出财富效应.png",
+      "source": "014-豹拉提出财富效应.png",
+      "id": 14,
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "015-古格说起青丘.png",
+      "source": "015-古格说起青丘-补足耳尖.png",
+      "id": "15b",
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "016-银河回头国泰欲言.png",
+      "source": "016-银河回头国泰欲言.png",
+      "id": 16,
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "017-狼王脱口追问.png",
+      "source": "017-狼王脱口追问.png",
+      "id": 17,
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "018-中信转头华泰等数.png",
+      "source": "018-中信转头华泰等数-视线与领针.png",
+      "id": "18b",
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "019-古格含笑不答.png",
+      "source": "019-古格含笑不答.png",
+      "id": 19,
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    },
+    {
+      "file": "020-狼王靠回主位.png",
+      "source": "020-狼王靠回主位.png",
+      "id": 20,
+      "delivery": [
+        3840,
+        2160
+      ],
+      "status": "待审阅"
+    }
+  ],
+  "checks": [
+    "013七位均有座，左近豹拉、右近古格，纸面位于豹拉一侧。013新旧画面注册后保留原位六人细节。",
+    "015首轮耳尖紧贴画边，选择补足耳尖的第二版。",
+    "016是银河和国泰海通的右列反应。018首轮两狼视线同向，修订后华泰与中信视线分开，领针采用三红一白。",
+    "017狼王前倾开口向画右，019古格闭口看向画左，020狼王微笑靠回主位。",
+    "八张均完成原像素面部抽查、顺序连看和实际PNG宽高校验。"
+  ]
+}

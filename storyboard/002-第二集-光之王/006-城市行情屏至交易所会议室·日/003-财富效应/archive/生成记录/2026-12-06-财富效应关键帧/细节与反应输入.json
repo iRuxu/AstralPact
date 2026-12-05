@@ -1,0 +1,33 @@
+[
+  {
+    "id": "13d",
+    "name": "013-古格原位细节",
+    "refs": [
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/附图/013-古格面部原位.png",
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+      "assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png"
+    ],
+    "prompt": "Make ONE SQUARE photorealistic CG VFX texture insert. Image 1 is a precise 350x350 crop of our finished wide frame. Lock coordinate registration to every edge, ear tip, whisker pad, ruby, hairline, collar, chair and skyline. Use 2 for same actor in same lighting and 3 for her actual fine-grained mature fox facial identity and groom, not different jewelry. Deliver identical image 1 composition and pose with new optical detail, individual copper hairs, cream muzzle hairs, natural eyelid/contact detail, fine wine velvet nap and raised gold threads. Fix only resolution, match local highlights and gold hue. Eyes look horizontally left, mouth closed. Do not zoom, recenter or enlarge; preserve even the partial wolf on the left. No captions, no frames, no writing. 1:1 square."
+  },
+  {
+    "id": "15b",
+    "name": "015-古格说起青丘-补足耳尖",
+    "refs": [
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/校样/015-初稿.png",
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png"
+    ],
+    "prompt": "Reframe image 1 as an optically wider seated medium close shot at eye height, with BOTH geometric ear tips fully inside the canvas, generous visible air over the ears (a full 12 percent of frame height). Pull the camera back about 22%, showing her seated posture and more of violet tabletop at her elbow, original chairback immediately behind her. Raise her amber gaze to the eye level of the colleagues across the table at offscreen left, not down at the tabletop. A private bright bit of gossip in a real discussion: just barely parted mouth, subtle knowing smile, not sly toothy grin. Retain exact fox identity, fine choker / small red ruby and wine robe, velvet, copper waves, east window, bay and original angle of source, seated leaning slightly forward. Image 2 is the real character and room, 3 the scene color and 4K quality benchmark. Both ears FULLY VISIBLE with generous headroom. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+  },
+  {
+    "id": 19,
+    "name": "019-古格含笑不答",
+    "refs": [
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/archive/生成记录/2026-12-06-财富效应关键帧/校样/015-初稿.png",
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/011-古格扶住椅背.png",
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/003-财富效应/012-古格右近席坐定.png",
+      "storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png"
+    ],
+    "prompt": "A later, distinctly different LISTENING reaction of this same adult vixen after the Wolf King has asked a short question from the far north end of the table. Image 1 establishes the previous east-window closeup and chair; 2 her identity, ruby and room; 3 her seat; 4 material clarity of the movie. New camera angle from slightly nearer the north end of the table, countershot from the King's seated point of view towards her. Clean seated bust closeup from three quarter almost frontal, camera at eyes, she is upright, lifted chin, gently looking toward the KING just off camera on SCREEN LEFT with a quiet closed-mouth smile, no teeth and no speech. Ears calm. Both ear tips entirely within frame with at least 9% of image height free above them. Her burgundy and gold shoulders and purple chair back, and soft east-window river light behind are visible. Do not include the king, hands, new jewels, magical glow or an upward angle. Create a held beat, unmistakably different head direction and mouth from image 1. Deliver ONE single edge-to-edge landscape 16:9 movie frame, target 3840×2160. High-end, art-directed feature-film 3D CGI consistent with shot 010: physically based layered fur down to guard hairs, distinct heavy cloth weave and metal roughness, honey-gold trim, clear amethyst and unpolluted daylight, practical specular response, detailed faces at 100% scale. No typography, dialogue lettering, watermark, panel, border, motion blur, beauty haze, or artificial halos."
+  }
+]

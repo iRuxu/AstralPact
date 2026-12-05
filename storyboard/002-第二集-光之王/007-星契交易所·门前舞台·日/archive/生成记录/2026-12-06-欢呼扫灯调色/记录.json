@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "source": {
+    "canvas": "星契-2-光之王",
+    "url": "https://jimeng.jianying.com/ai-tool/ai-canvas/6389b464-fd0f-4ac5-8c0a-195d766f836a",
+    "node": "视频 52",
+    "nodeId": "node_ddwrkkhve6",
+    "resourceId": "fc955f37-162d-4b21-bc75-06ac78f8dc9b",
+    "sha256": "953c57a7161f69b7efc08199ab78030ba005933843d3c1895b1a5db9206650cb"
+  },
+  "daylightColorReference": {
+    "resourceId": "c7aaf182-d738-4bbb-8daf-c9eb6bf5031a",
+    "usage": "仅取同节点另一版末镜的日光色彩统计。修订版画面及原声均来自截图对应的版本。"
+  },
+  "grading": {
+    "startFrameZeroBased": 502,
+    "startTime": 20.916666666666668,
+    "wideCutTime": 22.55,
+    "description": "古格近景扫灯起至欢呼全景按日光基准调色。随原片曝光变化校正曲线，再分区调整天空、紫晶和观众的亮度与色彩，提亮舞台高光。"
+  },
+  "output": {
+    "file": "dist/storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/index.mp4",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "containerSeconds": 28.063991,
+    "videoFrames": 673,
+    "sha256": "319abf6786249140af1c40200eefa67aaf210485b2f5a9779c97c510353d0a3f"
+  },
+  "validation": {
+    "leadingIdenticalDecodedFrames": 502,
+    "identicalPresentationTimestamps": 673,
+    "audioPacketHashesAndTimesMatch": true,
+    "tailMeanLumaCodeValues": {
+      "original": 78,
+      "graded": 134
+    },
+    "comparison": "末帧调色前后.jpg"
+  }
+}

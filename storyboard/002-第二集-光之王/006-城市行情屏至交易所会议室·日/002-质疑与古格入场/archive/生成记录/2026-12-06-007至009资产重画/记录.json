@@ -1,0 +1,199 @@
+{
+  "日期": "2026-12-06",
+  "范围": "007、008、009三张独立分镜关键帧。",
+  "原始生成": [
+    {
+      "阶段": "会议室全景底稿",
+      "渠道": "内置 image_gen",
+      "实际提示词": "Create ONE new high-sample feature-film 3D environment render, 16:9 horizontal production still, 3840x2160 if available. Rebuild from the authentic set asset IMAGE 1 (materials, purple doors, gold details, east windows on the LEFT, chart display on the RIGHT) and the daylit 3D production visual standard IMAGE 3 (colour and material rendering ONLY, no animals from that image). Image 2 is ONLY a camera framing/layout guide: use the identical room-side position looking straight at the SOUTH double doors at the end of the marble floor, a corner of the table and a purple chair at lower left, ONE cropped purple chair at lower right, ceiling above, unobstructed brass sill. Preserve the exact straight-on scale: door jamb spans roughly x38–63%, its top y17%, sill y64% of the wide frame. This is the CLOSED starting position: the two opaque flush deep-plum door leaves meet at center, outward-side fixed hinges, two slim brass vertical pulls next to the center seam; subtle curved art nouveau inlay. No light gap, NO characters, no hallway. Daytime clear blue bay and distant island architecture outside the left windows, amethyst cabochons on gold pillars, dark violet screen with one simple warm line that rises once then runs flat and high to the right. Form the image afresh from polished 3D geometry, carefully resolved gold profiles, tiny bevels, long consistent reflections, crisp polished stone inlays, separate seams on purple leather, fine architectural joins, subtle blue reflections of the windows, translucent purple crystal planes. Crisp, physical, quiet daylight; preserve the warm illuminated gold, rich plum and amethyst palette, microcontrast and sharp finish of image 3. Strong optical definition all across the room including the golden door threshold; keep hard edge geometry fine, smooth textures natural, no blur haze, grainy artificial noise, excessive bloom or drawn outlines. Single frame, no text, montage, people, captions or watermark.",
+      "附图顺序": [
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/星契交易所/views/02-内部会议室-主位看向入口-候选.png",
+          "可核对文件": "../../../../../../../assets/scenes/星契交易所/views/02-内部会议室-主位看向入口-候选.png",
+          "用途": "主位看向南门的正式场景资产",
+          "SHA256": "6b7384d98094b8fe5d2970b02f8eca918ed46bc54c45ea5d5e850fe27b6edc81"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/007-南门闭合.png",
+          "可核对文件": "../../2026-12-06-v009/007-南门闭合.png",
+          "用途": "原007，固定机位和日间构图",
+          "SHA256": "313e646e0335b9541296dae91725c7a95645d86f290aab753764d23636fcf790"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+          "可核对文件": "../../../010-五狼起立迎客.png",
+          "用途": "相邻010，用户认可的清晰度和金紫材质",
+          "SHA256": "f85955c1acc128b82a451a09c5658d724a49121ac05cb74818f75fbefc6252c4"
+        }
+      ],
+      "原生文件": "会议室全景底稿.png",
+      "原生尺寸": [
+        1672,
+        941
+      ],
+      "任务": "exec-4167c49a-fe6f-4b74-8ba7-09c9640106ff",
+      "原生SHA256": "84b4291b4a2e90063d1ba64dcd12861ffd1e9ab2cd013488d6301d6098a9195f"
+    },
+    {
+      "阶段": "闭门门洞局部",
+      "渠道": "内置 image_gen",
+      "实际提示词": "Render ONE vertical 3:4 perfectly registered high-resolution film VFX DETAIL PASS of image 1, the closed double south doors tile. Image 1 gives the exact crop, camera focal length and every coordinate; match all four borders and the entire sill line at y=63%. It is an insertion back into a larger frame, no zoom or recenter. Image 2 is the set authority, for material inspiration only, not its furniture, camera or dusk lighting. The two plum door leaves are flat together, no people, no gap, two straight gold pulls next to the centre seam. Resolve the microbeveled gilded edges and joinery, fine low-contrast embossed purple leather door grain, authentic fine grain of polished brass, delicately incised linework, shadow underneath hardware, rounded molding, translucent purple crystals, thin reflected light on the sill and polish of the gem stone floor. Refined VFX photoreal 3D materials and optical focus, warm gold + amethyst daylight. Keep original overall contrast and gold hue unchanged. All decorative patterns and shapes remain where they were in image 1; no new objects or inscriptions. Single plate, portrait 3:4.",
+      "附图顺序": [
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/007-009-资产重画/门洞底片.png",
+          "可核对文件": "附图/门洞底片.png",
+          "用途": "新布景的门洞裁片，用于几何对齐",
+          "SHA256": "df8f1ec29133ef4e098def4b5fbf21b80a18d49c409f1b483aa34a05a3deae9a"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/星契交易所/views/02-内部会议室-主位看向入口-候选.png",
+          "可核对文件": "../../../../../../../assets/scenes/星契交易所/views/02-内部会议室-主位看向入口-候选.png",
+          "用途": "会议室的门扇与建筑材质",
+          "SHA256": "6b7384d98094b8fe5d2970b02f8eca918ed46bc54c45ea5d5e850fe27b6edc81"
+        }
+      ],
+      "原生文件": "闭门门洞局部.png",
+      "原生尺寸": [
+        1086,
+        1448
+      ],
+      "任务": "exec-971a919c-985b-499d-9ddb-f0fc2861fd89",
+      "原生SHA256": "d8e96b8a43bcba75d62fb89fd8ce11afb4e8455ac719405b30f9e4ec4949bb0d"
+    },
+    {
+      "阶段": "门缝推门局部",
+      "渠道": "内置 image_gen",
+      "实际提示词": "Render a new, high-resolution VFX detail plate for a feature-film 3D animated locked shot, portrait 3:4. This image is a precisely indexed tile from a bigger wide frame, NOT an independent reframed camera shot. IMAGE 1 is the colour, framing, exact doorway, floor line, gold jamb and static set that must register at the four borders including existing floor reflections, EXACT scale/perspective. Match the door's ground threshold at 63% of tile height and width spanning 20–82 percent of tile, and never enlarge the subject to fill the frame. Keep the entire upper 12% chandelier strip and lower 28% of reflective floor. For Guge use the actual authorised character sources: IMAGE 2 her adopted mature narrow-faced red fox portrait, separate strands of copper red hair, narrow amber eyes, creamy white pointed muzzled vixen, fine fur; IMAGE 3 her long red velvet embroidered dress, dark red shoes, single white-tipped tail, matching full proportions; narrow gold collar with small deep-red oval ruby at its original scale. IMAGE 4 guides phase of action, blocking and scale ONLY, not rendering. She has an upright, graceful adult build that fits the door at full height. The finest optical detail must be on cheek hairs, eyelashes, individual copper waves, tactile fabric and tiny gold thread, contact points and door hardware. Reference 1 is THE authoritative door design: two unchanged matching plum two-sided leaves, curved narrow brass inlay per leaf and one straight gold pull each near its FREE edge; hinges fixed to outer jambs. Past the physical sill is the same softly lit gold corridor, recessive in brightness. Physically lit with bright room daylight, lustrous warm gold and rich purple as Image 1. Keep the exterior wall, its scale and marble/light as in Image 1. No soft-focus, fog, aggressive bloom, huge jewelry, magic rays, text or extra people. One portrait tile, no multi-panel comparison. PHASE: The fox is still in the corridor BEHIND the CENTER CRACK. Both solid hinged door leaves partly open inward toward the camera: one free edge ahead of the other, open only enough for a narrow vertical slit approx 8–12% of tile width. Both leaves still cover almost all of her body. A sliver of the real adult fox face (ONE eye and a slim edge of the cream muzzle), a copper hair curl, one visible paw actually gripping the free edge of the SCREEN-RIGHT leaf at waist level with joined wrist and sleeve. No disembodied hand; no feet or trailing skirt on the room side. Ear tips around 17–19% of full tile height. Dignified calm expression, normal adult head size. Angular leaves have real thickness. Absolutely keep the original gold jamb fixed and the interior-facing handles attached to their proper leaves, exactly two pulls.",
+      "附图顺序": [
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/007-009-资产重画/门洞底片.png",
+          "可核对文件": "附图/门洞底片.png",
+          "用途": "新布景门洞，用于锁定门框、门槛与光线",
+          "SHA256": "df8f1ec29133ef4e098def4b5fbf21b80a18d49c409f1b483aa34a05a3deae9a"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "可核对文件": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "用途": "古格现行正面CG，锁面部、毛发和细颈饰",
+          "SHA256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/05-市场舆论/古格/3d-turnaround.png",
+          "可核对文件": "../../../../../../../assets/characters/05-市场舆论/古格/3d-turnaround.png",
+          "用途": "古格三视图，锁全身比例和衣装",
+          "SHA256": "9885eff0502dc29f6bd60f39721eb2a86a4da1d778aa3e0492c775b5c3a0918f"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/007-009-资产重画/008-古格从走廊推门-走位.png",
+          "可核对文件": "附图/008-古格从走廊推门-走位.png",
+          "用途": "旧008原位置裁片，仅参考推门阶段与站位",
+          "SHA256": "93b4cff340318c9c2f1d6ad3ca737f11373500ad1b50f198a115c6fd0d578f06"
+        }
+      ],
+      "原生文件": "门缝推门局部.png",
+      "原生尺寸": [
+        1086,
+        1448
+      ],
+      "任务": "exec-abbd60ca-538a-47e7-a6fc-bc5aa503fdd4",
+      "原生SHA256": "b6d72a691830c2d86fe4175536fa05d2ce2660a49ce6f561a8a5e0bf0cfe51b1"
+    },
+    {
+      "阶段": "跨槛人物与门洞局部",
+      "渠道": "内置 image_gen",
+      "实际提示词": "Render a new, high-resolution VFX detail plate for a feature-film 3D animated locked shot, portrait 3:4. This image is a precisely indexed tile from a bigger wide frame, NOT an independent reframed camera shot. IMAGE 1 is the colour, framing, exact doorway, floor line, gold jamb and static set that must register at the four borders including existing floor reflections, EXACT scale/perspective. Match the door's ground threshold at 63% of tile height and width spanning 20–82 percent of tile, and never enlarge the subject to fill the frame. Keep the entire upper 12% chandelier strip and lower 28% of reflective floor. For Guge use the actual authorised character sources: IMAGE 2 her adopted mature narrow-faced red fox portrait, separate strands of copper red hair, narrow amber eyes, creamy white pointed muzzled vixen, fine fur; IMAGE 3 her long red velvet embroidered dress, dark red shoes, single white-tipped tail, matching full proportions; narrow gold collar with small deep-red oval ruby at its original scale. IMAGE 4 guides phase of action, blocking and scale ONLY, not rendering. She has an upright, graceful adult build that fits the door at full height. The finest optical detail must be on cheek hairs, eyelashes, individual copper waves, tactile fabric and tiny gold thread, contact points and door hardware. Reference 1 is THE authoritative door design: two unchanged matching plum two-sided leaves, curved narrow brass inlay per leaf and one straight gold pull each near its FREE edge; hinges fixed to outer jambs. Past the physical sill is the same softly lit gold corridor, recessive in brightness. Physically lit with bright room daylight, lustrous warm gold and rich purple as Image 1. Keep the exterior wall, its scale and marble/light as in Image 1. No soft-focus, fog, aggressive bloom, huge jewelry, magic rays, text or extra people. One portrait tile, no multi-panel comparison. PHASE: Guge is actually stepping THROUGH the doorway, just ONE step onto the room floor from the corridor. Show both doors as the SAME physical leaves now opened wide toward camera from the outer jambs (50–70 degrees), enough clear passage, the leaf free edges and gold pulls are visible at sides. Exactly one of her paws reaches to rest on the free vertical inside edge of the SCREEN-RIGHT leaf; the other rests lower beside her gown. Completely in frame, including both ear tips (near 16-18% of tile), lifelike amber eyes, restrained expression, reduced scale thin ruby jewel catching one pin-size warm-white reflection, flowing embroidered dark red velvet, a glimpse of her separate tawny tail following the hem in the corridor. Visibly her weight transfers over a burgundy shoe planted on the room side of the brass sill, second shoe just behind the sill in corridor, a footstep divides the hem so shoe tips can be seen. Her planted foot and nearby edge of swinging leaf end near 66–70% tile height, majority of the foreground floor still empty. Realistic wrists, fox paws with fingers, door thickness and unobtrusive contact shadow/reflections. Portrait asset supplies actual facial identity, real groom, adult proportions and garment surface quality at this camera distance.",
+      "附图顺序": [
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/007-009-资产重画/门洞底片.png",
+          "可核对文件": "附图/门洞底片.png",
+          "用途": "新布景门洞，用于锁定门框、门槛与光线",
+          "SHA256": "df8f1ec29133ef4e098def4b5fbf21b80a18d49c409f1b483aa34a05a3deae9a"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "可核对文件": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "用途": "古格现行正面CG，锁面部、毛发和细颈饰",
+          "SHA256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/05-市场舆论/古格/3d-turnaround.png",
+          "可核对文件": "../../../../../../../assets/characters/05-市场舆论/古格/3d-turnaround.png",
+          "用途": "古格三视图，锁全身、鞋、尾巴和裙摆",
+          "SHA256": "9885eff0502dc29f6bd60f39721eb2a86a4da1d778aa3e0492c775b5c3a0918f"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/007-009-资产重画/009-古格跨过门槛-走位.png",
+          "可核对文件": "附图/009-古格跨过门槛-走位.png",
+          "用途": "旧009原位置裁片，仅参考门槛前后脚和扶门动作",
+          "SHA256": "e56dcf36295377bd8e0ce0b9e8fc26ac731a168ca06151bcc55b98dc294329e0"
+        }
+      ],
+      "原生文件": "跨槛人物与门洞局部.png",
+      "原生尺寸": [
+        1086,
+        1448
+      ],
+      "任务": "exec-bea294fe-945f-4e7a-ab9e-f0377875ec87",
+      "原生SHA256": "ac6e0a8594349cdbac574a7af1aa37d34f358a373a5ddd6a11d29fe1d41d20d6"
+    },
+    {
+      "阶段": "古格面部材质细节",
+      "渠道": "内置 image_gen",
+      "实际提示词": "Precise VFX detail plate for a 3D feature production frame, square. Image 1 is the registered subframe: match all four boundaries and ALL landmark positions exactly, including size of ears, eye spacing, shoulder line, ruby size and position, and the doorway above. Absolutely no crop, zoom or reposing. Resolve the NEW high-sample fur, fine eyelashes, layered guard hairs across copper and cream muzzle, tiny black glassy nose, crisp reflected amber eyes and individual brushed copper waves using the actual character material from Image 2. Refine the optical focus and natural face depth like a theatrical high-end 3D closeup. Keep the original mature anthropomorphic vixen and expression from IMG1, elegant, calm. Crown of ears at about 18% height, nose at about 47%; black nose and naturally closed mouth. Preserve narrow gold collar with the exact same SMALL oval deep ruby dimensions as in IMG1 and one tiny reflected white spec of light on the stone; no glow. Rich burgundy garment with real velvet pile and gold-embroidered pattern in the same places. Gold corridor remains in the original layout. Do not recenter or pull in towards the face. Single square film detail tile, no text, no framing, no borders.",
+      "附图顺序": [
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/007-009-资产重画/009-面部取景.png",
+          "可核对文件": "附图/009-面部取景.png",
+          "用途": "重绘009原生门洞的面部取景，用于对齐眼睛与红宝石",
+          "SHA256": "4350f640c9a1d62086375ea159a5bb6d0d66341aa61ec3cdbbda80f9dd24bd2a"
+        },
+        {
+          "传入时路径": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "可核对文件": "../../../../../../../assets/characters/05-市场舆论/古格/portraits/01-赤狐女巫正面-探索v1.png",
+          "用途": "古格现行正面CG，锁面部材质与身份",
+          "SHA256": "7b3f227d4732a947d1052626664d02020c9e409ba78a140a9d58c0923ab3b892"
+        }
+      ],
+      "原生文件": "古格面部材质细节.png",
+      "原生尺寸": [
+        1254,
+        1254
+      ],
+      "任务": "exec-c7121ae9-5985-48d3-b37f-b65dc8001ebc",
+      "原生SHA256": "4826cb3ef4a55bf2c6c7c8a8338d7e8cef28b2879ea2bd83e679a6db5f87ba27"
+    }
+  ],
+  "后处理": {
+    "布景": "全景底稿中心取1664×936（左4，上2），Apple VideoToolbox 4倍超分到6656×3744，再采样到3840×2160。",
+    "局部": "用全景原生图 x=500、y=34 的672×896区域约束三张门洞局部；旧008/009仅取相同位置引导走位。009的门洞原图再取 x=405、y=173 的396×396区域单独生成面部。",
+    "衔接": "在4K坐标羽化合成，三帧共用静态布景。008门缝的头脸取自009细节版，按0.968比例回推，保留008推门手爪；009使用独立人物动作局部。",
+    "复现": "使用布景超分.m处理上述精确裁片，再运行 node 合成.mjs <超分后布景> <闭门门洞局部> <门缝推门局部> <跨槛人物与门洞局部> <古格面部材质细节> <输出目录>。",
+    "检查": "已核对三张3840×2160，逐像素核验左右窗景与屏幕所在的固定区域，门缝只露半脸与一爪，009前后鞋分处门槛两侧。新版待用户审阅。"
+  },
+  "交付": {
+    "007": {
+      "图片": "../../../007-南门闭合.png",
+      "尺寸": [
+        3840,
+        2160
+      ],
+      "SHA256": "7b52af281ed689c90bceaa20a1473bbab401aeb8552e327b8eb7fecac35fb722"
+    },
+    "008": {
+      "图片": "../../../008-古格从走廊推门.png",
+      "尺寸": [
+        3840,
+        2160
+      ],
+      "SHA256": "68e138d3b9e5c7c9711624b48effb8e123fc4e6528f1988c2f4c076ea7121f91"
+    },
+    "009": {
+      "图片": "../../../009-古格跨过门槛.png",
+      "尺寸": [
+        3840,
+        2160
+      ],
+      "SHA256": "bf7b74bcc6dc8772a77de4d9308cca39b41fb1b38122e0a3d39f82b86db7298f"
+    }
+  }
+}

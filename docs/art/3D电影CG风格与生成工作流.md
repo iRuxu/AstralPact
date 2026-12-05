@@ -64,7 +64,7 @@ unrequested redesign, text, watermark or multi-panel collage.
 
 ```text
 Use case: stylized-concept [or identity-preserve for an edit].
-Asset: ONE standalone cinematic storyboard still, landscape 16:9, no panels.
+Asset: ONE standalone cinematic storyboard still, 3840×2160 pixels, landscape 16:9, no panels.
 
 Reference roles and priority:
 Image 1: approved latest CGI frame, PRIMARY for rendering quality and materials.
@@ -82,7 +82,7 @@ Environment continuity: [门窗、桌椅、道具的固定关系].
 
 [插入上方通用风格段，按实际镜头调整材质与光照。]
 
-Output: Use the highest available native detail. Desired framing is 16:9.
+Output: Render at 3840×2160 pixels with the highest available native detail.
 Do not substitute a collage. No captions or watermark.
 ```
 
@@ -114,15 +114,15 @@ or a crop. Keep the emotion restrained and appropriate to the scene.
 
 | 项目 | 默认要求与实际基准 |
 | --- | --- |
-| 横向分镜 | 目标16:9；本批实际1672×941，约16:9 |
+| 横向分镜 | 新建与重绘均按 3840×2160 像素生成和交付，横屏 16:9。见[全剧画幅](../other/补充说明.md#全剧画幅)。 |
 | 角色三视图 | 目标3:2；全身与突出部位完整，实际尺寸逐张记录 |
 | 清晰度 | 达到上述新版样张的主体细节，鳞片、发丝、织物、玉石与金属可分辨 |
-| 实际4K | 仅当用户要求或渠道实际返回相应尺寸时按文件验收；1672×941不得称4K |
+| 4K 验收 | 读取最终图片的宽和高，并在 100% 比例检查主体细节。清晰度参考用户认可的[010-五狼起立迎客](../../storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png)。 |
 | 放大或裁切 | 另存并记录处理方式，保留原生输出，不静默拉伸或伪称原生高分辨率 |
 
 本次并没有在工具参数中设置成功的精确宽高或质量档位；不要编造seed、采样器、步数、模型版本或质量开关。提示词写“maximum resolution”不等于工具确实输出更大图。
 
-内置工具可能返回近似比例和不同尺寸。用户未指定固定像素时，使用本批作为默认验收样张；低于本批尺寸或明显不清晰的结果不得无说明标为同等高清。用户指定1920×1080或3840×2160时，分别核对真实宽高；当前渠道未实现就说明差距，采用已授权且可用的处理流程，不能静默换渠道。即使尺寸相同也要检查画面细节，不以文件大小代替视觉验收。
+渠道支持指定像素时，直接设置 3840×2160。原生输出较小时，保留原图，从角色和场景资产补绘欠清晰的细节，按原构图合成或超分到交付尺寸。在对应的 `生图.md` 分别记录原生尺寸、实际处理方式和最终尺寸。
 
 ## 执行流程
 

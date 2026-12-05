@@ -1,0 +1,44 @@
+{
+  "对象": "010-五狼起立迎客.png",
+  "输入": {
+    "执行时路径": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+    "归档": "archive/2026-12-06-v003/010-五狼起立迎客.png",
+    "尺寸": [
+      1664,
+      936
+    ],
+    "sha256": "2aa2c35e9a1c6ff31668f0b191d0f2fb388e9793ccb0f8a9f5d96e6639626cff",
+    "用户确认": "原图构图和内容正确，仅提高清晰度。"
+  },
+  "试稿": {
+    "渠道": "内置 image_gen",
+    "任务": "exec-150594ea-2cd5-4d06-8089-ce8b52458d1e",
+    "附图": [
+      {
+        "顺序": 1,
+        "路径": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/002-第二集-光之王/006-城市行情屏至交易所会议室·日/002-质疑与古格入场/010-五狼起立迎客.png",
+        "用途": "单张原图，锁定构图与姿态。"
+      }
+    ],
+    "实际提示词": "Conservative high-fidelity restoration of this EXACT approved film still. Image 1 is the edit target. Deliver the same full 16:9 frame, at maximum native resolution (3840x2160 if supported). Treat it as a final theatrical 3D CG master being re-rendered with full texture sampling, perfect lens focus and higher resolving power. REGISTER TO THE SOURCE: preserve pixel placements, silhouette boundaries, relative head sizes, seated leopard's crossed legs and touching chin, five standing wolves' exact poses, identity and expressions, monarch crown outline, glasses and lapel emblems, right-front empty chair, tablet placements and the printed cream paper with its existing three diagrams, chart shape, geometric table veins, room and visible daylight bay. Frame edges, camera field of view and perspective stay fixed. Reconstruct subtle physically plausible micro-detail within existing shapes. Top priority is six clean readable faces at this wide distance: separated fine facial fur along cheeks and ear rims, intelligible eyelids, iris and nose leather, clean thin glasses frames, accurate leopard rosettes and short whiskers, preserved face design. Distinct tailoring seams, subtle fine suit weave and existing pinstripes on suits; restrained sharpness on crown edges and fine polished metal, leather grain and marble edges. Balanced, deep-focus ensemble image front to back instead of putting the center wolf out of focus. Keep low frequency color, intensity, original lighting and rich 3D material response exactly. No camera move, no crop, no rearrangement, no added design elements, no new lettering, no synthetic noise, grain, glitter, halos, overshoot, cartoon outline or etched black edges. One finished still only.",
+    "原生尺寸": [
+      1672,
+      941
+    ],
+    "输出": "同构图重绘试稿.png",
+    "取舍": "狼王冠尖、眉形与豹拉斑纹出现细微变化。此图仅作路线比较。"
+  },
+  "现行图": {
+    "输入": "上述归档的已确认原图",
+    "处理": [
+      "Apple VideoToolbox VTSuperResolutionScalerConfiguration，图像模式、revision 1、4倍，输出6656×3744。",
+      "使用Lanczos缩小到3840×2160，10位4:4:4亮度通道施加5×5、0.32的轻度锐化，保存RGB PNG。"
+    ],
+    "尺寸": [
+      3840,
+      2160
+    ],
+    "sha256": "c6fd50f6586d94e86e63627ca5df3836009e65c802f29365049a5576ecca9263",
+    "验收": "与等显示比例的原图并排检查冠饰、眼镜、豹纹、视线，保持五狼及坐姿豹拉、七席和桌面原位。清晰稿待用户审阅。"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "channel": "内置 image_gen",
+  "requestedAspect": "16:9",
+  "status": "候选，待用户审阅",
+  "postprocess": "关键帧保留原生 PNG；连看预览另行缩小、排版和编号。",
+  "filesRelativeTo": "项目根目录",
+  "frames": [
+    {
+      "id": 2,
+      "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/002-窗外星沙城.png",
+      "prompt": "Create a pristine cinematic landscape plate, the opening frame of a single backward dolly from the palace window in Astral Pact. The lens starts right against clear glass, pointed OUT at the gorgeous bay in broad daylight: the audience sees ONLY Stardust City, unframed edge-to-edge. Exact city family in reference 1, with a single great upright ivory-and-pale-gold ring around a central tapering spire on the island, kept near the RIGHT third of this composition. Fine white bridges linking lush hilly islands across jewel-turquoise and deep-blue water; nearer LEFT green cliffs and a waterfall, winding pale rivers and a few waterfront neighborhoods; sky about one third. Project the same orientation as the window view in ref 2, which supplies only geography, midday light and elevation. A film establishing view as though looking out with your own eyes: convincing distance, a few tiny boat wakes and sun-sparkles, layered hills in the air, restrained contrast, naturally sharp architecture where the light catches. Crisp feature-film physically based 3D CG, sophisticated contemporary fantasy city, natural blues, smooth gold-white forms. Entire frame is scenic outdoors; no visible window, rails, roof, characters, reflections, dragon, charts or graphics. No words, logos, subtitles or panels. A single clean landscape 16:9 keyframe.",
+      "references": [
+        [
+          "assets/scenes/星沙城/time/02-正午.png",
+          "星沙城正午群岛海湾、唯一的直立星环主塔、河口与桥群"
+        ],
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/001-银翼单人汇报/002-窗前银翼背影远景.png",
+          "议会厅向窗外看的方向及真实日光，只参考室外可见地形"
+        ]
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-29fc016a-f22c-482d-b4a5-35cfafa61852.png",
+      "sha256": "3f3419e70490c1eac000d527c18d9b317fae0e0e0e0f72d5567c445e67ebaea4",
+      "width": 1672,
+      "height": 941,
+      "status": "候选"
+    },
+    {
+      "id": 3,
+      "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/003-退镜掠过银翼肩侧.png",
+      "prompt": "A transitional reveal in ONE slow backwards dolly. Take image 1 as an exact stable far-background film plate: the golden ring spire, blue bay, left waterfalls and cloud formations remain the same size and at the same screen coordinates. Lens is retreating at adult eye level, passing immediately BESIDE the right cheek of the standing male silver dragon from ref 2. At this instant his body is still outside the lens's field, just starting to enter from the EXTREME LEFT EDGE. The composition should be unusually asymmetric and very deliberate: approximately 75-80% of the frame is beautiful unobstructed city; the leftmost 20-25% contains just a dramatically foreshortened, large, partially cropped sliver of his silver scaled right cheek and long muzzle pointing screen right and a little silver whisker and fringe. His eye may be partly visible hard at the edge; the back of his head, both horns and most of his torso are still outside on the left. At lower left a cropped, dark navy shoulder edge starts to enter. More visual weight on the city than the face. A thin sliver of the gold window edge may show at extreme right; the market projection has not entered frame. This is the BEFORE moment relative to ref 2: do not repeat that completed waist-up portrait. Keep credible delicate skin scales and a lightly soft nearby extreme foreground, crisp focus on the ring city in warm daylight beyond. No character looking at us. Cinematic feature-film 3D, one single clean 16:9 frame, no lettering, panels, subtitle or extra figures.",
+      "references": [
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/002-窗外星沙城.png",
+          "窗外城景的同一画面，保持星环和远山大小、位置"
+        ],
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/004-银翼背侧临窗汇报.png",
+          "后续右后方侧脸、银鬃、窗饰及光线，仅此时人物还未完全入镜"
+        ]
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-d2555308-8633-42c5-81ad-a91ad3d605f7.png",
+      "sha256": "483eb97486113f3689db5b4525648a39a71e08709ae9aa70d636721c71a88cc9",
+      "width": 1672,
+      "height": 941,
+      "status": "候选"
+    },
+    {
+      "id": 4,
+      "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/004-银翼背侧临窗汇报.png",
+      "prompt": "Create the precise stopped camera position at the END of a gentle backward track from the window in reference 1. This must be a new striking over-the-shoulder / rear three-quarter portrait, not the straightforward full back view and not the front view in reference 4. Camera is just inside the council hall, one and a half metres BEHIND Silverwing and obliquely to his RIGHT side, still pointed OUT the window. Silverwing stands at the left third, framed belt up with a little breathing room above both horns, upright adult. The BIG NEAR SHAPE is his back in his navy coat, the back of his right shoulder and waves of rear silver mane. At the same time we clearly SEE his RIGHT cheek in PROFILE: one blue eye, an unmistakable raised brow, the nostril and the long beautiful eastern dragon muzzle outlined against the daylight to screen RIGHT. Body is angled partly away; his snout points diagonally out across the bay toward the distant ring island, gaze fixed on it, absolutely NO eye contact with us. He is just finishing a quiet report; restrained lips, a little breath. Identity from 2 and 4, silk and tailored navy wool, ivory-silver scales, silver branching antlers and short sculpted swept mane, no wings. Reference 1 remains the recognisable daylight backdrop plate, same unique ring tower centered at 72 percent width, same islands and river. Ref 3 introduces only thin bands of gold carved window arch at frame edges and a low sill/slender rail, avoid view of the opposite side of the room. A modest wide translucent fine cyan chart with one gold rising line ending in a high horizontal plateau floats at shoulder level on the RIGHT half near x=70% y=62%, below the city landmark. Atmospheric layered depth between the man and the large beautiful bay; one character, no other silhouette, shadow or dog reflection. Organic photographic film blocking with the half-hidden face arrestingly clear. Keep the SAME world size and silhouette relationships for a following turn in place. High-end physically based feature-film 3D CG comparable to ref 4, soft daylight with warm gold rim on scales and dark wool. One clean production keyframe in landscape 16:9, no crop marks, no lettering, no subtitles, no collage.",
+      "references": [
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/002-窗外星沙城.png",
+          "整段共用的窗外城景底图，星环、海湾和瀑布的左右朝向"
+        ],
+        [
+          "assets/characters/03-权利阶层/银龙/3d-turnaround.png",
+          "银翼同一角色、侧脸、银鬃、龙角与正装"
+        ],
+        [
+          "assets/scenes/王室宫殿-议会厅/views/01-日间窗边谈话区.png",
+          "议会厅拱窗、金色窗缘、日光与石材"
+        ],
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/002-三万亿先兑现/004-银翼转身看向镜头.png",
+          "同场银翼的身份、冰蓝龙眼、鳞片材质和右侧悬浮投影形态"
+        ]
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-2401ddbc-4546-4b67-9a96-3cb313b9ab9c.png",
+      "sha256": "40efd65c8db8d93acf4f05943bad0a473c1eddd1806685b1c61bd3e2ad99f79c",
+      "width": 1672,
+      "height": 941,
+      "status": "候选"
+    },
+    {
+      "id": 5,
+      "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/005-银翼转身听答.png",
+      "prompt": "Edit image 1 into the immediate reaction frame of THIS EXACT locked shot, after only the dragon has turned in place to face the camera. It is essential to KEEP the identical camera, background plate and image scale of IMAGE 1; do not transfer the very different windows or distant tower of reference 3. Preserve every bit of the bay backdrop: one ring at 72% width, clouds and bridges, edge-only window framing, gold sill, and cyan-gold chart just below the ring, exactly same size and position as image 1. Change ONLY the posture and expression of the one male silver dragon at left: he has just pivoted from his rear three-quarter stance to facing the lens directly with both glacier-blue eyes on us. He is quietly listening, restrained natural mouth CLOSED, one hand just holding opposite navy cuff at the lower edge of image. No arched contempt or smile. Face and body remain anchored at the same left third, highest antler and shoulders at same image heights as in 1, upper body medium shot, keep entire pair of branching horns with a little top room. Match reference 2 young elegant Eastern silver dragon proportions; ref 3 gives restrained dapper navy three-piece suit, muted blue tie, small silver coin lapel pin on left chest, silver mane, fine chin whiskers, eyes and facial identity. Fine physically based pearl scales and wool; the warm side light is EXACTLY as in image 1. Focus on his eyes for the deliberate one-second pause of the person speaking offscreen. Only Silverwing visible; no dog, extra observer or reflected figure. One single high-end cinematic CG landscape 16:9 keyframe, no added dialogue text, logos or captions.",
+      "references": [
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/004-银翼背侧临窗汇报.png",
+          "锁定退镜停稳位置、背景、投影大小和银翼站位"
+        ],
+        [
+          "assets/characters/03-权利阶层/银龙/3d-turnaround.png",
+          "角色正面比例、青年银龙脸和正装"
+        ],
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/002-三万亿先兑现/004-银翼转身看向镜头.png",
+          "仅参考已确认的直视、理袖口、服装及面部身份"
+        ]
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-7ab82cf9-293b-4e84-8267-f737b53a399a.png",
+      "sha256": "0286faf527cc47ccb323d6c798cd08f67d073a1cc97a1db00045b7faeab7de5f",
+      "width": 1672,
+      "height": 941,
+      "status": "候选"
+    },
+    {
+      "id": 6,
+      "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/archive/生成记录/006-移焦初稿.png",
+      "prompt": "Edit this exact still to make the final rack-focus endpoint of a locked film shot. Keep the frame and optical perspective, window, bridge, ring tower, the chart's position and SIZE, the male dragon's front-facing listening pose and left-of-frame silhouette IDENTICAL. The only change is focal plane: right-side cyan chart and its fine golden line rising then running perfectly FLAT at the high right end are now in razor-sharp focus. Silverwing, closer to us in the left foreground, goes convincingly SOFT, his out-of-focus eyes no longer competing with the market line. Distant sunlit bay and island are on a still farther plane, softly out of focus. A subtle photochemical shallow depth-of-field look as a real lens refocuses. Preserve his navy lapels, silver tie pin, hands by cuff, horns and mouth shut, same facial expression and directional daylight underneath optical blur. Keep graph uncluttered; no price crash or action. No new silhouette, words, shadows of other characters, overlays or split panels. Deliver a single full-frame 16:9 cinematic CG still. Last frame for a shape match into the next scene's trading screen.",
+      "references": [
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/005-银翼转身听答.png",
+          "同一锁定的正面镜头、人物和投影，作为换焦前一瞬"
+        ]
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-5c07882e-a6b9-4ddf-9ff6-aa0afd787889.png",
+      "sha256": "c9a8355125ce4b24aa1d12ebd271a26f8e806a35d07a484cf64fa1209692573d",
+      "width": 1672,
+      "height": 941,
+      "status": "初稿归档"
+    },
+    {
+      "id": 6,
+      "file": "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/006-从银翼移焦至曲线.png",
+      "prompt": "Make one surgical polish to IMAGE 1 only: remove ALL digits, lettering and axis labels in the cyan transparent market projection. Replace the narrow column of white numerals on the left edge of the chart with only the faint unlabelled horizontal cyan grid intersections of the same field. Absolutely no numbers, words or currency anywhere. Preserve the existing EXACT thin GOLD rising-to-flat market trace, the exact grid position and size, and the rack focus of image 1: cyan grid and gold curve sharp, Silverwing soft on left and distant city soft. No new elements. Image 2 is only for verifying the preceding camera frame; do not sharpen the dragon. Preserve colour, anatomy, light, elbow and gold edges, and entire camera framing of image 1. The smooth high right horizontal gold endpoint must remain sharply visible, directly usable for a cut to a flat street-market line. One seamless landscape 16:9 CG film still.",
+      "references": [
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/archive/生成记录/006-移焦初稿.png",
+          "末帧换焦及固定构图，修去投影刻度数字"
+        ],
+        [
+          "storyboard/002-第二集-光之王/005-王室宫殿·议会厅窗边·日/候选/窗景退至银翼身后/005-银翼转身听答.png",
+          "核对换焦前的金线、图表位置与星沙城背景"
+        ]
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a2477a-1a95-7ef1-8630-b93a4812e343/exec-c9ee3a50-c66d-4706-bade-db1dd0b58bc9.png",
+      "sha256": "3c771d74a91486aca07b1c9be7afa9cdc6f34b5c8831b04a81e344c09246797b",
+      "width": 1672,
+      "height": 941,
+      "status": "候选"
+    }
+  ]
+}
