@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "channel": "内置 image_gen",
+  "parameters": {
+    "transparent_background": false
+  },
+  "referencesRelativeTo": "思匆角色资产目录",
+  "face": {
+    "file": "portraits/五官候选/A-清秀圆眼.png",
+    "status": "adopted",
+    "scope": "仅面部"
+  },
+  "fullBodyStatus": "candidate",
+  "postprocessing": "两轮均为原生PNG，无后处理。",
+  "entries": [
+    {
+      "file": "archive/生成记录/2026-12-06-人手背翼参考/01-结构初稿.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "Create a high-end feature-film 3D CGI full-body CHARACTER TURNAROUND of Si Cong, the same white pigeon courier, 3:2 landscape. Exactly three separate equal-scale whole figures in one single studio lineup, left true FRONT, middle strict left-facing SIDE PROFILE, right true REAR. Same neutral standing pose, baseline, build, and equipment in all views. Generous air between figures and clear margin for wing tips. Soft neutral grey background and contact shadows. No lettering, no diagram, no labels, no dividers.\n\nImage 1 supplied portrait is the definitive face: reproduce this particular A portrait and its human warmth. Clean smooth white feather forehead with absolutely no eyebrows, expressive round honey-amber eyes with open relaxed lids, pale pinkish beak and chalky cere at its base, slightly smiling but closed. Same adult worker, head and beak proportions and scuffed ivory cycle helmet, jaw straps. Image 2 previous body turnaround is the reference for the physical stature, wardrobe, feet, tail, overall silhouette, backpack and gear. Discard its wing-as-arm anatomy and its eyebrow shapes. \n\nMOST IMPORTANT NEW ANATOMY: the character has exactly TWO ordinary anthropomorphic working arms, a distinct PAIR of white feathered back wings, and TWO legs. Each shoulder has one conventional working arm, visible upper arm, elbow, straight forearm, wrist, palm and FIVE dexterous human-proportioned fingers including an opposable thumb; clearly separate fingers, relaxed open hands, no gloves or claws, slim matte warm ivory hands and very subtle off-white down at the wrist, not bright pink human skin. Grey work shirt with short sleeves under the familiar brick red reflective courier vest, subtler short white feathers along the exposed forearms, no wing flight feathers on either arm. Hands hang visibly beside the thighs with a little air around them; keep the hands silhouette legible, do not touch or obscure the waist scanner.\n\nA pair of modest-sized realistic WHITE PIGEON WINGS originates from the upper back at shoulder blade level, BEHIND the arms at two distinct lateral dorsal roots. They curve slightly outwards, then down with layered smooth tapered primaries, at rest half-open laterally to either side of the pack. Tips point outward and down, around the waist-to-hip line, giving a clear wing silhouette on both sides of the FRONT as well as the REAR view. Wings are biological extensions of the torso, pass through tailored back openings OUTSIDE the central backpack straps, no feathers sprout out of bag or arms. Rear view shows the separation between the dark webbing, root feathers and box. Profile demonstrates depth order: visible free hand and arm forward, white wing behind arm, backpack furthest back. Pack is a slightly narrower red work pack centered between the wings, with the same strapped parcel, water bottle to one side, visible operation gear and scanner. Keep dark grey work trousers, white tail feathers as a SINGLE central tail below the pack and unmistakable scaly pigeon FEET as in image 2. Normal utilitarian workwear with subtle wear, physically believable muted red cloth and metal, fine distinct white feathers. No angel symbolism, giant wings, extra limbs, floating wings, extra pairs of wings, hidden hands or cropped head/feet/tips. Native detailed professional model sheet, same exact character all three angles.",
+      "references": [
+        {
+          "file": "portraits/五官候选/A-清秀圆眼.png",
+          "role": "用户选定的A版五官，来自附件；只锁脸及头盔。"
+        },
+        {
+          "file": "3d-turnaround.png",
+          "role": "原全身、工装、背箱、尾羽及脚爪；手臂按本次要求重新设计。"
+        }
+      ],
+      "inspection": "双手及背翼已有区分，正面仍有明显的旧眉弓，继续修脸。"
+    },
+    {
+      "file": "skin/人手背翼-3D三视图.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "图1是修图底稿，图2是用户已经选定的思匆的脸。对图1做视觉特效换头匹配，保留正、侧、背三个全身站姿及背景、现有双手、双背翼、背箱、衣服、腿脚、比例和裁切。请真正重新雕刻图1左侧正视和中间侧视的面部，切勿沿用图1现有的旧眉眼。图2是唯一允许的面部模型。把图2的清秀成年白鸽的脸从三分之二角度旋转成图1左图的正面和中图的严格侧面，而不是把图2的角度贴进来。尤其要让近距离观察也能看出图2那只鸽子：眼神看向前方，眼睛是偏深琥珀色的大虹膜包圆瞳，眼白较少，细薄自然上眼睑，与眼睑平行的眉毛弧、眉羽、眼影全部去除，上眼睑和头盔之间是一整片象牙白短羽，仅有顺着额头向下的羽纹。原底稿横着的两撇深色眉毛须完全抹掉。嘴采用图2的细长粉色喙，长圆轮廓，米白色鼻瘤，喙角轻轻上扬，饱满但收束的小脸，眼神清亮、温和机灵。保证左图额头和中图从眼到头盔之间完全无眉。背面不需要改头。清晰的高品质3D电影CG三视图，宽3高2，完全露出头盔顶、翅尖和脚爪，左正/中侧/右背，整张三视图只出现三个人形。干净中性棚底，无文字。原设计的双臂、手掌五指、另长于肩胛后方并在背箱两侧自然展开的白色羽翼均须忠实保留，手与翅膀是各自独立的附肢。",
+      "references": [
+        {
+          "file": "archive/生成记录/2026-12-06-人手背翼参考/01-结构初稿.png",
+          "role": "首轮结构试稿，锁定双手、背翼、背箱、装备、机位。"
+        },
+        {
+          "file": "portraits/五官候选/A-清秀圆眼.png",
+          "role": "用户选定的面部参考；校正正侧面的额头、眼睛和喙。"
+        }
+      ],
+      "inspection": "完整全身正面、左侧与背面。额头无独立眉毛，两臂垂在身侧，侧面可见前臂在背翼之前，背面一对独立白翼位于背箱左右，尾羽单独居中。工作装备、鸟爪及头盔均入画；部分手指自然重叠，背箱遮挡部分翼根。"
+    }
+  ]
+}

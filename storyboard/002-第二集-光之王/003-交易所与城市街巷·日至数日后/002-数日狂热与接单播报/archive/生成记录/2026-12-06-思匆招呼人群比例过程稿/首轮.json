@@ -1,0 +1,41 @@
+{
+  "id": 10,
+  "prompt": "Deliver one separate edge-to-edge landscape 16:9 movie keyframe for Astral Pact. Reference order: 1. 镜010修订前现行图，作为本镜修改底图和连续性参考 / 2. 新006的围观人群、第一排站位、路牌位置与光线 / 3. 已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙.\nDay two at edge of the same crowd after the limit-up. Preserve original calling action, vehicle directions and ownership: on screen RIGHT white pigeon courier (same pale beak, amber eyes, white vented helmet, red jacket/parcel pack) rises onto toes and waves ONE white feathered wing HIGH over nearby shoulders, beak open CALLING TOWARD friends, looking left. On screen LEFT gold bull with short grey horns and blue work jacket entirely in parked silver cab DRIVER seat visible in open window. In CENTER brown horse riding his low dark electric delivery scooter, BOTH gloved hands on bars, conspicuous yellow helmet strapped on, yellow courier backpack and separate yellow rear box, feet still up. Street lane kept CLEAR. Insert in the left/right EDGE FOREGROUND and at the base of the gold sign in the midground an organic TWO-DEEP sidewalk cluster from reference 2 (teal jacket fox, sage jacket rabbit, navy bear). People look toward the sign; at least two nearby shoulders should overlap pigeon's lower body in foreground so he clearly raises wing over their heads; nobody covers bull's face or rider's head, or blocks moving wheels. Preserve street-side orientation of previous reference, not a rapt crowd facing camera. Read the triangle and vehicles clearly at thumbnail size. The public display is back on the existing spacecraft/line ad. Not a parade, not waving at camera.\nUse the refined cinematic feature-film 3D CG of the same reference: anatomically readable adult anthropomorphic animals, realistic feathers, subtly weathered fabrics and metal, soft sunlight. Full bleed, 5 percent safe framing, no panel divisions, watermarks, graphic captions or subtitles.",
+  "refs": [
+    {
+      "order": 1,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/010-思匆踮脚招呼好友.png",
+      "use": "镜010修订前现行图，作为本镜修改底图和连续性参考",
+      "sha256": "ab56ab0d980fe09979e598f913ae0018ba51f5942344bc6dc48070fcc35c9020"
+    },
+    {
+      "order": 2,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+      "use": "新006的围观人群、第一排站位、路牌位置与光线",
+      "sha256": "1be062a0528d352f33ee4888112ea64fdb3ba29703accea32951d376a4c95508"
+    },
+    {
+      "order": 3,
+      "path": "assets/characters/07-其他散户/思匆/portraits/五官候选/A-清秀圆眼.png",
+      "use": "已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙",
+      "sha256": "cf179efc06c77ad11eb2583261876ed1d240ec4ae745fa18550884ed81b2926a"
+    }
+  ],
+  "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-8b061b9d-607d-4ff5-acdc-17a81284413e.png",
+  "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/010-思匆踮脚招呼好友.png",
+  "work": ".kacha/tmp/第三场跟买",
+  "native": [
+    1672,
+    941
+  ],
+  "size": [
+    1664,
+    936
+  ],
+  "originalSha256": "85f698471c2eaf507d0704ddd1e764e2944d225e80e6db8e3e3f04b67fb20370",
+  "sha256": "f7a6f3e8da475c85886c83499c06a6eb2339759ed12a164ebcb087f194b67299",
+  "channel": "内置 image_gen",
+  "transparent_background": false,
+  "post": "居中裁切至16:9，无缩放",
+  "status": "candidate"
+}

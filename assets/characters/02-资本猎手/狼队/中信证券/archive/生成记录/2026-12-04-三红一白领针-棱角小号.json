@@ -1,0 +1,31 @@
+{
+  "status": "candidate",
+  "inputs": [
+    "3d-turnaround.png",
+    "../国泰海通/3d-turnaround.png"
+  ],
+  "outputs": [
+    "skin/三红一白领针-棱角小号-3D三视图.png",
+    "portraits/三红一白领针-棱角小号-佩戴局部.png"
+  ],
+  "size": {
+    "turnaround": [
+      1536,
+      1024
+    ],
+    "detail": [
+      624,
+      252
+    ]
+  },
+  "exploration": {
+    "channel": "内置 image_gen",
+    "prompt": "Precise edit of image 1, full three-view CGI wolf turnaround. Image 2 is another wolf solely to show the design language of a real sharply geometric, silver-edged colored enamel business lapel pin. Keep image 1's exact full-body character and framing. On left lapel of front and profile replace round pin with a considerably smaller, compact pin, only 17–19 pixels across in a 1536-wide sheet, smaller than the original round pin and smaller than the pin of image 2. Shape: exactly three moderately broad straight deep red rectangular vertical bars with straight sides and flat clipped angular corners; two short bars left and middle, right bar just 1.45x their height. One moderately broad straight warm WHITE horizontal enamel rectangle crosses in front of all three, spanning just beyond outer uprights. Flat graphic jeweler's shapes, compact regular spacing, thin silver bevel inspired by image 2; no curves, claw tips, circles or background badge plate. Keep same pin centers as image 1, back blank, leave everything else pixel aligned. No inset, lettering or captions. Output one full original 3-view sheet.",
+    "adopted": false,
+    "reason": "正面保留原环形轮廓。"
+  },
+  "delivery": {
+    "channel": "原图局部手工合成",
+    "design": "参照国泰海通的珐琅硬边和薄金属斜边，局部绘制三枚较宽的切角红色直条与一枚白色横条。右侧最长，正面整体约 19 像素宽。侧面按翻领透视压缩。两处原徽章使用附近布纹局部修补，再以超采样绘制。"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "prompt": "Edit reference 1, one full-bleed wide 16:9 high-end 3D animated movie still for Astral Pact. Reference 1 is the exact existing setup; reference 2 fixes identity of white pigeon courier and the russet fox in the teal jacket for the next shot. Make ONE natural blocking correction: the pigeon is ALREADY STANDING quietly in the BACK ROW OF THE CROWD, looking at the electronic billboard together with everyone else. Show him FROM THE BACK, three-quarter rear, just left of center, immediately next to and half a step behind the teal-jacketed fox. The camera sees the back of his scuffed white vented cycle helmet and mostly the broad rear face of his worn brick-red square courier backpack and reflective red vest. His body, chest, helmet and gaze are all aligned forward on the same diagonal toward the gold billboard up at screen right. Relaxed tail feathers hang down, wings at his sides, both feet stationary naturally side-by-side with weight evenly supported, easy unposed upright stance. He occupies a gap in the last row, shoulder-to-shoulder with the spectators; a sliver of foreground shoulder can partially overlap him. Keep him normal adult pigeon size relative to the fox (as in ref 2), easily identifiable without making him the sole isolated foreground figure. The left-side paving where he used to be walking is now empty of that former pose; there is only one courier. No walking, turning, dramatic gesture, twisted neck, looking back, phone, craning or tiptoe for the pigeon. Everyone is already watching the display. Preserve the camera angle, animal crowd with raccoon pointing, rabbit and navy bear, purple crystal hilltop building, seaside left, pink flowers, golden morning light and original board on right displaying spaceship, rising red line, and existing headline 三千年后的船票. Rich fur, feather and cloth texture; no subtitles, watermark, added graphics or collage. Calm unforced observational wide shot.",
+  "refs": [
+    {
+      "order": 1,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v008/006-思匆走过路牌回望.png",
+      "use": "006原画，锁定街区空间、光线、路牌、围观者和思匆服装",
+      "sha256": "1be062a0528d352f33ee4888112ea64fdb3ba29703accea32951d376a4c95508"
+    },
+    {
+      "order": 2,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v008/007-思匆折返掏手机.png",
+      "use": "相邻007，锁定白盔红箱思匆与青绿夹克狐狸的身份和邻近关系",
+      "sha256": "e5bdf871ba6abb1a493db3cb0f9aa6cad18bb097d2e38de0e0117d88b08d21ed"
+    }
+  ],
+  "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-e132f0cf-ff2a-486b-aa88-8b49cdf01d91.png",
+  "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆在人群后看行情.png",
+  "native": [
+    1672,
+    941
+  ],
+  "size": [
+    1664,
+    936
+  ],
+  "originalSha256": "6262f0f59b23b0543ccb223f31dbf525baeda804c691bc4359f1df49dbe1b761",
+  "sha256": "7c531ca286a3dfcca17da4c4e8bb0eadb01c5a49a208b5091d8cfbb41936f7c0",
+  "channel": "内置 image_gen",
+  "transparent_background": false,
+  "post": "居中裁切至16:9，无缩放",
+  "status": "candidate",
+  "沿用并更名": {
+    "旧图": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v008/007-思匆折返掏手机.png",
+    "现行": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/007-思匆跟着掏手机.png",
+    "sha256": "e5bdf871ba6abb1a493db3cb0f9aa6cad18bb097d2e38de0e0117d88b08d21ed"
+  }
+}

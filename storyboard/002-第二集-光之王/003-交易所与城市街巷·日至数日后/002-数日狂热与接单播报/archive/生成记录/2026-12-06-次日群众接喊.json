@@ -1,0 +1,68 @@
+{
+  "id": 16,
+  "prompt": "Create one standalone full-bleed horizontal 16:9 cinematic feature 3D CG still in the same sequence as these references, exactly the next instant after reference 3. Reference 1 sets identities, costumes and positions of the three friends and the morning sidewalk by the gold market display. Reference 2 sets the spectators, geography, architecture and warm coastal morning. Reference 3 sets the preceding shot and the pigeon with his red parcel bag. This is the first GROUP RESPONSE shot: the bystanders who were just studying the stock price now spontaneously shout the friends' astronaut chant back to them. Show the peak of a good-humored, contagious neighborhood chorus. CAMERA: cut wider, 32mm gently elevated eye-level from the curb, diagonal along sidewalk, close enough for distinct open mouths and expressive eyes in two staggered rows of ONLOOKERS occupying most of the center and left, with headline-bearing board at far right, sea on left, purple crystal exchange high in background. The camera looks across the interaction. Left and center group turned three-quarter toward the friends by the board; three friends at lower right turn three-quarter toward those neighbors, readable profiles. Compose the three recognizable heroes together on one side only, smaller than the sweep of the crowd: short-horned golden ox driver wearing navy jacket, chestnut horse courier yellow helmet and yellow parcel box, smaller white pigeon white helmet and red delivery vest red box. Each hero present exactly once. In the opposing group use 10–14 distinct clothed adult animal neighbors with staggered organic gestures, the russet fox in teal jacket already calling with a paw beside muzzle, cream rabbit in sage, brown bear in navy, raccoon, deer and several neighbors in ordinary clothes visibly open-mouthed catching the chant; their mouths form syllables and their gazes meet the three friends or a neighbor. Lowered phone in one paw, one lifted paw, one neighbor leaning in to be heard; vary poses. This is a shared vocal response, not applauding or another high-five. Stay stationary on sidewalk, not the later rushing crowd and not in a protest. Preserve gentle bright warm light, morning shadows, pink flowering storefront, gold board displaying the existing spacecraft advert only inside that screen. Match tactile feature-film fur and cloth, life-size anatomy and lens rendering. Edge-to-edge single image, no subtitles, no slogans written into picture, no speech bubbles, no type over image, no banner, no new signage, no montage, leave 5 percent crop safety.",
+  "refs": [
+    {
+      "order": 1,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/014-牛来指向屏中飞船.png",
+      "use": "三位好友的服装、体型、同侧站位及路牌",
+      "sha256": "2ad4d230cf35e2c97c86424ff56c190840497e64ef43fa2301e9b30359b186e9"
+    },
+    {
+      "order": 2,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆在人群后看行情.png",
+      "use": "同日上午的街区、狐狸等围观者、路牌与光线",
+      "sha256": "7c531ca286a3dfcca17da4c4e8bb0eadb01c5a49a208b5091d8cfbb41936f7c0"
+    },
+    {
+      "order": 3,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/015-思匆颠箱笑着附和.png",
+      "use": "上一镜思匆侧脸和红箱、欢呼时的表情",
+      "sha256": "3ee5159a5734e1d7570e09eecf7e01fab1ba68dffc44805d1070f51d9db44eba"
+    }
+  ],
+  "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-e1e599e0-7e8f-4d32-ab0e-8340baa50aa0.png",
+  "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/016-围观群众一起喊口号.png",
+  "native": [
+    1672,
+    941
+  ],
+  "size": [
+    1664,
+    936
+  ],
+  "originalSha256": "2110433434c61be7f5ef99f33cfae44644ab0e1fe7d86c5164358c2e5a0985f1",
+  "sha256": "3fd956cba2d2c923163ae7a7e2ed95f9314bcc4e56c64d9182a60f757e758502",
+  "channel": "内置 image_gen",
+  "transparent_background": false,
+  "post": "居中裁切至16:9，无缩放",
+  "status": "candidate",
+  "检查": "三位好友各出现一次；同日上午，狐狸、兔子和两排围观者朝好友张口接喊。16:9，待用户审阅。",
+  "顺延": [
+    {
+      "原文件": "016-数日后人潮涌上坡.png",
+      "现文件": "017-数日后人潮涌上坡.png",
+      "sha256": "de4d4783ab192a205b69a04ce5194c1d3f91e66c1c37526651f984e32613c375"
+    },
+    {
+      "原文件": "017-马去左腰接单器响.png",
+      "现文件": "018-马去左腰接单器响.png",
+      "sha256": "10c2f88d01fd37791420f0e4984e4a205270be18d5a17446bd63402e319721f1"
+    },
+    {
+      "原文件": "018-思匆与马去对上目光.png",
+      "现文件": "019-思匆与马去对上目光.png",
+      "sha256": "404fc5bcde940e63a79f6363aebb4d9f1f45685024425438d38da5e14d778722"
+    },
+    {
+      "原文件": "019-思匆按键亮红灯.png",
+      "现文件": "020-思匆按键亮红灯.png",
+      "sha256": "248613ca8aa7738fa0d6d9d1cfc4eb7c085973045c5817a100a574184e960feb"
+    },
+    {
+      "原文件": "020-三人并肩幸福仰望.png",
+      "现文件": "021-三人并肩幸福仰望.png",
+      "sha256": "ea795192383640a4975f56d3cbb18df56339a5a002181509f238ebc826a10496"
+    }
+  ]
+}

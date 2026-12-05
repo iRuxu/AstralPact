@@ -1,0 +1,28 @@
+{
+  "name": "思匆",
+  "prompts": {
+    "image2d": "Revise image1 hand-drawn CHARACTER THREE VIEW TURNAROUND 3:2 front side back, all feet and helmet complete. Retain image1 clean 2D handdrawn art medium, red courier equipment details consistent across views, not CGI. Image2 is authoritative newly APPROVED WHITE PIGEON face and feather color, gentle adult worker. Replace ALL grey and iridescent feather regions with ivory WHITE feathers, no green purple neck. Update head face identity to rounded gentle white pigeon in image2, retain pale beak cere. Old white bike helmet chin strap, red reflective vest, grey cargo pants, red delivery backpack carton bottle scanner pouch unchanged. Wings and tail feathers and scaly bird claws NOT human hands. No captions no watermark. Clear clean concept art pale neutral paper background. Three views same character no duplicate front views.",
+    "image3d": "Create revised 3:2 THREE VIEW CHARACTER TURNAROUND on neutral studio background, full front side back all complete helmet feet tail. Image1 old turnaround locks red courier uniform helmet backpack box bottle scanner pouch and functional equipment placement, bird wing anatomy and proportions. Image2 authoritative NEW APPROVED WHITE PIGEON face identity and WHITE feather color, warmer gentler rounder face, cream beak, normal expressive eyes. Replace grey pigeon plumage entirely with ivory WHITE feathers including neck wings tail; NO grey head, NO green purple iridescent neck. Match image2 white courier identity. Retain brick red reflective vest, dark grey cargo pants, old white bike helmet straps, red delivery backpack small carton, scaly bird feet and feathered wings NOT human hands, wing resting at sides. High-end feature-film CGI physically based materials fine layered white feathers and natural cloth, controlled studio light crisp fine detail, no plastic toy. Accurate consistent three poses same character and gear. 3:2 horizontal turnaround no labels no captions."
+  },
+  "tags": [
+    "来去匆匆"
+  ],
+  "history": [
+    {
+      "version": "2026-12-05-v001",
+      "changes": "同步白鸽快递员现名思匆，登记与牛来、马去的好友关系及共同标签。",
+      "archivedAt": "2026-12-05T15:28:24.256Z"
+    },
+    {
+      "version": "2026-12-06-v002",
+      "changes": "新增四张五官胸像候选和对照图，记录本轮参考图、提示词和目视检查结果。",
+      "archivedAt": "2026-12-05T16:04:24.833Z"
+    }
+  ],
+  "assetPrompts": {
+    "portraits/五官候选/A-清秀圆眼.png": "为《星契》现有角色「思匆」单独制作一张电影级3D CG面部改型试妆照，观看重点是成年的拟人白鸽快递员的五官。附图1思匆三视图为角色与衣装的依据，取相同款式的磨旧象牙白自行车头盔与深色下颌带、同款砖红工装反光背心、灰色内衫、深色背带。附图2是思匆的剧情镜头，仅参考白羽和片中角色辨识度，表情回到日常。附图3牛来和附图4马去仅供同剧成年人气质、物种辨识和电影材质参考，不能借用其五官、颜色或出现这些配角。只重塑思匆的面部，优先解决睁大圆眼、眉弓像画上去、尖喙太像小猛禽的问题。塑造衔接流畅的额头、喙基淡色小鼻瘤、自然闭合的鸽喙与颊羽。细密有羽向的哑光白色短羽、略透光的角质喙缘和细致工装织物。浅暖灰无缝棚背景，柔和大面主光，眼神光克制，真实接触阴影。恒定机位，正对站立的思匆，头仅向画面左侧偏约15度，双眼都清楚，平视中长焦近摄镜头；单人居中，完整头盔顶至胸带下方的胸像，左右肩略裁，第一眼读到脸。方形肖像构图，头脸占据足够面积。独立画面，干净，无文字无水印，无标签，无拼图。\n本次面部设计：成年信鸽相。头部从圆滑的前额向浅色喙基形成一条干净缓坡；侧置的小而通透的深琥珀眼，眼裂较窄，暖灰白细眼缘，虹膜占可见眼面大部分，几乎不露眼白；眉区由顺滑白羽形成，不单独隆起。浅灰肉粉细中长鸽喙，有短而低的米白鼻瘤，喙背平顺、末端柔收。颊部清瘦、颈羽服帖。神态安静专注，看见前方的人，保留可交流的眼神。",
+    "portraits/五官候选/B-圆脸亲和.png": "为《星契》现有角色「思匆」单独制作一张电影级3D CG面部改型试妆照，观看重点是成年的拟人白鸽快递员的五官。附图1思匆三视图为角色与衣装的依据，取相同款式的磨旧象牙白自行车头盔与深色下颌带、同款砖红工装反光背心、灰色内衫、深色背带。附图2是思匆的剧情镜头，仅参考白羽和片中角色辨识度，表情回到日常。附图3牛来和附图4马去仅供同剧成年人气质、物种辨识和电影材质参考，不能借用其五官、颜色或出现这些配角。只重塑思匆的面部，优先解决睁大圆眼、眉弓像画上去、尖喙太像小猛禽的问题。塑造衔接流畅的额头、喙基淡色小鼻瘤、自然闭合的鸽喙与颊羽。细密有羽向的哑光白色短羽、略透光的角质喙缘和细致工装织物。浅暖灰无缝棚背景，柔和大面主光，眼神光克制，真实接触阴影。恒定机位，正对站立的思匆，头仅向画面左侧偏约15度，双眼都清楚，平视中长焦近摄镜头；单人居中，完整头盔顶至胸带下方的胸像，左右肩略裁，第一眼读到脸。方形肖像构图，头脸占据足够面积。独立画面，干净，无文字无水印，无标签，无拼图。\n本次面部设计：亲切、敦厚的成年白鸽。低矮略宽的圆头和丰满有重量的脸颊，少量细软白羽在喙角旁向外展开；低于原稿的眉部，舒展、略卧的杏仁眼，中等大小蜜棕虹膜和放松的上眼睑，眼神像在认出熟客，眼周的变化细腻克制。淡象牙粉短鸽喙比原图钝、根基稍宽，低平浅色小鼻瘤融进额头，闭合的小喙呈温和短弧。成年人体态，注意头身比例，排除幼雏、玩具和夸张大眼。",
+    "portraits/五官候选/C-瘦长干练.png": "为《星契》现有角色「思匆」单独制作一张电影级3D CG面部改型试妆照，观看重点是成年的拟人白鸽快递员的五官。附图1思匆三视图为角色与衣装的依据，取相同款式的磨旧象牙白自行车头盔与深色下颌带、同款砖红工装反光背心、灰色内衫、深色背带。附图2是思匆的剧情镜头，仅参考白羽和片中角色辨识度，表情回到日常。附图3牛来和附图4马去仅供同剧成年人气质、物种辨识和电影材质参考，不能借用其五官、颜色或出现这些配角。只重塑思匆的面部，优先解决睁大圆眼、眉弓像画上去、尖喙太像小猛禽的问题。塑造衔接流畅的额头、喙基淡色小鼻瘤、自然闭合的鸽喙与颊羽。细密有羽向的哑光白色短羽、略透光的角质喙缘和细致工装织物。浅暖灰无缝棚背景，柔和大面主光，眼神光克制，真实接触阴影。恒定机位，正对站立的思匆，头仅向画面左侧偏约15度，双眼都清楚，平视中长焦近摄镜头；单人居中，完整头盔顶至胸带下方的胸像，左右肩略裁，第一眼读到脸。方形肖像构图，头脸占据足够面积。独立画面，干净，无文字无水印，无标签，无拼图。\n本次面部设计：轻捷干练的成年城市信鸽。辨识度来自明显修长的鹅卵形头颈、紧实的颊线与较长的浅色窄直喙。眼形偏细长，姿态平和，烟茶棕虹膜，少量眼白，目光机敏；自然上眼睑轻轻盖住虹膜上缘，眼上是一小片顺着颅骨向后收的同色白羽，眉间松开。平缓口缝，轻薄的暖灰粉喙尖略圆，鼻瘤低而清楚。头盔自然贴头。看上去是穿街走巷、认路极快的快递员，能干但友善，避免鹰隼、凶相、困倦垂眼或苦相。",
+    "portraits/五官候选/D-写实信鸽.png": "制作一张大银幕拟人动物群像《星契》的高质感电影CG选角胸像。思匆，一只真正成年、跑过多年长途的白色家鸽信鸽，身体拟人穿快递制服；从脖子以上请重建真实Columba livia domestica的信鸽骨相，角色辨识度靠品种剪影、目光和工作服。最优先的设计是成年鸽脸：宽阔而平滑的白色额头向前下方缓缓倾斜，到喙端形成柔和直坡；白色粉质小鼻蜡膜贴在细长、低矮的淡烟粉色直喙的基部，鼻孔是小斜缝，喙端圆润收合，闭合喙缝相当笔直。眼球长在颅骨两侧，每只小眼可见宽度约为头宽的十二分之一；黑瞳包在细窄的红铜琥珀色虹膜中，周围是一圈极细的浅灰米色眼环，眼周白羽贴骨，清爽光滑，头脸长得像成年赛鸽。眼周没有人类眼白、画眉、睫毛和微笑唇角，绝对避免鹰钩喙、雏鸟短脸或卡通前置大眼。颈部比头宽，层层细小的乳白羽片衬着喉部厚实的白色颈羽，头颈转折有力。正面略偏向画面左侧三分之二角度，近眼完整可见，远眼依透视只露窄边；目光平和、敏锐，像歇脚时刚听到有人叫住自己的快递员。头戴贴合头型的旧象牙白通风自行车头盔，黑色通风孔和褐灰织带扣在下颌，额下露出足够鸽脸。图1是思匆现行工装局部，准确保留砖红配送背心、灰衬衣、反光条、深色胸带和白羽。图2为同片马去，仅借成年动物的自然骨相和精细CG材质，图中只出现思匆。与摄影棚试妆照相同的浅暖灰无缝背景、柔和大面光，平视中长焦，完整头盔顶至胸带下部，1:1，单人单图，脸清晰。请让观众一眼认出跑长途的成年白信鸽，温和踏实。无文字和拼图。"
+  }
+}

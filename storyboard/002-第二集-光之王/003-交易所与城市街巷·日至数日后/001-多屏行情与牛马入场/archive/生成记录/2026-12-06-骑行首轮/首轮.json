@@ -1,0 +1,41 @@
+{
+  "id": 2,
+  "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-14b7ceca-b198-49ac-a09d-6740aac22f51.png",
+  "refs": [
+    {
+      "order": 1,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/archive/2026-12-06-v001/002-街头航天宣传.png",
+      "use": "该镜修订前的场景、原构图与人物身份",
+      "sha256": "82d92c801e4c3fb23df9590d758318a5ab457838332b754f65f37fb08ea95a25"
+    },
+    {
+      "order": 2,
+      "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+      "use": "本轮已出车辆镜头，锁定车型、服装及动线衔接",
+      "sha256": "38566688204043a97983b2b8a8eb19db41138f44c6a7ded8117e1c856c36633b"
+    },
+    {
+      "order": 3,
+      "path": "assets/scenes/交易所坡道街区/views/04-临海侧横看接客位.png",
+      "use": "同街区正式接客位、银色轿车和低跨电动车外形与比例",
+      "sha256": "520421b25085dd3cefe90881e0d123ce623c07e905b452d0f2ed18e182a80f98"
+    }
+  ],
+  "prompt": "Edit this Astral Pact shot as one standalone HORIZONTAL edge-to-edge 16:9 cinematic animated feature still. Reference order: 1 该镜修订前的场景、原构图与人物身份 / 2 本轮已出车辆镜头，锁定车型、服装及动线衔接 / 3 同街区正式接客位、银色轿车和低跨电动车外形与比例.\nDay one, dynamic ESTABLISHING WIDE, keep actual geography: coastal road and silver pickup bay at left, gold board far right shows ad headline 三千年后的船票 with spaceship, wormhole, rising red chart. In foreground left the parked silver sedan is already waiting for a rider; bull seen through its driver window checking rearview mirror. In the same midground Ma Qu in yellow courier outfit actively RIDES the same electric two-wheeler as ref 2 toward the driver window, seated with feet on footrests, rolling wheels slight motion, jacket moving, gloved hands on handlebars. An extra parked delivery vehicle must NOT appear next to board. Contrast still car against moving bike, two distinct vehicles, cinematic warm day.\nOne frame only, no collage, no text overlays. Match the original 3D film stills: warm realistic light, golden bull with round brow, cream muzzle and short grey horns, navy work jacket/sky-blue polo; dignified brown horse, black mane, white blaze, yellow courier helmet and yellow insulated backpack. Distinct dressed anthropomorphic animals, no humans. Physically plausible car interior, hands and wheels; keep unbranded vehicles, left-hand drive, car always parked when driver uses phone. 5% framing clearance.",
+  "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/002-街头航天宣传.png",
+  "work": ".kacha/tmp/第三场车辆",
+  "native": [
+    1672,
+    941
+  ],
+  "size": [
+    1664,
+    936
+  ],
+  "originalSha256": "b81d4dd94f50cebeac4dfbec28fdb7be2ad9ed3d664d185840ed8c7896642d02",
+  "sha256": "bf026970890288f55fc5cbbc0bff8aeabfe674cb7072be18b73bab72765e601d",
+  "channel": "内置 image_gen",
+  "transparent_background": false,
+  "post": "居中裁切至16:9，无缩放",
+  "status": "candidate"
+}

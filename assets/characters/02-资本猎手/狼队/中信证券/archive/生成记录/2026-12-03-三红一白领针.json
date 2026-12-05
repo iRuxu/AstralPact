@@ -1,0 +1,76 @@
+{
+  "name": "中信证券 · 三红一白领针",
+  "date": "2026-12-03",
+  "status": "candidate",
+  "channel": "内置 image_gen",
+  "sourceNote": "用户草图指定三根竖杠和一根贯穿的横杠，红竖、白横按用户文字。此前采用的 CG 三视图负责角色造型、衣装和领针位置。",
+  "runs": [
+    {
+      "output": "portraits/三红一白领针-特写.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "references": [
+        {
+          "file": "3d-turnaround.png",
+          "role": "人物、翻领、旧领针位置与材质"
+        },
+        {
+          "file": "archive/生成记录/2026-12-03-三红一白领针-素材/用户草图.png",
+          "role": "笔画数量、相交关系与右侧长竖的比例"
+        }
+      ],
+      "prompt": "Precise-object-edit for the AstralPact character's lapel pin. Make a single photographic-quality close-up insert of the FRONT wolf's anatomical LEFT suit lapel in reference 1, faithfully depicting the lapel of that exact charcoal patterned suit and its subtle weave, warm studio light, sliver of white shirt and burgundy tie. The viewer is on the same side as the front wolf in ref1 and looking essentially straight at the brooch, in focus. Crop in so the pin itself spans about one third of the image width, with the surrounding cloth conveying scale: in-world this is the same small tailored lapel pin as the one it replaces. Don't use the old circular pin shape. Reference 2 is the user's sketch for the geometry, not color: exactly THREE separate narrow upright DEEP CRIMSON RED enamel claw-like strokes and ONE single continuous IVORY WHITE enamel horizontal stroke crossing visibly ON TOP of all three. Left upright shortest, middle similarly short but slightly taller, right upright distinctly longest, extending farthest both above and below the horizontal, especially down. White bar is almost horizontal, projects just beyond the left and right uprights. All four strokes together are ONE refined openwork enamel pin. Charcoal fabric clearly visible in gaps above and below the connecting white bar. Slight organic taper like clean claw nicks, bold enough to read at thumbnail size, minimal dark nickel edge and discreet three-dimensional contact shadow. Strictly three red verticals plus one white horizontal. No backing plate, outer frame, circle, word, corporate mark, extra lines, streaks, gore or scratches in the suit. No fake interface or labels. Single product closeup of the actual new pin on the matching lapel, not a triptych or a full character.",
+      "transparent_background": false
+    },
+    {
+      "output": "archive/生成记录/2026-12-03-三红一白领针-素材/三视图-侧面少一竖.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "references": [
+        {
+          "file": "3d-turnaround.png",
+          "role": "待编辑三视图"
+        },
+        {
+          "file": "portraits/三红一白领针-特写.png",
+          "role": "领针几何与材质"
+        }
+      ],
+      "prompt": "Use case: precise-object-edit. Output the COMPLETE ORIGINAL landscape 3:2 full-body CGI front/side/back character turnaround in IMAGE 1, visually registered to the original. Make an extremely small local edit: replace the red circular pin on the anatomical left lapel with the openwork THREE-red-uprights and ONE-ivory-crossbar pin shown in IMAGE 2. Image 1 is the edit target. Image 2 is a macro reference for pin geometry and materials only. Precisely reproduce its silhouette: two short separate crimson upright marks and a noticeably longer right-hand crimson upright mark, all pierced near their middle by one slender ivory horizontal crossbar. Leave a sliver of dark cloth visible between each pair. No medallion, circle, plate or border. The original two pin centers in the 1536x1024 sheet are approximately (375,203) on the front figure and (720,205) on the middle profile figure. Each new pin occupies just the original small footprint, roughly 22 px across on the full sheet. Fit both to the plane and lighting of their lapels, larger right stroke closest to the viewer's right in front. Back view stays badge-free. All three poses, face, scar, features, suit, tail, feet, expressions, fabric and lighting, camera, margins and background must match image 1 exactly. No added text or inset. Return one complete sheet identical in framing to image 1, all three wolves completely in frame from ears to shoes.",
+      "transparent_background": false,
+      "check": "正面三根竖痕可见，侧面遗漏中间一道。只使用正面领针区域制作交付图。"
+    },
+    {
+      "output": "archive/生成记录/2026-12-03-三红一白领针-素材/侧面修正.png",
+      "references": [
+        {
+          "file": "archive/生成记录/2026-12-03-三红一白领针-素材/侧面修正输入.png",
+          "role": "上次生成图的侧面领针区域，裁切 x=682, y=171, w=72, h=68，用 Lanczos 放至 432×408"
+        },
+        {
+          "file": "portraits/三红一白领针-特写.png",
+          "role": "核对三红一白与各笔画长短"
+        }
+      ],
+      "prompt": "Precise localized object edit. Image 1 is an enlarged cropped portion of the side-view turnaround. Keep the exact same framing, cloth and lighting. Retouch ONLY this little openwork pin. It currently shows two red vertical prongs. Add the missing SHORT RED VERTICAL PRONG IN THE LARGE GAP BETWEEN THE TWO EXISTING PRONGS, so it shows THREE distinct parallel crimson marks. The front view of this exact pin is Image 2: match its count and order exactly. On the side crop (image 1) when looking from left to right there must be a short red streak, a second slightly longer red streak, then the existing long red streak on the right. Each one individually protrudes visibly ABOVE AND BELOW the white crossbar. All three lean together following the existing lapel perspective. Leave the original single continuous white crossbar running almost horizontally across the three. Preserve original shot size, scale and perspective. Frame 1 is the target composition, not the more distant fabric composition of ref 2. Do not widen the pin or change the two outside marks. Output an edited version of Image 1 with exactly one middle red prong added.",
+      "transparent_background": false,
+      "size": [
+        1290,
+        1219
+      ]
+    }
+  ],
+  "delivery": {
+    "file": "skin/三红一白领针-3D三视图.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "postprocess": "以原 3D 三视图为底图。正面从第二次输出裁切 (340,170,72,66)，Lanczos 缩至 54×50、贴在 (348,178)。第三次侧面修正缩至 54×51、贴在 (693,178)。局部羽化并将范围收于原领针和新领针轮廓；其余像素沿用原图。",
+    "check": "正侧两个角度均检出三道红色竖痕、一根连续白色横杠，右道最长。已对照放大图检查。"
+  }
+}

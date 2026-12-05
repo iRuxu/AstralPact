@@ -1,0 +1,31 @@
+{
+  "id": 8,
+  "file": "008-翼尖确认买入.png",
+  "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧7，作为本段人物、场地及动作衔接参考 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nAn intimate, tight over-the-right-shoulder insert from behind the courier, two white-feather wings cradle a SINGLE slim dark smartphone. The near wing-tip touches the on-screen button marked merely 买入. Phone screen in focus and big enough to read, Chinese minimal neutral trading UI, one small red climbing sparkline. No 已成交 yet and no 涨停. Over the shoulder/outside phone, distant golden ad and pedestrians softly defocused. Correct wing anatomy no human fingers; connection to red cuff, red bag or white helmet edge visible. The protagonist's face need not appear. Do not turn the ad into a second phone.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+  "refs": [
+    {
+      "order": 1,
+      "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/007-思匆折返掏手机.png",
+      "use": "本次关键帧7，作为本段人物、场地及动作衔接参考",
+      "sha256": "6a33d06a683bd1c0971b106e3166da0e04b6a0b5932f799d4eb18e2b066e7198"
+    },
+    {
+      "order": 2,
+      "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+      "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+      "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+    }
+  ],
+  "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-602647ee-d18c-4d26-8f7c-887ffe4ecedd.png",
+  "native": [
+    1672,
+    941
+  ],
+  "pixels": [
+    1664,
+    936
+  ],
+  "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+  "nativeSha256": "f9a01f471e9e92307f6c660a10300271360145083731a272ebc626b9c61e50bd",
+  "sha256": "9c69620dd7da25655475e2bc738f7dbd04a7e026d96a43e41b12aa040ed4c706"
+}

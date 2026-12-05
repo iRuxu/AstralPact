@@ -1,0 +1,20 @@
+{
+  "status": "adopted",
+  "channel": "内置 image_gen",
+  "file": "portraits/三红一白领针-亮珐琅切角-特写.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "references": [
+    {
+      "file": "portraits/三红一白领针-特写.png",
+      "role": "编辑底图，锁定排布、比例与画面"
+    },
+    {
+      "file": "../国泰海通/3d-turnaround.png",
+      "role": "末端切角与珐琅质感"
+    }
+  ],
+  "prompt": "Precise object edit of image 1, the supplied macro on dark suit lapel. Use image 2 (another wolf turnaround) ONLY for the little pin's chamfered polygonal enamel jewelry finish. Preserve EXACT image 1 framing, fabric lighting, pin placement, overall silhouette extent and line center locations, spacing and pronounced unequal lengths: left short, middle slightly taller, right MUCH taller (about 2.5x left, lower tail substantially longer). White crossbar spans same long width and crosses in front of all three. Keep the four elements openwork and slender. Make each of the three red bars and white bar only about 20% thicker than image 1. Change all four bars' needle-point tips into small flat ends with short oblique chamfers, beveled polygonal edges like image 2's pin. End facets should be visibly blunt with a short flat edge, not pointed nor soft rounded. Keep a tiny amount of the original sweep and taper, preserve the length hierarchy and large air gaps. Enamel red slightly brighter, a saturated rich ruby instead of dark wine, ivory slightly brighter clean warm white. Maintain thin discreet metallic edging, realistic reflections and contact shadows. No backing plate, circle, lettering, additional elements, or crop. Only edit the existing pin."
+}

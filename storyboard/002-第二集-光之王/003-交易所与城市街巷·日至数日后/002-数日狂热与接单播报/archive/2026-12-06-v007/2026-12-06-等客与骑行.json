@@ -1,0 +1,138 @@
+{
+  "日期": "2026-12-06",
+  "用途": "本轮等客与骑行分镜",
+  "逐镜记录": [
+    {
+      "id": 10,
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-bf1817eb-f12c-416f-86cc-70d557cd6c4b.png",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-06-骑行首轮/010-思匆踮脚招呼好友.png",
+          "use": "次日挥翼喊人的首轮，锁定全景、骑行与等客的站位",
+          "sha256": "ddf99d380aa43131427dc5aaeb4f664d92becb81fc5ad82c553cc8332e461df3"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "本轮已出车辆镜头，锁定车型、服装及动线衔接",
+          "sha256": "38566688204043a97983b2b8a8eb19db41138f44c6a7ded8117e1c856c36633b"
+        },
+        {
+          "order": 3,
+          "path": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去的马脸白纹、黄盔、反光外套、黄色外卖背箱",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        }
+      ],
+      "prompt": "Edit this Astral Pact shot as one standalone HORIZONTAL edge-to-edge 16:9 cinematic animated feature still. Reference order: 1 次日挥翼喊人的首轮，锁定全景、骑行与等客的站位 / 2 本轮已出车辆镜头，锁定车型、服装及动线衔接 / 3 马去的马脸白纹、黄盔、反光外套、黄色外卖背箱.\nLOCALIZED EDIT of reference 1. Preserve the entire composition and the parked car, seated bull and waving pigeon. Edit ONLY the horse RIDER at the center: he must be wearing the bulky, unmistakable BRIGHT YELLOW SAFETY HELMET OF REF 2 and 3, on the CROWN between his ears, with visible thick yellow vented shell, a black chinstrap, proper hard surface in sun. Same yellow courier backpack WORN ON HIS SHOULDERS as ref 2, distinct from yellow box on the back rack: shoulder harness attached and a yellow upper backpack corner visible above one shoulder. Hold both gloved hands on handlebars, ride on toward the curb, feet up. His gaze is starting to move to pigeon. Remove any tiny decorative crown or black hat. Wide screen, characters and vehicles same scale and place as reference 1. Preserve or restore glowing 三千年后的船票 on the upper gold board if legible; its spaceship, wormhole and upward red graph persist.\nOne frame only, no collage, no text overlays. Match the original 3D film stills: warm realistic light, golden bull with round brow, cream muzzle and short grey horns, navy work jacket/sky-blue polo; dignified brown horse, black mane, white blaze, yellow courier helmet and yellow insulated backpack. Distinct dressed anthropomorphic animals, no humans. Physically plausible car interior, hands and wheels; keep unbranded vehicles, left-hand drive, car always parked when driver uses phone. 5% framing clearance.",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/010-思匆踮脚招呼好友.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "60f8c3f435955c066245d10bf3603c45b0a136d7ce64ea9aa82014b9a34f3e8e",
+      "sha256": "ab56ab0d980fe09979e598f913ae0018ba51f5942344bc6dc48070fcc35c9020",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    },
+    {
+      "id": 11,
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-459b16f9-332e-452a-b918-1a622bc0509a.png",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v004/011-牛来马去应声回头.png",
+          "use": "该镜修订前的场景、原构图与人物身份",
+          "sha256": "4644000ca72fcd744b91a85cddbdd0fc2b31758db60f715a0e045dec51db6372"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-06-骑行首轮/010-思匆踮脚招呼好友.png",
+          "use": "次日挥翼喊人的首轮，锁定全景、骑行与等客的站位",
+          "sha256": "ddf99d380aa43131427dc5aaeb4f664d92becb81fc5ad82c553cc8332e461df3"
+        },
+        {
+          "order": 3,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "本轮已出车辆镜头，锁定车型、服装及动线衔接",
+          "sha256": "38566688204043a97983b2b8a8eb19db41138f44c6a7ded8117e1c856c36633b"
+        },
+        {
+          "order": 4,
+          "path": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去的马脸白纹、黄盔、反光外套、黄色外卖背箱",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        }
+      ],
+      "prompt": "Edit this Astral Pact shot as one standalone HORIZONTAL edge-to-edge 16:9 cinematic animated feature still. Reference order: 1 该镜修订前的场景、原构图与人物身份 / 2 次日挥翼喊人的首轮，锁定全景、骑行与等客的站位 / 3 本轮已出车辆镜头，锁定车型、服装及动线衔接 / 4 马去的马脸白纹、黄盔、反光外套、黄色外卖背箱.\nSecond day reverse reaction after pigeon calls. Medium two shot FROM pigeon's side, small white feather tip at far RIGHT foreground if natural. Golden bull on screen LEFT, through the OPEN DRIVER'S WINDOW of stationary silver ride-hailing car, turns his head toward the off-camera pigeon, seated behind steering wheel. On screen right, horse just STOPPED his familiar dark electric delivery moped beside the curb and gold ad, hands grasp bars, visible forefinger on brake lever, one boot planted to steady bike; turns yellow-helmeted head toward the same pigeon with surprised joy (not toward bull). Starting to lean off saddle, bicycle still upright between his legs. Two separate vehicles in pickup bay. No horse paw touching bull. Dawn bay, sunny gold/pink street reusing from new prior wide and conversation shot.\nOne frame only, no collage, no text overlays. Match the original 3D film stills: warm realistic light, golden bull with round brow, cream muzzle and short grey horns, navy work jacket/sky-blue polo; dignified brown horse, black mane, white blaze, yellow courier helmet and yellow insulated backpack. Distinct dressed anthropomorphic animals, no humans. Physically plausible car interior, hands and wheels; keep unbranded vehicles, left-hand drive, car always parked when driver uses phone. 5% framing clearance.",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/011-牛来马去应声回头.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "37c694dddd0b89bdb69e764f3baa860a7d2a3110403c7405629254b074f7e01d",
+      "sha256": "60a2b7ae74379f1bcf0c8977cb412c8641fecdd63940755bd65ab7203d604f30",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    },
+    {
+      "id": 12,
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-96b25245-3166-411a-b2b6-d420ca957099.png",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v004/012-马去与思匆先击掌.png",
+          "use": "该镜修订前的场景、原构图与人物身份",
+          "sha256": "678428094ff72048cff0909addde668430272b807731bd93e838b05b452c43ef"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/011-牛来马去应声回头.png",
+          "use": "本轮已出车辆镜头，锁定车型、服装及动线衔接",
+          "sha256": "60a2b7ae74379f1bcf0c8977cb412c8641fecdd63940755bd65ab7203d604f30"
+        },
+        {
+          "order": 3,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "本轮已出车辆镜头，锁定车型、服装及动线衔接",
+          "sha256": "38566688204043a97983b2b8a8eb19db41138f44c6a7ded8117e1c856c36633b"
+        },
+        {
+          "order": 4,
+          "path": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "白鸽思匆的白盔、砖红衣与红色快递箱",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "prompt": "Edit this Astral Pact shot as one standalone HORIZONTAL edge-to-edge 16:9 cinematic animated feature still. Reference order: 1 该镜修订前的场景、原构图与人物身份 / 2 本轮已出车辆镜头，锁定车型、服装及动线衔接 / 3 本轮已出车辆镜头，锁定车型、服装及动线衔接 / 4 白鸽思匆的白盔、砖红衣与红色快递箱.\nImmediately after day-two dismount. Match the VERY CLEAR central foreground contact of original: horse black-gloved palm is touching pigeon's white wing in the FIRST two-person HIGH-FIVE, with pigeon right and horse center delighted, both now ON FOOT at the sidewalk edge. Introduce clear transition in the left/rear: same yellow-helmeted courier's now UNATTENDED dark step-through electric delivery moped with yellow rear box, parked upright supported by kickstand next to gold board or along curb NEXT to the courier; no other bike. Behind them on screen LEFT, blue-clad golden bull has JUST STEPPED OUT of parked silver car, body fully outside; one hand on driver-side door beginning to close. Bull still a couple steps behind, has NOT joined their high-five yet. Short distance from pickup bay to screen. Preserve identity and warmth of original 12 and the geography of new 11. Only one horse, one white pigeon, one golden bull.\nOne frame only, no collage, no text overlays. Match the original 3D film stills: warm realistic light, golden bull with round brow, cream muzzle and short grey horns, navy work jacket/sky-blue polo; dignified brown horse, black mane, white blaze, yellow courier helmet and yellow insulated backpack. Distinct dressed anthropomorphic animals, no humans. Physically plausible car interior, hands and wheels; keep unbranded vehicles, left-hand drive, car always parked when driver uses phone. 5% framing clearance.",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/012-马去与思匆先击掌.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "231a80518e7e8cb95acd31ddaf4225ccb1dae76d3cff14d32df13f021d1008ee",
+      "sha256": "8b84ab7d13c716498ad17bd582f3ef6950fa8109a531507d4912659f559fd2f6",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    }
+  ]
+}

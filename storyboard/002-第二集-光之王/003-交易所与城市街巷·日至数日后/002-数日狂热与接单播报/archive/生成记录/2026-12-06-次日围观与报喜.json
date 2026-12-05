@@ -1,0 +1,216 @@
+{
+  "制作日期": "2026-12-06",
+  "段落": "第二集第三场 · 次日上午",
+  "沿用关键帧": [
+    8
+  ],
+  "状态": "已校看，待审阅",
+  "逐镜记录": [
+    {
+      "id": 6,
+      "prompt": "Deliver one separate edge-to-edge landscape 16:9 movie keyframe for Astral Pact. Reference order: 1. 镜006修订前现行图，作为本镜修改底图和连续性参考 / 2. 已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙 / 3. 思匆以翼代臂的白鸽轮廓、白盔与砖红制服背箱.\nRe-stage the image as the crowd-first opening shot. Cinematic observational WIDE, slightly raised three-quarter angle across a busy pavement. The dominant visual subject is a lively compact semicircle of 14–18 ordinary clothed adult animal townsfolk banked TWO or THREE rows deep AT the physical GOLD screen on the RIGHT. Mostly back and profile views, all oriented toward the same screen, overlapping, not lined up for camera. A rust-red fox in a faded teal jacket at the outer edge near the center; a cream rabbit in a sage jacket and tan bear in a navy cardigan among the front two rows; natural busy clusters varying in scale. A front-row paw points to the climbing red chart, someone farther back stands on tiptoe. Screen shows only the familiar spaceship ad and a rising red chart, optional title 三千年后的船票. LEFT foreground at the OUTSIDE of this crowd: the one white pigeon courier wears his off-white vented helmet, red vest and red delivery backpack; feet striding down toward frame LEFT, beak and EYES look RIGHT over his shoulder at the commotion, a curious half-step. NO phone in his wing yet. Leave a clear sliver of sea on the left, golden hillside architecture, purple crystal exchange at skyline. Preserve the production film's gentle morning light, original environment. Different sizes and fur/feathers; stillness before their later celebration. The crowd must occupy the central third and the base of the board; the close red-clad pigeon must remain individually readable. Nobody looks at camera. No duplicates of the named heroes. No cheering hands except one pointing.\nUse the refined cinematic feature-film 3D CG of the same reference: anatomically readable adult anthropomorphic animals, realistic feathers, subtly weathered fabrics and metal, soft sunlight. Full bleed, 5 percent safe framing, no panel divisions, watermarks, graphic captions or subtitles.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/006-思匆走过路牌回望.png",
+          "use": "镜006修订前现行图，作为本镜修改底图和连续性参考",
+          "sha256": "0e691e26c26c27d2b90f0b8d8f14683206b0101c20d12daca8cbf387b34bf8ca"
+        },
+        {
+          "order": 2,
+          "path": "assets/characters/07-其他散户/思匆/portraits/五官候选/A-清秀圆眼.png",
+          "use": "已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙",
+          "sha256": "cf179efc06c77ad11eb2583261876ed1d240ec4ae745fa18550884ed81b2926a"
+        },
+        {
+          "order": 3,
+          "path": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆以翼代臂的白鸽轮廓、白盔与砖红制服背箱",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-e58a5e3d-4ce6-4c52-9f19-68fb81ad49f1.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "079f58883b62c181894f8af9dda4100794b2744c57fd6efddc981346b4d82a9b",
+      "sha256": "1be062a0528d352f33ee4888112ea64fdb3ba29703accea32951d376a4c95508",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    },
+    {
+      "id": 7,
+      "prompt": "Deliver one separate edge-to-edge landscape 16:9 movie keyframe for Astral Pact. Reference order: 1. 镜007修订前现行图，作为本镜修改底图和连续性参考 / 2. 新006的围观人群、第一排站位、路牌位置与光线 / 3. 已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙.\nA fresh medium close shot at the edge of the packed two-row gathering in reference 2. Tell the cause of the follow-buy in ONE readable frame. Anchor the viewer's eye on exactly TWO neighboring characters: the same adult russet fox in a worn teal jacket at screen LEFT (dark animal paws, pale muzzle), holding HIS OWN phone toward himself angled sufficiently to camera that the red button 买入 on screen can be seen. The FOX's fingertip just presses that lower red button. At screen RIGHT our white pigeon courier leans in beside the fox and follows THIS NEIGHBOR'S PHONE with unmistakable downward eye-line, amber eyes, small pink beak. His free white feathered wing is halfway pulling a SECOND dark phone from his own brick-red chest pocket; we only see its dark edge/back. He has not yet tapped his own screen. Both props stay in their owners' hands/pocket, separated by a gap, no showing/passing phones, and no human hands for the pigeon. Show the two faces and intent, softly overlapping ordinary animals' shoulders frame the sides and background, golden edge of public board at right in blur. Feature CG textures, observing a tiny action amid a bustling crowd, intimate side angle, clear silhouettes. Keep his helmet, jawline and grey harness in the correct positions. No other screen text apart from 买入 necessary.\nUse the refined cinematic feature-film 3D CG of the same reference: anatomically readable adult anthropomorphic animals, realistic feathers, subtly weathered fabrics and metal, soft sunlight. Full bleed, 5 percent safe framing, no panel divisions, watermarks, graphic captions or subtitles.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/007-思匆折返掏手机.png",
+          "use": "镜007修订前现行图，作为本镜修改底图和连续性参考",
+          "sha256": "6a33d06a683bd1c0971b106e3166da0e04b6a0b5932f799d4eb18e2b066e7198"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+          "use": "新006的围观人群、第一排站位、路牌位置与光线",
+          "sha256": "1be062a0528d352f33ee4888112ea64fdb3ba29703accea32951d376a4c95508"
+        },
+        {
+          "order": 3,
+          "path": "assets/characters/07-其他散户/思匆/portraits/五官候选/A-清秀圆眼.png",
+          "use": "已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙",
+          "sha256": "cf179efc06c77ad11eb2583261876ed1d240ec4ae745fa18550884ed81b2926a"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-083a140a-7262-4bb6-8c72-04cff6ad47cf.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/007-思匆折返掏手机.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "bf054755078f6febfb04326f37cf7a9394bcde59e727ea23d117b1adf52994aa",
+      "sha256": "e5bdf871ba6abb1a493db3cb0f9aa6cad18bb097d2e38de0e0117d88b08d21ed",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    },
+    {
+      "id": 9,
+      "prompt": "Deliver one separate edge-to-edge landscape 16:9 movie keyframe for Astral Pact. Reference order: 1. 镜009修订前现行图，作为本镜修改底图和连续性参考 / 2. 新006的围观人群、第一排站位、路牌位置与光线.\nLocalized continuity edit of first image: preserve the exact in-focus foreground phone, giant green check and correct existing text 已成交, its white feathered wing (pigeon at left edge), gold billboard at right with its original ship/wormhole ad, readable original title and red graph ending in legible 涨停 and a flat line. Keep these graphics exactly. Around the base of the sign and across midground restore the same two-to-three layers of animal spectators from reference 2; same teal-jacket fox, sage rabbit, navy-cardigan bear if in view. Roughly twelve visible varied profiles/backs in clothes at different depth, looking UP; one front-row paw lifts to point. Leave both four-corner phone silhouette and especially the board's limit-up text unobstructed. This is the second after the courier bought. His own phone in front remains perfectly legible and the board legible independently of it. The animal crowd is already gathered instead of scattered pedestrians. No new phones in foreground; no added numbers, speech bubbles or captions.\nUse the refined cinematic feature-film 3D CG of the same reference: anatomically readable adult anthropomorphic animals, realistic feathers, subtly weathered fabrics and metal, soft sunlight. Full bleed, 5 percent safe framing, no panel divisions, watermarks, graphic captions or subtitles.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/009-手机成交大屏涨停.png",
+          "use": "镜009修订前现行图，作为本镜修改底图和连续性参考",
+          "sha256": "1859a6097ea91e0d71a788b4e38ca06f1200ff2538b90ed3be9ee63da31a8241"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+          "use": "新006的围观人群、第一排站位、路牌位置与光线",
+          "sha256": "1be062a0528d352f33ee4888112ea64fdb3ba29703accea32951d376a4c95508"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-a490d8cc-8b2f-4108-9b50-3cc6822aca7c.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/009-手机成交大屏涨停.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "efbfe0cee55ff8ca0b6dde43c27ed58cd9114833b74cb828361bf842da39d9b8",
+      "sha256": "acf1ec53f66370c0947ddd98eb2e62d62a910d46c4ca24f9527f727023ace136",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    },
+    {
+      "id": 10,
+      "prompt": "Deliver one separate edge-to-edge landscape 16:9 movie keyframe for Astral Pact. Reference order: 1. 本镜首轮，参考车、骑手、白鸽与人群分布；重构机位及人物比例 / 2. 新006的围观人群、第一排站位、路牌位置与光线 / 3. 已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙 / 4. 镜010修订前现行图，作为本镜修改底图和连续性参考.\nCorrect the GIANT pigeon problem in ref1 by creating a DIFFERENT, eye-level, shoulder-height reverse view from WITHIN the audience. Adult characters are life-sized in the same street, as in ref2. Camera rests behind shoulders of the teal fox (leftmost edge) and navy bear (rightmost edge); big, out-of-focus cropped near-camera shoulders. The near bear's ear and fox's forehead should appear at roughly same image Y as the white pigeon's head. Their HEADS ARE LARGER in pixel size than pigeon's helmet because they are nearer. Do NOT show full bodies of these foreground people; crop at chest. In the mid-ground just beyond them, our normal-sized red-uniform white pigeon is seen only from about chest up/waist up among the other adult heads on frame RIGHT. His head should be at most the height of a nearby fox's head. He rises on his toes just a few centimeters and raises one white wing ABOVE those heads (only the wing reaches high) waving toward his friends, beak open. He is SHORTER than the bear at his side. Through a clear window to the LEFT of the pigeon silhouette, show the blue jacket golden bull clearly in the side window of his parked silver car left, and the helmeted brown horse riding the small black electric scooter toward him mid-left, both visible and recognisable, yellow courier backpack, yellow tailbox, brown boots on footrests. Preserve the street's proportions; compose a genuinely photographic, street-level group shot. A corner of the gold advertising screen is acceptable far right. Match ref 2 and earlier scene identity. NO giant white bird, no tiny adult audience, no figure standing on a platform, no children in foreground. Do not reuse the standing-on-stilts composition of ref1; the faces at similar horizontal eye level are important. Full width cinematic frame.\nUse the refined cinematic feature-film 3D CG of the same reference: anatomically readable adult anthropomorphic animals, realistic feathers, subtly weathered fabrics and metal, soft sunlight. Full bleed, 5 percent safe framing, no panel divisions, watermarks, graphic captions or subtitles.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-06-思匆招呼人群比例过程稿/010-首轮.png",
+          "use": "本镜首轮，参考车、骑手、白鸽与人群分布；重构机位及人物比例",
+          "sha256": "f7a6f3e8da475c85886c83499c06a6eb2339759ed12a164ebcb087f194b67299"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+          "use": "新006的围观人群、第一排站位、路牌位置与光线",
+          "sha256": "1be062a0528d352f33ee4888112ea64fdb3ba29703accea32951d376a4c95508"
+        },
+        {
+          "order": 3,
+          "path": "assets/characters/07-其他散户/思匆/portraits/五官候选/A-清秀圆眼.png",
+          "use": "已选思匆面部，约束无眉白羽、琥珀圆眼与浅粉喙",
+          "sha256": "cf179efc06c77ad11eb2583261876ed1d240ec4ae745fa18550884ed81b2926a"
+        },
+        {
+          "order": 4,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/010-思匆踮脚招呼好友.png",
+          "use": "镜010修订前现行图，作为本镜修改底图和连续性参考",
+          "sha256": "ab56ab0d980fe09979e598f913ae0018ba51f5942344bc6dc48070fcc35c9020"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-85da9a29-c55d-4cf9-8920-9f2f211d6030.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/010-思匆踮脚招呼好友.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "e15f45599e05fb6c92560d78aa1c08eff60dbdbbc6035db1f7854ddef7d1c344",
+      "sha256": "b6243ff74e7024f6a10e6f546736199947882592f65c49257af1afc12de1f494",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    },
+    {
+      "id": 11,
+      "prompt": "Deliver one separate edge-to-edge landscape 16:9 movie keyframe for Astral Pact. Reference order: 1. 镜011修订前现行图，作为本镜修改底图和连续性参考 / 2. 镜010修订前现行图，作为本镜修改底图和连续性参考 / 3. 牛来的金黄色短毛、灰色短角与蓝色司机夹克 / 4. 马去的马脸白纹、黄色头盔与配送装备.\nTHE immediate surprised two-shot at the open car window, after their friend offscreen right shouts the limit-up. Reframe markedly closer than old image 1: camera just past hood, faces are the dominant read, film-like 50mm mid two-shot, low windshield sill and one scooter handlebar near bottom. Golden bull INSIDE PARKED SILVER left-hand-drive car on screen LEFT. He has just leaned forward into the open driver's side window, brow lifted, eyes suddenly wider, mouth halfway open in an astonished laugh that just escaped him; one hand still on wheel, he looks toward the price board, slightly above offscreen RIGHT. No aggressive expression. At screen RIGHT the slim brown courier horse is still astride his now-braked electric scooter, one black glove on brake lever and one boot already down (may be below frame). Perked ears poking through bright yellow vented helmet, ONE suddenly raised brow, dropped jaw forming a brief question, looking at his pigeon friend offscreen right a little LOWER than the bull's gaze. It should read as spontaneous news hitting them, two DIFFERENT emotional beats in very close succession, not two smiling mannequins. Same blue driver jacket, white horse blaze, yellow delivery backpack, unbranded vehicles. Eye contact is not with each other and they are not posing for camera. A soft handful of spectators seen beyond the curb to suggest crowded street, unobtrusive. The pigeon is OFFSCREEN for this reverse. No written speech, no subtitles, no thought or comic balloons.\nUse the refined cinematic feature-film 3D CG of the same reference: anatomically readable adult anthropomorphic animals, realistic feathers, subtly weathered fabrics and metal, soft sunlight. Full bleed, 5 percent safe framing, no panel divisions, watermarks, graphic captions or subtitles.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/011-牛来马去应声回头.png",
+          "use": "镜011修订前现行图，作为本镜修改底图和连续性参考",
+          "sha256": "60a2b7ae74379f1bcf0c8977cb412c8641fecdd63940755bd65ab7203d604f30"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v007/010-思匆踮脚招呼好友.png",
+          "use": "镜010修订前现行图，作为本镜修改底图和连续性参考",
+          "sha256": "ab56ab0d980fe09979e598f913ae0018ba51f5942344bc6dc48070fcc35c9020"
+        },
+        {
+          "order": 3,
+          "path": "assets/characters/07-其他散户/牛来-司机/3d-turnaround.png",
+          "use": "牛来的金黄色短毛、灰色短角与蓝色司机夹克",
+          "sha256": "eb8ce59bad056f74a67cb9fcfb581a806ddcfda6d52e47357dcff9d7daad7952"
+        },
+        {
+          "order": 4,
+          "path": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去的马脸白纹、黄色头盔与配送装备",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-67f0c60c-cf2f-4cd6-b77f-5b9f31c38536.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/011-牛来马去应声回头.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "4a2501bf00eaaa08bb1a1eade8b7d39e66064256058e1f7e97d1f06c440907ca",
+      "sha256": "19ae2378fb00ab4ff32caf60383faae158c13c4a3e42587cbc0a50a4007fef3c",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate"
+    }
+  ]
+}

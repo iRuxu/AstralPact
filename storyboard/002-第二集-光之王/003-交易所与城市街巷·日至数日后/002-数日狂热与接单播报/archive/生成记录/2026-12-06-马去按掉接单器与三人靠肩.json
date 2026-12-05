@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-06",
+  "frames": [
+    {
+      "id": 17,
+      "prompt": "Edit reference 1 as a single full-bleed 16:9 cinematic 3D CG film still, keeping the existing waist-level insert and the exact clipped-on receiver design. Reference 2 shows the owner: the yellow-jacketed horse courier wears BLACK padded work gloves on both hands, the receiver is on HIS OWN anatomical left front hip (right of his belt buckle as seen by camera). The story action is one quick, practiced silencing click BY THE HORSE HIMSELF. Show his yellow LEFT jacket sleeve clearly emerging continuously from HIS upper body near the top center-right, bending naturally down from his left elbow to the black gloved hand. Show one distinct black gloved fingertip visibly depressing the small SIDE BUTTON on the device's right edge, with the top narrow LED glowing RED and the display dark. Keep wrist, glove and yellow cuff all in frame to make ownership absolutely legible. Use the horse's nearby same-side hand; one hand presses once, his other black glove if visible stays hanging on his far side. Fit the waist, belt and fingers comfortably in a tactile medium close insert. Remove the entire original reaching white wing and the other person's torso: only the horse, his own limbs and the device appear in this insert. Replace the discarded wing area with soft, bright out-of-focus flowers and paving on this coastal street. Match belt buckle, charcoal trousers, late warm sun, cloth grain and fur, no new props. No feather at all, no second person operating it, no loose hovering hand or detached glove, no extra arms, no captions, no split panels. Leave 5 percent framing safety.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v012/018-思匆按键亮红灯.png",
+          "use": "原设备插镜，锁定接单器、侧键、红灯、镜头和服装材质",
+          "sha256": "248613ca8aa7738fa0d6d9d1cfc4eb7c085973045c5817a100a574184e960feb"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/016-马去左腰接单器响.png",
+          "use": "马去本人黄袖黑手套、左前腰挂点以及站位",
+          "sha256": "10c2f88d01fd37791420f0e4984e4a205270be18d5a17446bd63402e319721f1"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-3146a944-4e66-43fe-b507-1b4b2b62773d.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/017-马去自己按掉接单器.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1664,
+        936
+      ],
+      "originalSha256": "28e5c56a732404a4f3e2f4a9d9692388a0fc85ea1cc54564bed033471cd8e4e8",
+      "sha256": "870cad15f5da50f577ac8581b27e6799861424466c735649d4b8d1a6346f7eac",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "居中裁切至16:9，无缩放",
+      "status": "candidate",
+      "检查": "马去黄袖连到黑手套，指尖压在自己左前腰接单器的侧键上，红灯已亮。"
+    },
+    {
+      "id": 18,
+      "prompt": "Re-stage reference 1 to be ONE full-bleed 16:9 mid-range cinematic feature-animation film frame just AFTER the horse has silenced his OWN pager. Reference 1 fixes the warm street lighting, outfits and camera axis. Reference 2 fixes the three character identities, their size relationship and order, and shows the NEXT, much closer looking-up shot. Make THIS wide-enough waist-up medium three-shot an intimate candid reaction BETWEEN FRIENDS: blue-jacket golden bull driver on screen LEFT turning toward his companions just starting to smile, yellow-helmet chestnut horse courier at CENTER gently bumping his left upper arm/shoulder against the smaller white-helmet pigeon courier at RIGHT in a red vest/red delivery backpack. The pigeon leans his upper shoulder back toward the horse. Horse eyes lowered sideways to meet the pigeon's raised eyes, showing a little shared laugh together. Faces are tender and personal, quiet smiles in their early stages, not a staged portrait or three people shouting. Keep the bull distinct on left, half-length, all three faces intact. The horse's BLACK work glove has ALREADY dropped loosely along his thigh, clear of the device. The receiver is clipped to his left-front belt at the same position as ref 1, screen already dark with one small red indicator. Both of pigeon's WHITE wings lie folded straight down neatly against his own red vest/backpack. No wing or hand reaches anywhere near the receiver, no hand gesture. The gentle shoulder contact and mutual gaze are the only main actions; leave actual unified upward gaze to the next shot. Keep identifiable pink-flowered storefront and a sliver of gold market board at right; little soft background activity, warm sea-side light, fur and fabric detail from references. Camera height between chest and eye level, horizontal composition, enough space at edges for 5 percent crop. No added typography, overlays, panels or subtitles.",
+      "refs": [
+        {
+          "order": 1,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/2026-12-06-v012/017-思匆与马去对上目光.png",
+          "use": "同侧原双人构图、马去思匆造型、海边街景和光线",
+          "sha256": "404fc5bcde940e63a79f6363aebb4d9f1f45685024425438d38da5e14d778722"
+        },
+        {
+          "order": 2,
+          "path": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/019-三人并肩幸福仰望.png",
+          "use": "下一镜三人脸部、左右关系与靠肩距离，当前镜保持更宽",
+          "sha256": "ea795192383640a4975f56d3cbb18df56339a5a002181509f238ebc826a10496"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-33742dac-3c3a-46c4-b4ad-78ec8d86d749.png",
+      "target": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/018-三人靠肩相视而笑.png",
+      "native": [
+        1672,
+        941
+      ],
+      "size": [
+        1344,
+        756
+      ],
+      "originalSha256": "899474eda66796578a1d5d9c5787affaf790b037213b498f2707d0fed9ddd84c",
+      "sha256": "6480f8704ebd5fcb9b909013e778daab2a4897ab3be45994248173da75ef5e30",
+      "channel": "内置 image_gen",
+      "transparent_background": false,
+      "post": "原图居中裁至1664 × 936，再取左上角坐标(150,0)、尺寸1344 × 756的三人中近景，无缩放。",
+      "status": "candidate",
+      "检查": "按键后的三人中近景，马去与思匆相视，牛来看向他们；同侧衔接019三人仰望。"
+    }
+  ]
+}

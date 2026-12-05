@@ -1,0 +1,19 @@
+{
+  "status": "adopted",
+  "file": "3d-turnaround.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "adoptedReference": "portraits/三红一白领针-亮珐琅切角-特写.png",
+  "base": "archive/2026-12-04-v006/3d-turnaround.png",
+  "clothRestoration": {
+    "channel": "内置 image_gen",
+    "file": "archive/生成记录/2026-12-04-双翻领布纹修复.png",
+    "prompt": "Precisely edit the two small round red and ivory lapel pins on this 1536x1024 scarred wolf turnaround: remove both pins completely and locally restore the underlying dark suit cloth, weave, shading and folds. Front pin centered (375,203), profile centered (720,205). The fabric must be clean and uninterrupted in those two spots. Keep all rest of all three figures and framing exactly aligned with this source. No jewelry or replacement insignia. The blank cloth patches will be composited into the original. Output the same complete image.",
+    "references": [
+      "archive/2026-12-04-v006/3d-turnaround.png"
+    ]
+  },
+  "postprocess": "从用户指定的亮珐琅切角特写提取实际徽章像素，用多边形蒙版、亚像素采样、侧视仿射变换与轻微接触阴影合成。正面徽章约22像素宽，侧面约19像素宽。旧环形徽章区域从生成的无徽章图羽化恢复布纹；其余画面沿用原三视图。"
+}

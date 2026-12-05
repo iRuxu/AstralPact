@@ -1,0 +1,16 @@
+{
+  "channel": "内置 image_gen",
+  "status": "candidate",
+  "file": "portraits/三红一白领针-机械结构-特写.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "references": [
+    {
+      "file": "portraits/三红一白领针-亮珐琅切角-特写.png",
+      "role": "编辑底图与构型参考"
+    }
+  ],
+  "prompt": "Edit this lapel pin macro only. Preserve framing and recognizable silhouette of three red uprights crossed by one white horizontal, exact spacing and height hierarchy (very long rightmost), preserve fabric. REDESIGN THE FULL LENGTH OF ALL FOUR PIECES as visibly precision-machined mechanical hardware. Along each red bar from top to bottom, use a continuous inset rich-red enamel strip inside a dark graphite CNC-machined channel with clearly visible stepped side rails and machined longitudinal grooves. Keep red the dominant readable color on all three. Make the white crosspiece a deep three-dimensional satin-ceramic-faced structural beam, white across the length, with a stepped brushed titanium lower flange and fine machined bevels. At each crossing show one discreet geometric interlocking saddle under the white beam and a hairline assembly seam, integral to the beam. Machining detail and structural thickness should be visible across the entire emblem, especially along its midsections, with layered construction and real contact shadows. Keep the assembly refined, compact, and plausibly wearable; no surrounding plate, lighting effects, sci-fi glow, extra strokes, lettering or prominent screws. Realistic cinematic macro on the same dark charcoal jacket."
+}

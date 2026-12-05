@@ -1,0 +1,580 @@
+{
+  "sequence": "第二集·第三场 006–020",
+  "batch": "2026-12-05",
+  "channel": "内置 image_gen",
+  "parameters": {
+    "transparent_background": false,
+    "requestedFrame": "16:9 横屏"
+  },
+  "status": "candidate",
+  "frames": [
+    {
+      "id": 6,
+      "file": "006-思匆走过路牌回望.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本镜第一轮场景、交通、白鸽外观与原始构图 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nA very precise blocking correction in the first image. Landscape wide establishing street. Walk the feathered courier AWAY FROM THE BILLBOARD. His feet point LEFT and his long tail and red backpack trail toward the RIGHT, body travelling left, down the sidewalk, away from the gold board. His neck turns back and beak projects strongly to the RIGHT. His gaze and his pupils point at the physical billboard on the FAR RIGHT of the image, in the exact opposite direction of his feet. A curious interrupted step. He is NOT looking at the camera or to the left. Board remains in place along the right sidewalk and uphill palace stays in view. Close the beak slightly. Leave some airy space on the LEFT for him to walk into. White helmet with black slots, square brick-red parcel backpack and feathered wings. No phone yet. Red upward curve on the sign has not reached the ceiling.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/006-思匆走过路牌回望.png",
+          "use": "本镜第一轮场景、交通、白鸽外观与原始构图",
+          "sha256": "4039941568390df94dbe851140c3aacb5416f90dc0f663bbd17745db595ac942"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-25208a52-ddf5-46b3-bbcb-c80cf7abfadd.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "3bd4bf21c662d85793830aa5c199d932051e3e7026b4b53d1990ed9291ebcfc1",
+      "sha256": "0e691e26c26c27d2b90f0b8d8f14683206b0101c20d12daca8cbf387b34bf8ca",
+      "status": "candidate"
+    },
+    {
+      "id": 7,
+      "file": "007-思匆折返掏手机.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧6，作为本段人物、场地及动作衔接参考 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nA closer true profile medium shot beside the board. Same morning and kit. The pigeon has doubled back to the base of the sign and halted, his red bag lags and water bottle on its side rocks. Head lowered, from his own breast pocket he is retrieving one plain dark smartphone in a white feathered wing. Both the screen and hands are PRIVATE to the pigeon; his eyes alternate between phone and sign. Different camera distance from ref1, freeze a motivated transition rather than posing.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/006-思匆走过路牌回望.png",
+          "use": "本次关键帧6，作为本段人物、场地及动作衔接参考",
+          "submittedProjectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+          "sha256": "4039941568390df94dbe851140c3aacb5416f90dc0f663bbd17745db595ac942"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-da5c1058-5d00-4765-85e2-2b36219ef66e.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "c1c3241ca390e020fa6bfa9ecb719af277d2dac590e889cde563dad1ba318d59",
+      "sha256": "6a33d06a683bd1c0971b106e3166da0e04b6a0b5932f799d4eb18e2b066e7198",
+      "status": "candidate"
+    },
+    {
+      "id": 8,
+      "file": "008-翼尖确认买入.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本镜初版，锁定白翼点触位置、手机外形和屏幕空间关系 / 2. 本次关键帧7，作为本段人物、场地及动作衔接参考.\nOnly change pixels of the smartphone screen in reference 1. Design a spare FICTIONAL finance app order confirmation overlay covering ENTIRE phone display, using an elegantly simple full-screen warm off-white dialog with a quiet red upward sparkline and one large red rounded bottom button. There are EXACTLY FOUR Chinese characters in this entire smartphone display: heading 确认 and button 买入, each only once. NO OTHER characters. No names of issuers, stock codes, numbers, ticker, prices, percentages, time or navigation or other tab. The city billboard up behind stays identical. The white feather tip is touching the red 买入 button at the same position as before. Maintain the authentic feature animation CG composition, daylight, depth of field, phone and feathers from the original.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/008-翼尖确认买入.png",
+          "use": "本镜初版，锁定白翼点触位置、手机外形和屏幕空间关系",
+          "sha256": "9c69620dd7da25655475e2bc738f7dbd04a7e026d96a43e41b12aa040ed4c706"
+        },
+        {
+          "order": 2,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/007-思匆折返掏手机.png",
+          "use": "本次关键帧7，作为本段人物、场地及动作衔接参考",
+          "sha256": "6a33d06a683bd1c0971b106e3166da0e04b6a0b5932f799d4eb18e2b066e7198"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-d5543f93-da30-4c1c-b6e7-85519c98a600.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "e92b29c6c0a77c10cd0e2009ab6fb853e9a7bf9b4e989ba2a0d508acdbe37e9d",
+      "sha256": "d1df39a1336c598f761a1dc3575d821eed20f47cea93fde7d941d6edf1cc8d16",
+      "status": "candidate"
+    },
+    {
+      "id": 9,
+      "file": "009-手机成交大屏涨停.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本镜初版，锁定白翼点触位置、手机外形和屏幕空间关系 / 2. 本次关键帧6，作为本段人物、场地及动作衔接参考 / 3. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nMatch the previous over-shoulder composition but widen and change focus to payoff. Pigeon's white wing with his phone LOW FOREGROUND shows only a legible green/neutral confirmation 已成交. The larger HIGH right GOLD outdoor board behind it is sharp, featuring aerospace spacecraft, red graph has reached a horizontal red ceiling with a red label 涨停 clearly readable. Only these two story-bearing texts must be correct. The animal bystanders have begun looking up. Frame on the eyeline of the pigeon, bottom left edge of white helmet, one phone. Do not conflate the two different displays. AFTER purchase. Replace the FULL phone interface with a simple light neutral receipt of a green check and THREE Chinese characters 已成交. No fabricated company names, ticker, numbers, dates, times or prices. Billboard readable 涨停. Judge legibility at small-screen size.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/008-翼尖确认买入.png",
+          "use": "本镜初版，锁定白翼点触位置、手机外形和屏幕空间关系",
+          "sha256": "9c69620dd7da25655475e2bc738f7dbd04a7e026d96a43e41b12aa040ed4c706"
+        },
+        {
+          "order": 2,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+          "use": "本次关键帧6，作为本段人物、场地及动作衔接参考",
+          "sha256": "0e691e26c26c27d2b90f0b8d8f14683206b0101c20d12daca8cbf387b34bf8ca"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-613777bd-10d5-41db-8f10-dd7e619ef187.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "04e086769617c2aaff41de5c3ccdecfec8cc620c4808a4ae91d7e4bd25559fa6",
+      "sha256": "1859a6097ea91e0d71a788b4e38ca06f1200ff2538b90ed3be9ee63da31a8241",
+      "status": "candidate"
+    },
+    {
+      "id": 10,
+      "file": "010-思匆踮脚招呼好友.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧6，作为本段人物、场地及动作衔接参考 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 同场街区、牛来马去身份、身形、装备与银车位置.\nPigeon medium with space to look across. He has put his phone away, rises on toes, red bag behind him, waves one white wing over shoulder height and calls across the road, beak open in delighted recognition. In middle distance viewed from behind, horse's yellow helmet and the bull's two small horns identifiable, still walking uphill away from him, they have not turned yet. Keep his wing sweeping toward his friends and distinct from his cheek. No high five or touching yet. Cool clear morning.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/006-思匆走过路牌回望.png",
+          "use": "本次关键帧6，作为本段人物、场地及动作衔接参考",
+          "submittedProjectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/006-思匆走过路牌回望.png",
+          "sha256": "4039941568390df94dbe851140c3aacb5416f90dc0f663bbd17745db595ac942"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 3,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "同场街区、牛来马去身份、身形、装备与银车位置",
+          "sha256": "88bba5205f378f23e7427f43044043e540c87b847f3a10d4f01599f279f9e44f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-f50ce838-3453-4bbc-ab7e-1c0e68a49263.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "5c81671e7cf3a2bb1dff6d82d1da8cf907f770d34631feff1a7af0b732d9aa13",
+      "sha256": "13e1e59e24f84ef6bbf27d82fb9722ccd92de250f876e6983c173a5bad004284",
+      "status": "candidate"
+    },
+    {
+      "id": 11,
+      "file": "011-牛来马去应声回头.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 同场街区、牛来马去身份、身形、装备与银车位置 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 本次关键帧10，作为本段人物、场地及动作衔接参考.\nReverse-response eye-line medium shot of two friends WALKING away and looking back. Golden bull screen LEFT, brown horse screen centre to right. Horse turns FIRST, gently taps bull on near shoulder with BLACK GLOVE; golden bull half turns. At near right border, small out-of-focus white pigeon wing pointing to the gold market board, as if calling his friends. Both turn to meet the pigeon's gaze. Geometry luminous Mediterranean trading street, blue bay, purple palace, no straight lineup or high five yet. Action midway, not camera-facing presenters.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "同场街区、牛来马去身份、身形、装备与银车位置",
+          "sha256": "88bba5205f378f23e7427f43044043e540c87b847f3a10d4f01599f279f9e44f"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 3,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/010-思匆踮脚招呼好友.png",
+          "use": "本次关键帧10，作为本段人物、场地及动作衔接参考",
+          "sha256": "13e1e59e24f84ef6bbf27d82fb9722ccd92de250f876e6983c173a5bad004284"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-67933e85-cc83-4997-b509-47bc56c4a633.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "d8e6bba62bb9487b5d6853261f5bd364f35d7c809a2a7a463ba2678d6f56642e",
+      "sha256": "4644000ca72fcd744b91a85cddbdd0fc2b31758db60f715a0e045dec51db6372",
+      "status": "candidate"
+    },
+    {
+      "id": 12,
+      "file": "012-马去与思匆先击掌.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧13，作为本段人物、场地及动作衔接参考 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备.\nMove back one beat before the group slap. Tight, asymmetric angled medium on brown horse screen centre in yellow helmet and white pigeon screen right, his bright red pack; they rush together. Horse's ONE raised black-gloved palm just meets pigeon's ONE white wing tip, anatomically joined to its own body. They shout their FIRST short celebratory cheer, exchanging glances. The golden bull in blue is two steps BACK in the left middle distance, arriving late, his hands are down. Morning, NOT the final three-person high-five.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/013-三位好友击掌欢呼.png",
+          "use": "本次关键帧13，作为本段人物、场地及动作衔接参考",
+          "sha256": "21bb40930caedcb2c77b39a5e87d89fc9f40e3cb64a79ff6593bd18e05461591"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-e134dccd-6418-4868-8521-1c4b4510bfb3.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "44e6fa02e0f3f7031e62fc3e87a6bc59edb9a0e151912921e9cbee58ba591c45",
+      "sha256": "678428094ff72048cff0909addde668430272b807731bd93e838b05b452c43ef",
+      "status": "candidate"
+    },
+    {
+      "id": 13,
+      "file": "013-三位好友击掌欢呼.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 同场街区、牛来马去身份、身形、装备与银车位置 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 牛来金黄色牛脸、短灰角、蓝夹克和工作装 / 4. 马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备.\nHero anchor for the three friends, waist-up medium wide cinematic nine-by-sixteen turned landscape i.e. WIDTH 16 HEIGHT 9. Bright clear second-day daytime in the SAME Mediterranean space. With joyful natural forward motion the sturdy GOLDEN BULL on image LEFT arrives half a beat late, extends one bare golden hand into the centre. The brown HORSE in centre and the white PIGEON on image RIGHT are already holding one black gloved hand / one white feathered wing up waiting; all THREE meet in one celebratory team hand slap slightly above chest level, clearly THREE separate anatomically connected limbs. Keep each species clearly distinct; tousled timing, bent elbows, leaning torsos, cheeks lifted, laughing with each other rather than the camera. Exactly three featured adults, passersby only as distant defocused extras. Gold framed sign on right edge, sea to left and purple hill building behind. Equal tall bull and horse, shorter adult pigeon. Horse's SINGLE pager always clipped at HIS own left front hip, near the pigeon on viewer right.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "同场街区、牛来马去身份、身形、装备与银车位置",
+          "sha256": "88bba5205f378f23e7427f43044043e540c87b847f3a10d4f01599f279f9e44f"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/牛来-司机/3d-turnaround.png",
+          "use": "牛来金黄色牛脸、短灰角、蓝夹克和工作装",
+          "sha256": "eb8ce59bad056f74a67cb9fcfb581a806ddcfda6d52e47357dcff9d7daad7952"
+        },
+        {
+          "order": 4,
+          "projectPath": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-b0be43f5-f86f-466e-a402-117fcb132292.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "2fc148dc14910c81609eb02aa4d328832471945f8ae728ffba3a99440201b583",
+      "sha256": "21bb40930caedcb2c77b39a5e87d89fc9f40e3cb64a79ff6593bd18e05461591",
+      "status": "candidate"
+    },
+    {
+      "id": 14,
+      "file": "014-牛来指向屏中飞船.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧13，作为本段人物、场地及动作衔接参考 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 街区与金色广告牌、航天画面和海湾坡道位置.\nContinue the celebration with a new three-quarter medium angle; three hands now separate. At image LEFT the bull in blue joyfully POINTS UPWARD with his extended right index toward the on-screen spacecraft, looking between the screen and the horse as he delivers his two excited lines. The centre horse with yellow backpack turns to bull with a wide amused smile. On image right, the shorter white pigeon in red tracks the pointing hand. The spacecraft is ONLY an ad on a physical golden board. No real rockets, no subtitle, no speech bubbles. Visibly distinct action from the previous slap.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/013-三位好友击掌欢呼.png",
+          "use": "本次关键帧13，作为本段人物、场地及动作衔接参考",
+          "sha256": "21bb40930caedcb2c77b39a5e87d89fc9f40e3cb64a79ff6593bd18e05461591"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 3,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/002-街头航天宣传.png",
+          "use": "街区与金色广告牌、航天画面和海湾坡道位置",
+          "sha256": "82d92c801e4c3fb23df9590d758318a5ab457838332b754f65f37fb08ea95a25"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-7f2b8161-6ced-4ab7-ae37-7aeab8c3695b.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "f75bb022af2c30fc26030fa7852909857d67dccfa1a6f97177e182026e4adcbc",
+      "sha256": "2ad4d230cf35e2c97c86424ff56c190840497e64ef43fa2301e9b30359b186e9",
+      "status": "candidate"
+    },
+    {
+      "id": 15,
+      "file": "015-思匆颠箱笑着附和.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧13，作为本段人物、场地及动作衔接参考 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nShort-lens intimate upper-torso reaction centred on white pigeon breaking into impish happy laughter as he hikes his shoulders to bounce his own red boxy DELIVERY BACKPACK once, one white wing hooking its harness strap, leaning into his friends to his left, beak open delivering his joke. Black helmet strap, white helmet, red reflective vest. Soft hint of yellow horse looking at him on frame LEFT; gaze to friend not viewer. No handshake, no grimace, no misplaced helmet or yellow pack on pigeon.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/013-三位好友击掌欢呼.png",
+          "use": "本次关键帧13，作为本段人物、场地及动作衔接参考",
+          "sha256": "21bb40930caedcb2c77b39a5e87d89fc9f40e3cb64a79ff6593bd18e05461591"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-c96cb59f-0dc7-4747-8f10-b2ac48ee1755.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "44ea6d9e257d241e102c74ce7d80b200f7b493b6a3133f4cda9af2a854f34301",
+      "sha256": "3ee5159a5734e1d7570e09eecf7e01fab1ba68dffc44805d1070f51d9db44eba",
+      "status": "candidate"
+    },
+    {
+      "id": 16,
+      "file": "016-数日后人潮涌上坡.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧13，作为本段人物、场地及动作衔接参考 / 2. 街区与金色广告牌、航天画面和海湾坡道位置 / 3. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nA motivated hard cut SEVERAL DAYS LATER, wide rear-side establishing shot. Warmer afternoon sun rather than prior cool morning, long shadows, much denser CLOTHED ANIMAL crowd in varied strides running uphill toward the purple crystalline exchange, while the three friends remain at the SIDEWALK near the gilt ad screen off right. Identify the trio in quieter near foreground by blue bull jacket, brown horse yellow helmet & yellow insulated box, white pigeon white helmet and RED courier pack. The billboard mounted against shop at frame right and ocean at left, crowded curved sunlit slope leading to hilltop exchange, no staging around a camera; no humans. This is a wide geography cut, not a repetition of the celebration.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/013-三位好友击掌欢呼.png",
+          "use": "本次关键帧13，作为本段人物、场地及动作衔接参考",
+          "sha256": "21bb40930caedcb2c77b39a5e87d89fc9f40e3cb64a79ff6593bd18e05461591"
+        },
+        {
+          "order": 2,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/002-街头航天宣传.png",
+          "use": "街区与金色广告牌、航天画面和海湾坡道位置",
+          "sha256": "82d92c801e4c3fb23df9590d758318a5ab457838332b754f65f37fb08ea95a25"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-8af13804-4b39-47f6-994f-278f8db39ccf.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "408102e0cfea3dd9930f051edc5d52e19b9e141f0c1b4c29788737cc4585325d",
+      "sha256": "de4d4783ab192a205b69a04ce5194c1d3f91e66c1c37526651f984e32613c375",
+      "status": "candidate"
+    },
+    {
+      "id": 17,
+      "file": "017-马去左腰接单器响.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧20，作为本段人物、场地及动作衔接参考 / 2. 同场街区、牛来马去身份、身形、装备与银车位置 / 3. 马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备 / 4. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 5. 本次关键帧19，作为本段人物、场地及动作衔接参考.\nSeveral days later warm light. Medium frontal composition framing the horse from helmet to upper thighs, face and pager visible together, pigeon beside HIS left side at image right, bull loosely at image left. Incoming order. One rugged dark compact pager with turquoise active display/teal bell indicator attached at HORSE'S OWN left FRONT belt (viewer RIGHT of belt buckle). Horse glances DOWN to the sound. His two black-gloved hands and pigeon's two folded white wings are visibly AWAY from the controls. Warm, subtly interrupted smile. Do not add a red indicator yet. Pigeon has not reached at all yet. Match the same single angular black casing and horizontal status lamp of reference 5; before the button press this lamp is turquoise, not red.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/020-三人并肩幸福仰望.png",
+          "use": "本次关键帧20，作为本段人物、场地及动作衔接参考",
+          "submittedProjectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/020-三人并肩幸福仰望.png",
+          "sha256": "c3fd4b5d7e63f860dae55a6d525978766026c10112750f42dc4bac7291273d22"
+        },
+        {
+          "order": 2,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "同场街区、牛来马去身份、身形、装备与银车位置",
+          "sha256": "88bba5205f378f23e7427f43044043e540c87b847f3a10d4f01599f279f9e44f"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        },
+        {
+          "order": 4,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 5,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/019-思匆按键亮红灯.png",
+          "use": "本次关键帧19，作为本段人物、场地及动作衔接参考",
+          "sha256": "248613ca8aa7738fa0d6d9d1cfc4eb7c085973045c5817a100a574184e960feb"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-ba850314-d251-4a70-89ac-700cc0ae5a37.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "df6c7ad3400fe75082c5c7889ce46c1a9d8adb382946dd407cfd402d9be958eb",
+      "sha256": "10c2f88d01fd37791420f0e4984e4a205270be18d5a17446bd63402e319721f1",
+      "status": "candidate"
+    },
+    {
+      "id": 18,
+      "file": "018-思匆与马去对上目光.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本次关键帧20，作为本段人物、场地及动作衔接参考 / 2. 本次关键帧19，作为本段人物、场地及动作衔接参考 / 3. 马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备 / 4. 思匆的白鸽面部、白盔、红箱、白色羽翼形态.\nFrontal two-shot, waist-up inclusive of the belt, one beat BEFORE pressing. Ma Qu the yellow-clad horse on image left/centre turns his head toward Si Cong the red-clad white pigeon on his anatomical left, viewer right: the two make eye contact and grin warmly. White wing dips below toward the belt but STOPS several centimetres short of contact; pager clipped to horse's own LEFT FRONT HIP at viewer right of buckle still shows teal light, not red. His dark-gloved hands remain relaxed clear of the belt. Partial blurred blue bull sleeve only at far left. Warm light matching the closing scene.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/020-三人并肩幸福仰望.png",
+          "use": "本次关键帧20，作为本段人物、场地及动作衔接参考",
+          "submittedProjectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/020-三人并肩幸福仰望.png",
+          "sha256": "c3fd4b5d7e63f860dae55a6d525978766026c10112750f42dc4bac7291273d22"
+        },
+        {
+          "order": 2,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/019-思匆按键亮红灯.png",
+          "use": "本次关键帧19，作为本段人物、场地及动作衔接参考",
+          "sha256": "248613ca8aa7738fa0d6d9d1cfc4eb7c085973045c5817a100a574184e960feb"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        },
+        {
+          "order": 4,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-3bac14d5-28bf-4e48-ae8b-418e1c21457e.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "6dafc4bfca4bba5acbe3176007d5e31b62eda78ab648aa502f16c20f95d88037",
+      "sha256": "404fc5bcde940e63a79f6363aebb4d9f1f45685024425438d38da5e14d778722",
+      "status": "candidate"
+    },
+    {
+      "id": 19,
+      "file": "019-思匆按键亮红灯.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 同场街区、牛来马去身份、身形、装备与银车位置 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备.\nA completely NEW cinematic TIGHT INSERT after warm afternoon hard cut: only the lower ochre-yellow jacket and belt buckle of the horse Ma Qu, largely on image LEFT. One black rugged rectangular order terminal clipped firmly vertically to HIS anatomical LEFT FRONT HIP (on screen just RIGHT of central buckle). From screen RIGHT, white pigeon Si Cong's single WHITE FEATHER-TIPPED WING, attached to the brick RED courier vest visible at the right border, presses the small hard SIDE BUTTON on the HORSE'S belt device. Show the precise instant of contact. Device indicator clearly illuminated solid RED with a tiny red glow against black shell, display otherwise dark. No turquoise, cyan or green light. Horse's black gloved hand hangs clearly OUT OF THE WAY on far left or outside crop. The pigeon is the ONLY actor pressing, never a human finger or horse glove. Sunlit street behind in a smooth natural blur. Belt-close angle only; NOT a phone in hand; no disembodied extra hands or subtitle. Keep visible a little of both owners' neighboring garments for attribution.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/003-马去叫住牛来.png",
+          "use": "同场街区、牛来马去身份、身形、装备与银车位置",
+          "sha256": "88bba5205f378f23e7427f43044043e540c87b847f3a10d4f01599f279f9e44f"
+        },
+        {
+          "order": 2,
+          "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+          "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+          "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+        },
+        {
+          "order": 3,
+          "projectPath": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+          "use": "马去马脸白纹、黄盔、黄背箱、黑手套与左腰设备",
+          "sha256": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-ee2a5f22-a457-4f8b-a9fc-7e8f1cebc7f8.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "419a3bab8e72f13e627b52215db5d16b7a43ac5a96287cd01c1bceb7fc628813",
+      "sha256": "248613ca8aa7738fa0d6d9d1cfc4eb7c085973045c5817a100a574184e960feb",
+      "status": "candidate"
+    },
+    {
+      "id": 20,
+      "file": "020-三人并肩幸福仰望.png",
+      "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 本镜第一轮角色表情、金色阳光、三人站位与场景 / 2. 本次关键帧19，作为本段人物、场地及动作衔接参考.\nMatch reference 1 exactly for the three identities, cloudy pink flowering street, positions and their genuinely happy smiles looking up at the same screen to viewer right. This is the final reaction immediately AFTER white pigeon pressed the pager OFF in reference 2. Capture the horse leaning one shoulder gently against the pigeon, as three close friends. Compose a more intimate tighter MEDIUM CLOSE-UP on the three SMILING FACES like an 85 mm lens: bull left, horse center, pigeon right, with face and horns/helmets fully in frame. The bottom crop MUST be between the ribs and shoulders on ALL THREE. Every character's belt is completely out of view. No visible electronic device or phone anywhere on the characters. The only screen allowed is the existing gold public billboard at far right, defocused. Keep all faces sharp and distinctive, naturally warm and relaxed; eyes shine with happiness. NO new joke or exclamatory poses.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+      "refs": [
+        {
+          "order": 1,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/archive/生成记录/2026-12-05-三位好友过程稿/020-三人并肩幸福仰望.png",
+          "use": "本镜第一轮角色表情、金色阳光、三人站位与场景",
+          "sha256": "c3fd4b5d7e63f860dae55a6d525978766026c10112750f42dc4bac7291273d22"
+        },
+        {
+          "order": 2,
+          "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/002-数日狂热与接单播报/019-思匆按键亮红灯.png",
+          "use": "本次关键帧19，作为本段人物、场地及动作衔接参考",
+          "sha256": "248613ca8aa7738fa0d6d9d1cfc4eb7c085973045c5817a100a574184e960feb"
+        }
+      ],
+      "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-8799b548-778d-48c2-8c93-ab9df2c857b9.png",
+      "native": [
+        1672,
+        941
+      ],
+      "pixels": [
+        1664,
+        936
+      ],
+      "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+      "nativeSha256": "dd44cf4a72a6f0ee06ea0ef744e004c99cdc55a8277a1e0a591d3fde24c55bb6",
+      "sha256": "ea795192383640a4975f56d3cbb18df56339a5a002181509f238ebc826a10496",
+      "status": "candidate"
+    }
+  ]
+}

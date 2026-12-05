@@ -1,0 +1,16 @@
+{
+  "channel": "内置 image_gen",
+  "status": "candidate",
+  "file": "portraits/三红一白领针-钛金属切角-特写.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "references": [
+    {
+      "file": "portraits/三红一白领针-亮珐琅切角-特写.png",
+      "role": "编辑底图，锁定构型与比例"
+    }
+  ],
+  "prompt": "Precisely edit this approved enamel lapel pin macro. Keep original framing, same suit fabric and lighting, and exact outline, width, spacing, sweep and relative lengths of the three ruby red upright bars and one long white horizontal crossbar, especially the long right upright. Retain the existing flat chamfered end faces. Refine the pin as premium futuristic industrial jewelry. Swap warm metal edging for thin precision-machined dark titanium with selective bright platinum chamfer highlights. Subtly emphasize parallel polished edge facets and fine satin metal on the terminal faces. Red enamel a rich clean vivid ruby with elegant restrained linear highlights. Crossbar neutral cool porcelain white, clean and clearly white throughout, with a fine silver bevel. Make the four pieces look manufactured and integrated into one carefully crafted lapel ornament. No text, extra strokes, hardware, plate, colored lights, luminous glow or circuitry, no change to the clothing or crop. Only retouch the actual pin."
+}

@@ -1,0 +1,37 @@
+{
+  "id": 6,
+  "file": "006-思匆走过路牌回望.png",
+  "prompt": "Edit the referenced scene for the animated film Astral Pact. Deliver ONE standalone edge-to-edge HORIZONTAL 16:9 cinematic keyframe, wide landscape composition with safe 5% crop clearance. Image references in exact order: 1. 街区与金色广告牌、航天画面和海湾坡道位置 / 2. 思匆的白鸽面部、白盔、红箱、白色羽翼形态 / 3. 仅用于电影CG材质与光照细节.\nEstablishing wide shot from the downhill sidewalk, clear cool morning, trees cast light diagonal shadows. Only ONE identifiable foreground protagonist: white pigeon courier crossing from left toward right past the golden advertising board, his brick-red parcel pack swinging. He has just overtaken the board, feet keep moving right, neck twists BACK to glance at it over his shoulder. Stage the board just behind him at frame right so the backward glance makes sense (pigeon moving toward camera down the sidewalk). No yellow horse or golden bull in sight. A few background animals go about their day. Road bend / ocean / ad / uphill palace identical to setting ref. Board shows the SPACECRAFT inside the advertisement with the red rising price graph below, still rising, NOT limit-up yet.\nRender with the polished feature-film 3D CG of this production: richly resolved fur or white feathers, weighted woven uniforms, coloured metal, soft cinematic sunlight and natural contact shadows. Physically coherent limbs and emotions. All visible people are clothed anthropomorphic animals. No human faces, no split views, no montage, no captions, no watermark. Where an outdoor ad is seen, only the physical board displays the spacecraft/wormhole/trailing rising red graph, optional existing Chinese title 三千年后的船票. Make the shot fill the frame.",
+  "refs": [
+    {
+      "order": 1,
+      "projectPath": "storyboard/002-第二集-光之王/003-交易所与城市街巷·日至数日后/001-多屏行情与牛马入场/002-街头航天宣传.png",
+      "use": "街区与金色广告牌、航天画面和海湾坡道位置",
+      "sha256": "82d92c801e4c3fb23df9590d758318a5ab457838332b754f65f37fb08ea95a25"
+    },
+    {
+      "order": 2,
+      "projectPath": "assets/characters/07-其他散户/思匆/3d-turnaround.png",
+      "use": "思匆的白鸽面部、白盔、红箱、白色羽翼形态",
+      "sha256": "d8990857286238d7168e53a3fd0741394873db590761cf91fef9b3752000094f"
+    },
+    {
+      "order": 3,
+      "projectPath": "storyboard/001-第一集-负和游戏/001-宫殿开场/001-宫城听政与宴后理事/005-龙后低眸侧颜.png",
+      "use": "仅用于电影CG材质与光照细节",
+      "sha256": "31fe336a5e72248093207caf7246377979e7aec732365e567c81f3018ae236f2"
+    }
+  ],
+  "source": "/Users/iruxu/.codex/generated_images/01a246bd-5e64-7d21-9bb4-73585a666486/exec-d2c00e1f-cafe-4ce4-8c50-fa98adb92c32.png",
+  "native": [
+    1672,
+    941
+  ],
+  "pixels": [
+    1664,
+    936
+  ],
+  "postprocessing": "居中裁切为精确16:9，无拉伸或放大",
+  "nativeSha256": "c259229e432c2b8c6158e803f1ae072053c12a7e7952de8b998c9388d7d5c6bb",
+  "sha256": "4039941568390df94dbe851140c3aacb5416f90dc0f663bbd17745db595ac942"
+}
