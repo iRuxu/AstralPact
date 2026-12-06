@@ -1,0 +1,36 @@
+{
+  "name": "星币",
+  "tags": [
+    "实体道具",
+    "货币",
+    "花夏星"
+  ],
+  "note": "花夏星的流通货币。左为八芒星正面，右为花卉背面。",
+  "mainImage": "both",
+  "images": [
+    {
+      "id": "both",
+      "file": "index.png",
+      "label": "星币正反面对照",
+      "category": "angle",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/2026-12-07-星币正反面.json"
+    },
+    {
+      "id": "obverse",
+      "file": "angles/01-正面-八芒星.png",
+      "label": "正面 · 八芒星",
+      "category": "angle",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/2026-12-07-星币正反面.json"
+    },
+    {
+      "id": "reverse",
+      "file": "angles/02-背面-花.png",
+      "label": "背面 · 花",
+      "category": "angle",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/2026-12-07-星币正反面.json"
+    }
+  ]
+}

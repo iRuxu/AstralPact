@@ -1,0 +1,117 @@
+{
+  "asset": "星币",
+  "date": "2026-12-07",
+  "channel": "内置 OpenAI ImageGen，附图编辑",
+  "transparentBackground": false,
+  "originalRecord": "archive/生成记录/2026-12-07-金银星币.json",
+  "prompt": "总览由已认可的两张八芒星正面与本次两张重瓣茉莉背面拼合。\n\n金币背面\nUse case: precise-object-edit. Feature-film 《星契》, single square macro prop reference. Edit the existing GOLD coin REVERSE photograph supplied as image 1. Exactly match its complete round silhouette, location, scale and margins in the square, champagne gold, rope-work inner rim and radial ticks, brushed gold field, near-black backdrop, upright orthographic view, raking light, small right bud and airy sweep of the lower stem. Change the engraved flower to a distinctive, exceptionally beautiful DOUBLE ARABIAN JASMINE (Jasminum sambac, double-flowered). One principal bloom about the same size as the original, mostly face-on with a very slight three-quarter tilt. Give it the unmistakable soft, compact silhouette of double jasmine: roughly three staggered tiers of rounded oval spoon-shaped petals; broad soft outer petals, shorter cupped middle petals, a small heart of a few folded oval petals nestled together. Individual petals should look like overlapping round tipped paddles, readable in silhouette, with open breathing room between the bloom, small closed bud on the right and two smooth-edged ovate jasmine leaves below. Preserve the graceful look of the original stem and the original placement while giving the leaves an appropriate smooth contour. Use fine, delicate chase lines that follow the turn of each petal, satin ridges above matte coin field, subtle dark recesses. The design is integral gold die-struck BAS-RELIEF, elegantly restrained, not a real flower on top of a coin. No exposed cluster of stamens, no rose spiral, no pointed lotus petals, no peony frills, no gold paints, no colored enamel. Do not add typography, stars, denominations or symbols. Output exactly one fully visible coin reverse centered in a square.\n\n银币背面\nUse case: precise-object-edit. Single square SILVER coin reverse, high-end cinematic 3D macro asset for 《星契》. Image 1 is the edit target: retain its coin placement, complete round outline with full peripheral margins, silver pearl-bead rim, fine silver edge, quiet frosted grey field, black studio background, frontal camera and raking light. Image 2 is a botanical reference ONLY for the newly designed double Arabian jasmine and its spring of two smooth leaves and one closed bud to the right. Replace the entire old open five-petalled floral engraving on image 1 with the sister mint's layered double jasmine from image 2. One round-faced, slightly tilted blossom gracefully supported on the curved sprig, 3 staggered tiers of broad satin oval petals with softly rounded tips surrounding tiny tucked inner petals; use similar bloom size, readable overlapping petal silhouettes, gently chased hairline details, outer leaves smooth with a thin midrib. Keep the label-free uncluttered design, single monochrome silver with silvery highlights on petal rims, soft pewter shadows; everything a shallow minted silver relief. Aim for a delicate, luminous bloom. Preserve image 1's silver palette and bead edge with no gold color or rope trim; no exposed stamens, no rose spiral, no lettering or stars. Output exactly one fully visible silver coin reverse on the same almost black studio background as image 1 in a square.",
+  "outputs": {
+    "angles/01-正面-八芒星.png": {
+      "sourceRecord": "archive/生成记录/2026-12-07-金银星币.json",
+      "size": [
+        1920,
+        1920
+      ],
+      "status": "adopted",
+      "processing": "沿用认可的独立正面 PNG。"
+    },
+    "angles/02-背面-花.png": {
+      "sourceFile": "archive/生成记录/2026-12-07-重瓣茉莉/金币背面-原始.png",
+      "size": [
+        1920,
+        1920
+      ],
+      "status": "candidate",
+      "processing": "FFmpeg Lanczos 等比放大，RGB PNG。"
+    },
+    "angles/金币-正反面.png": {
+      "columns": [
+        "angles/01-正面-八芒星.png",
+        "angles/02-背面-花.png"
+      ],
+      "size": [
+        3840,
+        1920
+      ],
+      "processing": "左右按原像素拼接。"
+    },
+    "angles/03-银币-正面-八芒星.png": {
+      "sourceRecord": "archive/生成记录/2026-12-07-金银星币.json",
+      "size": [
+        1920,
+        1920
+      ],
+      "status": "adopted",
+      "processing": "沿用认可的独立正面 PNG。"
+    },
+    "angles/04-银币-背面-花.png": {
+      "sourceFile": "archive/生成记录/2026-12-07-重瓣茉莉/银币背面-原始.png",
+      "size": [
+        1920,
+        1920
+      ],
+      "status": "candidate",
+      "processing": "FFmpeg Lanczos 等比放大，RGB PNG。"
+    },
+    "angles/银币-正反面.png": {
+      "columns": [
+        "angles/03-银币-正面-八芒星.png",
+        "angles/04-银币-背面-花.png"
+      ],
+      "size": [
+        3840,
+        1920
+      ],
+      "processing": "左右按原像素拼接。"
+    },
+    "index.png": {
+      "rows": [
+        "angles/金币-正反面.png",
+        "angles/银币-正反面.png"
+      ],
+      "size": [
+        3840,
+        3840
+      ],
+      "processing": "上下按原像素拼接。"
+    }
+  },
+  "review": "用户已确认金币和银币的八芒星正面。本轮两张背面经画面检查，重瓣主花、右侧花苞与两片叶子可辨，两款币缘分别为绞索和圆珠。背面均为候选。",
+  "gold": {
+    "prompt": "Use case: precise-object-edit. Feature-film 《星契》, single square macro prop reference. Edit the existing GOLD coin REVERSE photograph supplied as image 1. Exactly match its complete round silhouette, location, scale and margins in the square, champagne gold, rope-work inner rim and radial ticks, brushed gold field, near-black backdrop, upright orthographic view, raking light, small right bud and airy sweep of the lower stem. Change the engraved flower to a distinctive, exceptionally beautiful DOUBLE ARABIAN JASMINE (Jasminum sambac, double-flowered). One principal bloom about the same size as the original, mostly face-on with a very slight three-quarter tilt. Give it the unmistakable soft, compact silhouette of double jasmine: roughly three staggered tiers of rounded oval spoon-shaped petals; broad soft outer petals, shorter cupped middle petals, a small heart of a few folded oval petals nestled together. Individual petals should look like overlapping round tipped paddles, readable in silhouette, with open breathing room between the bloom, small closed bud on the right and two smooth-edged ovate jasmine leaves below. Preserve the graceful look of the original stem and the original placement while giving the leaves an appropriate smooth contour. Use fine, delicate chase lines that follow the turn of each petal, satin ridges above matte coin field, subtle dark recesses. The design is integral gold die-struck BAS-RELIEF, elegantly restrained, not a real flower on top of a coin. No exposed cluster of stamens, no rose spiral, no pointed lotus petals, no peony frills, no gold paints, no colored enamel. Do not add typography, stars, denominations or symbols. Output exactly one fully visible coin reverse centered in a square.",
+    "references": [
+      {
+        "file": "archive/2026-12-07-v002/angles/02-背面-花.png",
+        "purpose": "原金币背面，约束币型、币缘、材质、机位和枝条位置。",
+        "inputPathAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/props/星币/angles/02-背面-花.png"
+      }
+    ],
+    "sourceFile": "archive/生成记录/2026-12-07-重瓣茉莉/金币背面-原始.png",
+    "sourcePixels": [
+      1254,
+      1254
+    ],
+    "referencePathBase": "星币资产目录；file 为本次输入的留档副本。"
+  },
+  "silver": {
+    "prompt": "Use case: precise-object-edit. Single square SILVER coin reverse, high-end cinematic 3D macro asset for 《星契》. Image 1 is the edit target: retain its coin placement, complete round outline with full peripheral margins, silver pearl-bead rim, fine silver edge, quiet frosted grey field, black studio background, frontal camera and raking light. Image 2 is a botanical reference ONLY for the newly designed double Arabian jasmine and its spring of two smooth leaves and one closed bud to the right. Replace the entire old open five-petalled floral engraving on image 1 with the sister mint's layered double jasmine from image 2. One round-faced, slightly tilted blossom gracefully supported on the curved sprig, 3 staggered tiers of broad satin oval petals with softly rounded tips surrounding tiny tucked inner petals; use similar bloom size, readable overlapping petal silhouettes, gently chased hairline details, outer leaves smooth with a thin midrib. Keep the label-free uncluttered design, single monochrome silver with silvery highlights on petal rims, soft pewter shadows; everything a shallow minted silver relief. Aim for a delicate, luminous bloom. Preserve image 1's silver palette and bead edge with no gold color or rope trim; no exposed stamens, no rose spiral, no lettering or stars. Output exactly one fully visible silver coin reverse on the same almost black studio background as image 1 in a square.",
+    "references": [
+      {
+        "file": "archive/2026-12-07-v002/angles/04-银币-背面-花.png",
+        "purpose": "原银币背面，约束币型、币缘、材质、机位和枝条位置。",
+        "inputPathAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/props/星币/angles/04-银币-背面-花.png"
+      },
+      {
+        "file": "archive/生成记录/2026-12-07-重瓣茉莉/金币背面-原始.png",
+        "purpose": "新金币背面，锁定重瓣茉莉花枝造型。",
+        "inputPathAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cf3-2126-7ab3-8a79-2a9570da1bed/exec-5b33bfee-0bf4-41b7-b945-c6b11ccd5c32.png"
+      }
+    ],
+    "sourceFile": "archive/生成记录/2026-12-07-重瓣茉莉/银币背面-原始.png",
+    "sourcePixels": [
+      1254,
+      1254
+    ],
+    "referencePathBase": "星币资产目录；file 为本次输入的留档副本。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "星币",
+  "tags": [
+    "实体道具",
+    "货币",
+    "花夏星"
+  ],
+  "note": "花夏星流通货币，金币与银币均已定稿。主图上金下银，左为八芒星正面，右为重瓣茉莉背面。",
+  "mainImage": "both",
+  "images": [
+    {
+      "id": "both",
+      "file": "index.png",
+      "label": "星币 · 金银正反面对照",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-重瓣茉莉.json"
+    },
+    {
+      "id": "gold-pair",
+      "file": "angles/金币-正反面.png",
+      "label": "金币 · 正反面对照",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-重瓣茉莉.json",
+      "promptEntry": [
+        "gold"
+      ]
+    },
+    {
+      "id": "obverse",
+      "file": "angles/01-正面-八芒星.png",
+      "label": "金币 · 八芒星正面",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-金银星币.json",
+      "promptEntry": [
+        "gold"
+      ]
+    },
+    {
+      "id": "reverse",
+      "file": "angles/02-背面-花.png",
+      "label": "金币 · 重瓣茉莉背面",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-重瓣茉莉.json",
+      "promptEntry": [
+        "gold"
+      ]
+    },
+    {
+      "id": "silver-pair",
+      "file": "angles/银币-正反面.png",
+      "label": "银币 · 正反面对照",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-重瓣茉莉.json",
+      "promptEntry": [
+        "silver"
+      ]
+    },
+    {
+      "id": "silver-obverse",
+      "file": "angles/03-银币-正面-八芒星.png",
+      "label": "银币 · 八芒星正面",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-金银星币.json",
+      "promptEntry": [
+        "silver"
+      ]
+    },
+    {
+      "id": "silver-reverse",
+      "file": "angles/04-银币-背面-花.png",
+      "label": "银币 · 重瓣茉莉背面",
+      "category": "angle",
+      "status": "adopted",
+      "promptRecord": "archive/生成记录/2026-12-07-重瓣茉莉.json",
+      "promptEntry": [
+        "silver"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "归档首版蜜金色星币。金币重新设计，增加银币及四张单面图。",
+      "archivedAt": "2026-12-06T22:39:06Z"
+    },
+    {
+      "version": "2026-12-07-v002",
+      "note": "归档原五瓣花背面和该版完整图组。金币与银币的八芒星正面已获认可，两款背面换为重瓣茉莉候选。",
+      "archivedAt": "2026-12-06T22:45:12+00:00"
+    },
+    {
+      "version": "2026-12-07-v003",
+      "note": "确认金币、银币重瓣茉莉版为正式资产，归档确认前的索引与说明。",
+      "archivedAt": "2026-12-06T22:46:12.223Z"
+    }
+  ]
+}
