@@ -7,7 +7,7 @@
       "file": "index.png",
       "label": "坡道花店外景",
       "category": "view",
-      "status": "candidate",
+      "status": "adopted",
       "promptRecord": "archive/生成记录/2026-11-21-flowerExterior.json"
     },
     {
@@ -51,7 +51,13 @@
       ]
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "将坡道花店外景登记为已采用封面。",
+      "archivedAt": "2026-12-06T21:11:52.479Z"
+    }
+  ],
   "tags": [
     "星沙城"
   ]

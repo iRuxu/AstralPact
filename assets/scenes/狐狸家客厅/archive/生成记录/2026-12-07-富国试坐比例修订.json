@@ -1,0 +1,42 @@
+{
+  "scene": "狐狸家客厅",
+  "date": "2026-12-07",
+  "channel": "OpenAI ImageGen（内置，附图编辑）",
+  "referencePathBase": "项目根目录",
+  "transparentBackground": false,
+  "postprocessing": "工具原生 PNG。",
+  "outputs": [
+    {
+      "label": "富国试坐 · 香槟色雕花布沙发",
+      "file": "details/富国试坐-香槟金雕花沙发.png",
+      "scenes": "11",
+      "prompt": "为《星契》重做一张单幅横屏富国试坐参考：图1是导演已确认的空景，作为最终底片；图2是上一张人物合成，导演指出父亲被画大了。以图1整张原尺寸构图为准，把图2中窗下沙发中央的同一个富国按他原来的头身比例整体缩小，画面中从耳尖到鞋底的高度约为图2的83–85%，头、脸、肩、胸、四肢、鞋、尾巴同时缩放。图3是同一角色的独立三视图，约束成熟脸型、长尖口鼻、金丝眼镜、灰棕毛、棕色暗纹三件套、酒红领带、左襟银色闪电徽章、白口袋巾和浅色尾尖。保持原图角色的年龄、气势、视线与收在腿上的双手，不能为了显小而变年幼、变窄肩瘦弱或缩短小腿。角色应当显得是一个中等身材的成年男人，占用三人沙发中约一个人的位置，肩侧及两边的靠垫、绗缝和空座更清楚。上身在中间坐垫里稍往后坐实，盆骨和大腿后侧压在坐面上，肩线约在后背雕花顶边附近，耳尖适度超过沙发靠背。双膝自然弯曲，鞋底在沙发前的地毯上真实承重。以1672x941画布估算，原图耳尖y约165，鞋底约710，新图耳尖约215–230，鞋底约672–681；优先真实落座与地毯接触。脸仍看向右前方门口，软垫有轻微承重，尾巴仅一条自然搭在身侧。房间全部家具沿用图1。锁死玄关相机、透视、焦距、画幅和沙发原尺寸，保持沙发两端、窗格、柜线、钟、茶几、带盖茶杯、门把手、书包和地毯在原坐标，绝不能通过拉远摄影机或拉大沙发来让人显小。请给出可与图1配准的同一全景电影3D CG画面。只出现成年富国一个角色，无排版说明和对比栏。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/狐狸家客厅/index.png",
+          "fileAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/狐狸家客厅/index.png",
+          "usage": "采用的客厅空景，用于固定机位及家具尺寸。"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/狐狸家客厅/archive/2026-12-07-v004/details/富国试坐-香槟金雕花沙发.png",
+          "fileAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/狐狸家客厅/details/富国试坐-香槟金雕花沙发.png",
+          "usage": "原试坐图，供比较人物比例并保持坐姿和身份。"
+        },
+        {
+          "order": 3,
+          "file": "assets/characters/07-其他散户/狐狸父子/富国/3d-turnaround.png",
+          "fileAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/07-其他散户/狐狸父子/富国/3d-turnaround.png",
+          "usage": "富国三视图，锁定面部、服装、体型比例与配饰。"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-f5e2f6ca-edfb-420c-89ce-dcd705dc0bca.png",
+      "width": 1671,
+      "height": 941,
+      "review": "同机位对照，耳尖至鞋底的可见高度从约 550 像素降至约 440 像素。富国坐在中间座位，两侧软包可见，鞋底接地。",
+      "status": "adopted",
+      "approval": "2026-12-07 已确认富国与三人沙发的坐姿比例，第三集第 11 场以此图为准。"
+    }
+  ]
+}

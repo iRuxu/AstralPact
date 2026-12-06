@@ -1,0 +1,52 @@
+{
+  "scene": "兔子家室内",
+  "date": "2026-12-07",
+  "channel": "OpenAI 内置 ImageGen，参考图编辑",
+  "referencePathBase": "项目根目录",
+  "transparentBackground": false,
+  "postprocessing": "直接使用原生 PNG。",
+  "outputs": [
+    {
+      "file": "views/04-兔妹妹卧室.png",
+      "label": "兔妹妹卧室 · 立式钢琴与窗边阅读位",
+      "prompt": "编辑图1《星契》兔妹妹卧室原图。这是对现有电影级 3D CG 全景空镜的一次局部布景修改。保持相机在原房门口、横屏16:9、画幅不裁切、构图尺寸与消失点不变。只改进门左手边的书桌及椅子所在的一小块区域：用一架高约一米一、宽约一米四的家用紧凑立式原声钢琴及琴凳占用这段左墙。琴背贴左墙，长键盘顺着左墙延伸，演奏者坐下时朝左墙、背朝房间。门口视点能从琴侧前方清楚看见传统竖直琴身、打开的键盖、一整排成组的黑白琴键、下部木音板与黄铜踏板。温润中深色胡桃木哑光琴身，木纹细腻、简练造型，不加品牌文字；同木色的小长方形浅米色软垫无靠背琴凳平行键盘，轻收在琴前。比例适合真实练琴。不要把原书桌叠在钢琴上。允许上方原小灯或小物保留，注意不遮琴。床和琴凳之间留一人通行距离。严守原图右手浅木床、灰绿床品、床头两幅挂画、床头柜、正面大窗、雾蓝窗帘、窗下阅读长坐垫、窗右内嵌书架、吊灯、地毯、门框金属把手和暖色窗光。只要一个室内全景，仍是同一间生活使用中的卧室，清楚可辨的一架立式钢琴。空房间，图上无字无水印。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/archive/2026-12-07-v001/views/04-兔妹妹卧室.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/04-兔妹妹卧室.png",
+          "usage": "用户指定的卧室底图，锁定房门机位、家具与光线。"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-a1b4e2dc-5674-4dd6-9186-0a01933eca44.png",
+      "review": "立式钢琴在原书桌的左墙位置，琴键、踏板与琴凳清楚，通往窗边和床侧的过道可辨。",
+      "status": "candidate",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "file": "layout/01-全屋剖视.png",
+      "label": "全屋剖视 · 七处空间与走廊",
+      "prompt": "局部修订图1《星契》兔子一家全屋剖视图，保持原图横向16:9、近正顶视的3D模型、相机、整体户型、墙、门洞、窗、家具、材料、太阳方向和剪裁。图1是编辑底图；图2只提供新增钢琴与琴凳的造型和在妹妹房里的位置。只要改图1右上角那一间雾蓝帘、绿色床毯、浅木单人床的卧室（最右上角的兔妹妹卧室）。在这间屋子内，进门左手靠与粉色姐姐房相邻的共用隔墙，放入图2的紧凑中深胡桃木立式钢琴和米色软垫琴凳。钢琴在墙的妹妹房一面，背紧贴这道纵向隔墙，长键盘平行于隔墙，朝着右侧的床；琴凳摆在琴键和床之间。可在妹妹房西墙中段安排，靠窗长座前面，避开门扇开启和床边通道。顶视能够看到深木琴体和一条黑白键及米色凳子，尺度和床、门成比例。不要挡住窗下坐垫或把钢琴画在隔壁粉色床的房间、客厅或走廊。图1其他六个空间的所有内容尽量逐像素保留；特别保留右上妹妹房的浅木单人床、窗边坐垫和书架。只出修改后的完整剖视全景，不拼接图2，无文字、无箭头、无标签。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/archive/2026-12-07-v001/layout/01-全屋剖视.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/layout/01-全屋剖视.png",
+          "usage": "原剖视图，锁定整户格局与其他房间。"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家室内/views/04-兔妹妹卧室.png",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-a1b4e2dc-5674-4dd6-9186-0a01933eca44.png",
+          "usage": "新卧室图，锁定钢琴与琴凳的造型和朝向。"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-c7539734-8417-438b-b699-0353f5a6bc4a.png",
+      "review": "右上角妹妹房内，钢琴靠姐妹房隔墙，琴键向床，琴凳居中，姐妹房各自床与走廊门仍清楚。",
+      "status": "candidate",
+      "width": 1672,
+      "height": 941
+    }
+  ]
+}

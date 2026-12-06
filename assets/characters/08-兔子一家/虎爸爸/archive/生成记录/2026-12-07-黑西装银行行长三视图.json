@@ -1,0 +1,60 @@
+{
+  "character": "虎爸爸",
+  "date": "2026-12-07",
+  "channel": "内置 image_gen",
+  "postprocessing": "原生 PNG 直接采用为候选，无裁切或放大",
+  "review": "两版正面均为四排双列扣位，尖驳领、暗酒红领带、左翻领方孔钱币胸针一致。侧身与背面均保留完整环纹虎尾。CG 提示词原设想六扣，实际出图八扣，二维原画按实际 CG 转绘。",
+  "approval": "待用户审阅",
+  "images": [
+    {
+      "file": "3d-turnaround.png",
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-45e80e20-0211-4f73-ab24-ed2f6ee75843.png",
+      "prompt": "《星契》电影CG美术资产修订。给图1同一个中年雄虎父亲换上真正的黑色银行行长礼服，并重新导演他的站姿、仪态与神情。图1只锁定本人面部身份体形、虎纹、环尾和项目三视图版式，替换旧休闲上衣、高领衫、裤子及便鞋。图2银翼只取银币胸针：角色本人左翻领（正面画面右）的银色小圆币中央有方孔。图3龙后只参考本剧高级电影CG材料、端庄气场与眼部精度，不引入她的衣饰。\n他是一个经济宽裕、颇具社会地位的中年银行行长，在公共场合让整间会议室自然安静。第一眼应是「富裕、威严、干净利落」。成年孟加拉虎沉甸甸的胸背、有份量的腰腹、宽而方的虎脸、白颊较宽，略收拢颊毛让颌线饱满清晰；圆耳、额头原有虎纹、鼻梁、黄褐色眼睛和一条环纹虎尾都连续。同一张脸的表演改变：下巴微收、后颈拔直，眉骨略压，眼神平视直击观者、目光稳定，嘴角收平，闭嘴不龇牙、没有笑容；肩膀平直舒展、双脚稳稳承重、双臂自然下垂，沉得住气而非怒目。喜剧来自回家后的反应，本张表现行长对外的尊严，禁止缩肩畏缩扮可爱。\n奢华的现代金融世家定制「黑色双排扣西服套装」必须由头至脚压住轮廓：深墨黑精纺羊毛、清楚可识的6x2黑牛角扣双排扣前襟、宽大的尖驳领、肩线挺有力量，高袖窿、贴合腰腹的裁剪，黑色西裤清晰笔挺中线，黑色镜面牛津系带鞋。衣领内是一尘不染的白色翻领衬衫、庄重的深酒红色真丝领带，小块白色一字叠口袋巾；袖际隐约一线白袖口。两枚低调袖扣。本人左翻领佩图2同款银色方孔圆币银行徽章，徽章和口袋巾位置不同。黑布有黑中层次，低调细腻精织，衣装不能看起来灰绿或褐色。财富通过量体剪裁、鞋面光泽和挺括衣领呈现，不加雪茄、金链、权杖、太阳镜或制服肩章。毛脸、耳背白斑、双爪和尾纹保持虎爸爸身份。整条尾巴自然从衣后垂弯。全幅3:2横向单张无字全身三视图，左正面、中间严格左向侧身、右正背，三列等身高等尺度同一地线，彼此分开，头顶耳尖、尾巴、鞋底不裁切。使用中性灰褐摄影棚和地面，柔主光、微冷勾边、控制黑位保留毛料轮廓。顶级拟人动物电影CG，真实毛束和有重量的西服布料，克制自然，无额外人、无面板、无文字水印。目标1536×1024。",
+      "references": [
+        {
+          "order": 1,
+          "projectRelativePath": "assets/characters/08-兔子一家/虎爸爸/archive/2026-12-07-v001/3d-turnaround.png",
+          "inputPath": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/08-兔子一家/虎爸爸/archive/2026-12-07-v001/3d-turnaround.png",
+          "purpose": "首版虎爸爸，锁定身份、身形和虎纹"
+        },
+        {
+          "order": 2,
+          "projectRelativePath": "assets/characters/03-权利阶层/银龙/3d-turnaround.png",
+          "inputPath": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/03-权利阶层/银龙/3d-turnaround.png",
+          "purpose": "银行方孔钱币徽章"
+        },
+        {
+          "order": 3,
+          "projectRelativePath": "storyboard/001-第一集-负和游戏/001-宫殿开场/002-军费急报与合账/007-龙后抬眼询问.png",
+          "inputPath": "/Users/iruxu/Desktop/2kog/AstralPact/storyboard/001-第一集-负和游戏/001-宫殿开场/002-军费急报与合账/007-龙后抬眼询问.png",
+          "purpose": "项目电影 CG 材质与照明"
+        }
+      ],
+      "width": 1536,
+      "height": 1024,
+      "status": "candidate"
+    },
+    {
+      "file": "2d-turnaround.png",
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-12521b93-6272-4e17-aa79-84f64b8ec373.png",
+      "prompt": "为《星契》虎爸爸的新银行行长造型绘制高完成度二维手绘三视图。图1是刚完成的黑西装CG，严格按图1描准角色身份、正侧背形体、身高、肩宽、站姿、服装结构、扣位、鞋、虎纹和配饰。图2是上版手绘，唯一用途是本剧二维墨线、暖浅纸色、清楚的分色及柔和阴影的风格，不复用旧衣服或旧站姿。把图1电影CG转换成细致线稿和清晰分色的东方拟人动物角色设定图，有手绘线条而非照片滤镜。\n保留极黑色双排扣套装，宽尖驳领，肩背挺拔，正面两列、每列四枚同色深色前扣，和图1扣数一致；白衬衣、深酒红领带、白色一字袋巾、抛光黑色系带皮鞋。本人左翻领保留银翼同款圆形银色方孔钱币。中年橙金虎宽厚而不臃肿的身形、沉稳的琥珀眼、目光直视、微收下巴，嘴角平，不露齿。举止是受人敬畏而富裕的银行行长；全身皮毛、耳背白点和一条环纹粗尾均与图1一致。横向3:2、目标1536×1024，左正面、中严格朝画面左的侧身、右正背面，全部同一身高同一地线、全身各自完整、耳尖尾端鞋底留边。暖灰米色细纹纸背景，干净且无文字、无额外小图、无水印。",
+      "references": [
+        {
+          "order": 1,
+          "projectRelativePath": "assets/characters/08-兔子一家/虎爸爸/3d-turnaround.png",
+          "inputPath": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-45e80e20-0211-4f73-ab24-ed2f6ee75843.png",
+          "purpose": "本轮黑西装 CG，锁定造型与扣位"
+        },
+        {
+          "order": 2,
+          "projectRelativePath": "assets/characters/08-兔子一家/虎爸爸/archive/2026-12-07-v001/2d-turnaround.png",
+          "inputPath": "/Users/iruxu/Desktop/2kog/AstralPact/assets/characters/08-兔子一家/虎爸爸/archive/2026-12-07-v001/2d-turnaround.png",
+          "purpose": "首版手绘的线条与分色风格"
+        }
+      ],
+      "width": 1536,
+      "height": 1024,
+      "status": "candidate"
+    }
+  ]
+}

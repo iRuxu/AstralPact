@@ -1,0 +1,54 @@
+{
+  "scene": "兔子家室内",
+  "date": "2026-12-07",
+  "channel": "OpenAI 内置 ImageGen，附图编辑",
+  "referencePathBase": "项目根目录",
+  "transparentBackground": false,
+  "postprocessing": "交付文件为工具原生 PNG。两台电脑的局部参考由用户图 1 裁取。",
+  "outputs": [
+    {
+      "file": "views/03-兔姐姐卧室-苹果电脑与平枕.png",
+      "label": "兔姐姐卧室 · 苹果电脑与平放睡枕",
+      "prompt": "这是精确的电影CG布景局部修订。第1张附图（全景、有横床）就是唯一画布，完整复制它的机位、构图、陈设和光，只作以下三件局部修改。第2、3张附图是从用户图1裁出的真实物件细节，只用来移植两件设备，不重画桌子。最终只交付第1张全景同尺寸同构图的横屏原画。\n左前方的电脑桌：把原来桌面左角悬在支架上、掌托上印有错误苹果标记的笔记本替换成第2张细节中同一台银色MacBook。打开的笔记本牢固平放于木桌，屏幕面向椅子并显示深色代码，黑色实体键盘、宽银色掌托、中央大触控板清楚可见，键盘所在的内侧无苹果标记；角度、体积和金属质感参考第2张。移除它原来下面的高支架。桌面靠窗一端照抄第3张的银色Mac Studio，圆角矮铝机身、低调的小黑顶标和前面板端口，真实大小。每件电脑各一台，原有横竖双屏、白色键鼠、马克杯、打开的纸本、收纳小抽屉、书架位置一律照第1张，不添加其它电子设备。\n床头：只修改原本像沙发抱枕一样斜立着的枕头。保留整床、床罩、床柱、枕头色彩与白兔玩偶的原来位置，**将右侧床头的睡枕平放**：一只普通长方形、薄而蓬松的淡粉睡枕，枕头最大的面朝天，底面贴合床垫，长边顺着右端黄铜床头板的方向，枕边摆齐，接触床单处有柔软的压痕、自然的凹陷和重力褶皱。看起来是可以直接躺下睡的枕头，不竖、不斜靠，不用装饰方靠枕。兔子玩偶小小地坐在旁边的被面上。床的长轴依然严格画面左右横向，床头在画面最右贴右墙，床尾在左，镜头看到床的长侧；不要动任何床柱，不要转床，后墙矮花柜在原处。窗台阅读坐垫上的靠垫保持。除两台电脑和床头枕外，其余物体和原始摄影完全相同。柔和晨光的高端电影3D CG，空景，无字幕无箭头无拼图。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/views/03-兔姐姐卧室.png",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-a6d8d0b3-8016-42a8-9448-c977122c7826.png",
+          "usage": "用户图 2，横床版房间全景，锁定空间和布置。"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家室内/archive/生成记录/用户参考/芭拉苹果电脑/MacBook参考.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/芭拉电脑与枕头/MacBook参考.png",
+          "croppedFrom": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-1044cb52-6660-4ba4-b455-365f6a23d503.png",
+          "crop": {
+            "x": 70,
+            "y": 392,
+            "width": 262,
+            "height": 240
+          },
+          "usage": "用户图 1 左前桌面的 MacBook 局部，锁定开盖角度、键盘、掌托与金属机身。"
+        },
+        {
+          "order": 3,
+          "file": "assets/scenes/兔子家室内/archive/生成记录/用户参考/芭拉苹果电脑/MacStudio参考.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/.kacha/tmp/芭拉电脑与枕头/MacStudio参考.png",
+          "croppedFrom": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-1044cb52-6660-4ba4-b455-365f6a23d503.png",
+          "crop": {
+            "x": 506,
+            "y": 403,
+            "width": 140,
+            "height": 145
+          },
+          "usage": "用户图 1 靠窗桌面的 Mac Studio 局部，锁定银色机身、端口和顶面。"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-72d5ddca-60cc-4055-b249-282b88fb029f.png",
+      "status": "candidate",
+      "review": "床长边沿画面左右，淡粉色睡枕在右端自然平放。MacBook 开盖平放桌面，Mac Studio 在工作台靠窗端。",
+      "width": 1670,
+      "height": 941
+    }
+  ]
+}

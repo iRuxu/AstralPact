@@ -1,0 +1,41 @@
+{
+  "name": "黑石金融大厦",
+  "tags": [
+    "第三集"
+  ],
+  "note": "《来去匆匆》场景候选。",
+  "mainImage": "窗前通向交易终端",
+  "images": [
+    {
+      "id": "窗前通向交易终端",
+      "file": "index.png",
+      "label": "窗前通向交易终端",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "傍晚"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-第三集场景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "交易终端正向全市场行情墙",
+      "file": "views/02-终端看向全市场行情墙.png",
+      "label": "交易终端正向全市场行情墙",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "傍晚"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-第三集场景.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    }
+  ],
+  "history": []
+}

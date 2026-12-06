@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-07",
+  "channel": "OpenAI 内置 ImageGen，附图生成",
+  "referencePathBase": "项目根目录",
+  "transparentBackground": false,
+  "postprocessing": "原生 PNG 直接复制，未经裁切或放大。",
+  "scene": "兔子家室内",
+  "outputs": [
+    {
+      "file": "index.png",
+      "label": "玄关与客厅",
+      "prompt": "《星契》院线电影级3D CG，一张独立横屏16:9住宅场景广角全景空镜，无人无动物，无字无标签无拼图，平视相机24毫米，垂直线端正。中国城市家境宽裕的四口之家，高级细腻但生活化，暖中性光照，空间有可信尺度、真实木纹亚麻和陶器、自然接触阴影。 图1是这户人家已经确定的书房，取通往走廊的暖白墙、简洁线脚、暖木门套、黄铜把手和有住户的自然暖意。设计同一套星沙城改善型公寓的玄关与客厅。从入户玄关一侧平视拍摄，近景只露少量玄关矮柜、钥匙盘；中央为亚麻浅麦色软沙发、橄榄色靠垫、低矮圆角胡桃木茶几，不堆满。远处与客厅相接的明亮玻璃阳台门外有绿树邻楼。画面左侧宽口连餐厅，能瞥见一张胡桃木椭圆餐桌和米白小吊灯；画面右侧一道通向私区的暖白短廊，有暖木门套、乳白石面地板、简洁壁灯，与参考书房门外同样。少量当季向日葵，书本、折好的毛毯，阳光从阳台射入。自然当代居家、有一点东方木作，整体低调克制；避免满墙金线、雕花宫廷沙发和酒店大堂。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家书房/index.png",
+          "usage": "已采用书房，延续走廊墙、木门套和黄铜把手。",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家书房/index.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-22964c95-619b-411b-9d8e-46289d3b0b65.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "从玄关看过去，沙发后是餐厨宽口，正前方是阳台，右手木门套通卧室和书房走廊。浅麦色沙发配橄榄绿靠垫，茶几放向日葵。"
+    },
+    {
+      "file": "views/02-餐厅与厨房.png",
+      "label": "餐厅与厨房",
+      "prompt": "《星契》院线电影级3D CG，一张独立横屏16:9住宅场景广角全景空镜，无人无动物，无字无标签无拼图，平视相机24毫米，垂直线端正。中国城市家境宽裕的四口之家，高级细腻但生活化，暖中性光照，空间有可信尺度、真实木纹亚麻和陶器、自然接触阴影。 图1是同一家的现行客厅图，本图反打到客厅左侧开口内的餐区与后方家用厨房，照抄图1所见的胡桃木椭圆桌、带软包米色靠背的餐椅、并排的两盏米白半球小吊灯、黄铜细吊杆、餐区木百叶窗、米白石地面和胡桃木饰面。以桌侧斜向明亮厨房的独立宽幅构图，将桌与厨台均完整交代；开间一侧可见通客厅的宽口，但不复制客厅全貌。厨房沿墙浅米色橱柜、暖白石台面，真正有可用的灶台、水槽、油烟机，灶旁一只装新鲜番茄的碗和几枚蛋呼应第三集的西红柿炒蛋，一块挂好的布巾；留宽阔端菜路径。图2只参考金属、胡桃木和同户室内的电影质感。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/index.png",
+          "usage": "玄关客厅，延续椭圆桌、餐椅、吊灯与宽口。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-22964c95-619b-411b-9d8e-46289d3b0b65.png"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家书房/index.png",
+          "usage": "书房的胡桃木与金属材质。",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家书房/index.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-d1a84150-1ede-4b69-8def-e9642d6ed15a.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "椭圆餐桌、米白软包椅、两盏乳白吊灯和木百叶与客厅所见对应。桌后是备餐岛台，灶边放着番茄和鸡蛋，呼应兔妈妈的「西红柿炒蛋！」。"
+    },
+    {
+      "file": "views/03-兔姐姐卧室.png",
+      "label": "兔姐姐卧室",
+      "prompt": "《星契》院线电影级3D CG，一张独立横屏16:9住宅场景广角全景空镜，无人无动物，无字无标签无拼图，平视相机24毫米，垂直线端正。中国城市家境宽裕的四口之家，高级细腻但生活化，暖中性光照，空间有可信尺度、真实木纹亚麻和陶器、自然接触阴影。 图1是此景最重要的房间参考，把九张局部拼回一个可信的完整卧室，机位在门口往里。芭拉是已成年的年轻花店主。画面中段主角是一张旧黄铜交叉细杆床头的床，尘粉色乱而整洁的被子、米白枕头和一只小白兔玩偶。左侧日光穿过白框分格窗、灰蓝窗帘和薄纱，近窗原木小桌上米白锥罩台灯。另一侧可见米白木面书桌、木质交叉椅背、软木留言板小小的干花样本、浅粉玫瑰，右侧奶油白双门衣柜与黄铜把手，床脚绒毯上放一只粉兔耳布窝。留真实的下床通道。以图1颜色和固定家具为准，图2只参考书房材质及电影质感，图3只参考房主温柔清秀的个人品味，可在桌上有折起的细框眼镜，无人物画像。请以一个横向连续的镜头交代完整房间，不能出现网格、拼贴、分隔线、商标。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/archive/生成记录/用户参考/兔姐姐卧室九宫格.png",
+          "usage": "用户提供的九宫格，锁定床、窗、桌、衣柜、布窝和晨光。",
+          "sourceAtGeneration": "/var/folders/hz/wsm91w2n3d5dwnh41mp7zrwm0000gn/T/codex-clipboard-f713a0c3-444f-4dcc-8359-452ba4489ea5.png"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家书房/index.png",
+          "usage": "已采用书房的电影材质。",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家书房/index.png"
+        },
+        {
+          "order": 3,
+          "file": "assets/scenes/兔子家室内/archive/生成记录/用户参考/居家气质参考.png",
+          "usage": "用户提供的居家人物参考，仅取温柔清秀的个人气质。",
+          "sourceAtGeneration": "/var/folders/hz/wsm91w2n3d5dwnh41mp7zrwm0000gn/T/codex-clipboard-788b99f9-dacc-4d84-854b-85365a84c1e3.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-c61b4e9e-6f46-4457-9ca2-2675bd493f6d.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "芭拉的房门向内看，左侧白格窗与灰蓝帘引入晨光，黄铜床头与粉被居中。右边是花材留言板、交叉背椅和白衣柜，床脚留一只兔耳布窝。"
+    },
+    {
+      "file": "views/04-兔妹妹卧室.png",
+      "label": "兔妹妹卧室",
+      "prompt": "《星契》院线电影级3D CG，一张独立横屏16:9住宅场景广角全景空镜，无人无动物，无字无标签无拼图，平视相机24毫米，垂直线端正。中国城市家境宽裕的四口之家，高级细腻但生活化，暖中性光照，空间有可信尺度、真实木纹亚麻和陶器、自然接触阴影。 图1取同户门套、暖木材质与窗外小区；图2是姐姐卧室，仅用作同一家庭装修水平与光线连续性。妹妹有自己的私密卧室。独立全景，从房门斜看窗边的浅木单人床和浅色墙书架；主色是温柔雾蓝、浅鼠尾草色和白橡木。床靠侧墙，简洁木质圆弧床头，棉被柔软折起，窗下长阅读坐垫、薄书架和书签，近门有小书桌一盏简洁台灯。晨光自然，留下空地和能从门走到床的清晰过道，有使用痕迹，适合姐妹同住的家庭。保持年龄中性，日常陈设即可，别设计婴儿床、校服、奖杯、专业爱好或暗示具体年龄的文字，无成套粉红黄铜床，不复制姐姐的床和兔耳布窝。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/index.png",
+          "usage": "公共空间暖木和窗外邻楼。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-22964c95-619b-411b-9d8e-46289d3b0b65.png"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家室内/views/03-兔姐姐卧室.png",
+          "usage": "姐姐卧室，仅参照全屋风格和光线。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-c61b4e9e-6f46-4457-9ca2-2675bd493f6d.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-d3732cb6-3e7c-4c2c-9b08-ac1f07e5e389.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "雾蓝窗帘和灰绿织物围出浅木单人床，窗下有阅读坐垫，进门左侧是小书桌。配色与家具是本轮提案。"
+    },
+    {
+      "file": "views/05-父母卧室.png",
+      "label": "父母卧室",
+      "prompt": "《星契》院线电影级3D CG，一张独立横屏16:9住宅场景广角全景空镜，无人无动物，无字无标签无拼图，平视相机24毫米，垂直线端正。中国城市家境宽裕的四口之家，高级细腻但生活化，暖中性光照，空间有可信尺度、真实木纹亚麻和陶器、自然接触阴影。 图1同一户的公共空间，图2是虎爸爸书房，继承深胡桃木、黄铜把手、暖白墙、植物的实际材质。全新独立的父母卧室，从卧室门边斜望床头，安静、能同时读出夫妻两人各自的日常。成人尺度的宽双人床、低弧度胡桃木床头、米色高织床品、床尾橄榄色薄被。两侧各有实际可用的床头柜，一侧是合上的书和腕表托盘，另一侧有小花瓶里的一两枝向日葵和一件叠好的暖黄针织；窗边简洁卧榻，外面树影。木地板、薄亚麻帘、琥珀色壁灯、靠门通顶衣柜，家境富裕而低调。明确与姐妹的卧室不同，禁止金色雕花床与酒店标识。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/index.png",
+          "usage": "同户公共空间材质和色温。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-22964c95-619b-411b-9d8e-46289d3b0b65.png"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家书房/index.png",
+          "usage": "书房的胡桃木、门套、黄铜与植物。",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家书房/index.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-04ad89b6-b5b6-4e92-b6fb-4bddab4531cc.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "弧形胡桃木双人床头、橄榄色床尾毯。靠窗一侧放向日葵和叠好的针织衫，另一边的托盘里放着腕表。"
+    },
+    {
+      "file": "views/06-家庭卫浴.png",
+      "label": "家庭卫浴",
+      "prompt": "《星契》院线电影级3D CG，一张独立横屏16:9住宅场景广角全景空镜，无人无动物，无字无标签无拼图，平视相机24毫米，垂直线端正。中国城市家境宽裕的四口之家，高级细腻但生活化，暖中性光照，空间有可信尺度、真实木纹亚麻和陶器、自然接触阴影。 图1与图2是这家的真实公共空间与书房，仅参考相同色温和木作。独立家庭共用卫浴全景，从走廊门内一角看进去，宽幅单一浴室：左侧为胡桃木洗手台、暖白圆角浅石台面和两面薄边镜；日常陶瓷漱口杯、折好的米色和灰绿毛巾；后方磨砂高窗引入柔和自然光，右后透明玻璃隔断私用淋浴间，白色坐便器合理单独置于侧墙，留出通行空间。暖米石砖防滑地面、少量拉丝金属，与同一户装修相符。灯镜里只有房间真实反射，禁止人物、别墅泳池或酒店布置。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/index.png",
+          "usage": "同户公共空间的木作、亮度。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-22964c95-619b-411b-9d8e-46289d3b0b65.png"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家书房/index.png",
+          "usage": "书房室内材质。",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家书房/index.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-2cb64f32-141e-45e5-919d-1e74b4ccbc44.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "从门口可看见左侧胡桃木双盆洗手台，尽端有引入日光的窗，右侧是玻璃淋浴隔断和坐便器。"
+    },
+    {
+      "file": "layout/01-全屋剖视.png",
+      "label": "全屋剖视",
+      "prompt": "为原创动画《星契》制作一张真实立体、同一套家庭公寓完整室内的去顶鸟瞰剖视图。横向16:9单张，所有墙体统一画成低矮剖切墙，近正顶视偏一点轴测，看清全部房间及可通行走廊。像专业片场置景模型的高精度暖日光3D渲染，整套模型边界完整、置于干净暖灰底，绝不要画文字、图号、箭头、线框、格子对照页或人物。格局：画面下边靠左中是入户玄关；正前方左中宽敞客厅，客厅上边落地窗通带绿植窄阳台，左侧为可直接入内的开敞餐厨，后二者不隔实墙；客厅右侧经门洞接一条连续的走廊，走廊可分别进入三间卧室、书房和卫浴。紧凑的四口之家，大多数房间有朝外的窗。准确出现且只出现以下七个功能空间：图1玄关与客厅（浅麦色沙发、橄榄靠垫、茶几、电视）；一间餐厨（椭圆深木餐桌、岛台、灶具、木百叶）；图2独立书房（胡桃木办公桌、电脑、棕色高背椅、竹屏风、书墙，无床）；图3芭拉卧室（黄铜床头、粉色床铺、窗帘、小兔玩偶、花材桌）；图4妹妹卧室（浅木单人床、灰绿织物、蓝窗帘和书架）；图5父母房（大双人床、深木床头、橄榄色床尾毯）；共用卫浴（双盆、玻璃淋浴间）。不同房间各只有一份，通过墙壁和门洞明确隔开，三张床各归各的独立房间。每个房间露出标志性家具但别堆满。相机与装修的方位统一，材质忠于附图，不是拼接多个透视图。",
+      "references": [
+        {
+          "order": 1,
+          "file": "assets/scenes/兔子家室内/index.png",
+          "usage": "客厅、玄关、阳台与餐厨的位置。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-22964c95-619b-411b-9d8e-46289d3b0b65.png"
+        },
+        {
+          "order": 2,
+          "file": "assets/scenes/兔子家书房/index.png",
+          "usage": "书房桌椅、屏风与木作。",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家书房/index.png"
+        },
+        {
+          "order": 3,
+          "file": "assets/scenes/兔子家室内/views/03-兔姐姐卧室.png",
+          "usage": "黄铜床、粉被与花材桌。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-c61b4e9e-6f46-4457-9ca2-2675bd493f6d.png"
+        },
+        {
+          "order": 4,
+          "file": "assets/scenes/兔子家室内/views/04-兔妹妹卧室.png",
+          "usage": "浅木床、窗边坐垫与书架。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-d3732cb6-3e7c-4c2c-9b08-ac1f07e5e389.png"
+        },
+        {
+          "order": 5,
+          "file": "assets/scenes/兔子家室内/views/05-父母卧室.png",
+          "usage": "胡桃木双人床和橄榄色床尾毯。",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-04ad89b6-b5b6-4e92-b6fb-4bddab4531cc.png"
+        }
+      ],
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-e888a637-19bb-4c47-8b58-670a87080643.png",
+      "width": 1672,
+      "height": 941,
+      "status": "candidate",
+      "review": "玄关与阳台位于同一条视线上，餐厨在左、私区走廊在右。姐妹房在走廊一侧，书房、共用卫浴和父母房在另一侧。剖视图用于认房间和通路；门窗、家具摆位以各房间全景为准。"
+    }
+  ]
+}

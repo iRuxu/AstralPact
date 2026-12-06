@@ -1,0 +1,72 @@
+{
+  "name": "办公楼",
+  "tags": [
+    "第三集"
+  ],
+  "note": "星沙城高层写字楼的普通公司办公层。开放工位经刷卡玻璃门通向电梯厅，保洁阿姨负责这段门外走廊，同层设公共卫生间。写字楼新版三个机位均已采用。",
+  "mainImage": "保洁走廊与采光带",
+  "images": [
+    {
+      "id": "保洁走廊与采光带",
+      "file": "index.png",
+      "label": "电梯厅与保洁走廊",
+      "category": "view",
+      "status": "adopted",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-写字楼职员层.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    },
+    {
+      "id": "卫生间隔间内看向门板",
+      "file": "views/03-公司卫生间隔间.png",
+      "label": "公共卫生间隔间",
+      "category": "view",
+      "status": "adopted",
+      "conditions": {
+        "time": "日间室内"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-写字楼职员层.json",
+      "promptEntry": [
+        "outputs",
+        2
+      ]
+    },
+    {
+      "id": "璐璐工位与走廊入口",
+      "file": "views/02-白领办公区.png",
+      "label": "璐璐的开放式工位",
+      "category": "view",
+      "status": "adopted",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-写字楼职员层.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "按普通写字楼职员工作环境重绘办公区、电梯走廊和公共卫生间，归档前版三图与提示词。",
+      "archivedAt": "2026-12-06T21:05:11.768Z"
+    },
+    {
+      "version": "2026-12-07-v002",
+      "note": "写字楼新版三个机位均已采用。",
+      "archivedAt": "2026-12-06T21:06:34.130Z"
+    },
+    {
+      "version": "2026-12-07-v003",
+      "note": "确认保洁阿姨在璐璐办公区玻璃门外的电梯走廊工作。",
+      "archivedAt": "2026-12-06T21:17:53.073Z"
+    }
+  ]
+}

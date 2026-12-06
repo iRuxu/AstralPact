@@ -7,7 +7,7 @@
       "file": "index.png",
       "label": "清晨云雾",
       "category": "weather",
-      "status": "candidate",
+      "status": "adopted",
       "conditions": {
         "time": "清晨",
         "weather": "云雾"
@@ -23,5 +23,11 @@
       "promptRecord": "archive/生成记录/空间补全-palace-layout.json"
     }
   ],
-  "history": []
+  "history": [
+    {
+      "version": "2026-12-07-v005",
+      "note": "将「清晨云雾」的封面状态校正为已采用。",
+      "archivedAt": "2026-12-06T21:13:14.173Z"
+    }
+  ]
 }

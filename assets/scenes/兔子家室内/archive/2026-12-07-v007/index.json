@@ -1,0 +1,189 @@
+{
+  "name": "兔子家室内",
+  "tags": [
+    "兔子一家"
+  ],
+  "note": "星沙城兔子一家公寓。兔姐姐卧室的横床布局已采用。姐妹俩的衣柜均在进门右手，姐姐房原枕全景和两间卧室的窗边反打待审阅。书房沿用独立场景「兔子家书房」的已采用机位。",
+  "mainImage": "玄关望向客厅与阳台",
+  "images": [
+    {
+      "id": "玄关望向客厅与阳台",
+      "file": "index.png",
+      "label": "玄关望向客厅与阳台",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "餐桌侧看向厨房",
+      "file": "views/02-餐厅与厨房.png",
+      "label": "餐桌侧看向厨房",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    },
+    {
+      "id": "兔姐姐卧室 · 房门望向黄铜床与花材桌",
+      "file": "views/03-兔姐姐卧室.png",
+      "label": "兔姐姐卧室 · 横摆黄铜床与编程工作台",
+      "category": "view",
+      "status": "adopted",
+      "conditions": {
+        "time": "清晨"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-芭拉卧室横床与苹果工作台.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "兔姐姐卧室 · 苹果电脑与平放睡枕",
+      "file": "views/03-兔姐姐卧室-原枕重绘.png",
+      "label": "兔姐姐卧室 · 门口望向原枕与编程工作台",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "清晨"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-姐妹卧室床尺度与房门.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "兔姐姐卧室 · 从窗边望向衣柜与房门",
+      "file": "views/03-兔姐姐卧室-窗边望向衣柜.png",
+      "label": "兔姐姐卧室 · 从窗边望向衣柜与房门",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "清晨"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-姐妹卧室床尺度与房门.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    },
+    {
+      "id": "兔妹妹卧室 · 床与窗边阅读位",
+      "file": "views/04-兔妹妹卧室.png",
+      "label": "兔妹妹卧室 · 立式钢琴与窗边阅读位",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔妹妹卧室增设钢琴.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "兔妹妹卧室 · 从窗边望向衣柜与房门",
+      "file": "views/04-兔妹妹卧室-窗边望向衣柜.png",
+      "label": "兔妹妹卧室 · 从窗边望向衣柜与房门",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-姐妹卧室床尺度与房门.json",
+      "promptEntry": [
+        "outputs",
+        2
+      ]
+    },
+    {
+      "id": "父母卧室 · 双人床与窗边卧榻",
+      "file": "views/05-父母卧室.png",
+      "label": "父母卧室 · 双人床与窗边卧榻",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        4
+      ]
+    },
+    {
+      "id": "家庭卫浴 · 双盆洗手台与淋浴间",
+      "file": "views/06-家庭卫浴.png",
+      "label": "家庭卫浴 · 双盆洗手台与淋浴间",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        5
+      ]
+    },
+    {
+      "id": "全屋剖视 · 七处空间与走廊",
+      "file": "layout/01-全屋剖视.png",
+      "label": "全屋剖视 · 七处空间与走廊",
+      "category": "layout",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/2026-12-07-芭拉卧室横床与苹果工作台.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "兔妹妹卧室增设胡桃木立式钢琴与琴凳，同步更新全屋剖视图。",
+      "archivedAt": "2026-12-06T22:06:58.878Z"
+    },
+    {
+      "version": "2026-12-07-v002",
+      "note": "姐姐房按妹妹房的体量重排，补齐编程工作台、设备与书架；全屋剖视同步更新。",
+      "archivedAt": "2026-12-06T22:10:00.168Z"
+    },
+    {
+      "version": "2026-12-07-v003",
+      "note": "按用户所附图片采用芭拉的横床版卧室，保留收纳格并更换苹果桌面设备，同步全屋剖视。",
+      "archivedAt": "2026-12-06T22:15:15.109Z"
+    },
+    {
+      "version": "2026-12-07-v004",
+      "note": "增加横床全景的电脑与床头睡枕修订版，供对照已采用布局审阅。",
+      "archivedAt": "2026-12-06T22:17:43.439Z"
+    },
+    {
+      "version": "2026-12-07-v005",
+      "note": "归档平枕修订稿，重新生成姐姐房进门全景，补齐两间卧室从窗边看衣柜与房门的反打。",
+      "archivedAt": "2026-12-06T22:24:47.213Z"
+    },
+    {
+      "version": "2026-12-07-v006",
+      "archivedAt": "2026-12-06T22:29:30.739Z",
+      "note": "归档姐姐进门全景和姐妹窗边反打。调整姐姐的床面尺度、妹妹通排衣柜木色与两间卧室的房门结构。"
+    }
+  ]
+}

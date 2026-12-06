@@ -1,0 +1,32 @@
+{
+  "name": "豹拉机构交易室",
+  "tags": [
+    "第三集"
+  ],
+  "note": "第三集第 08 场正式场景。豹拉的机构交易室紧邻星契交易所入口广场，窗前可俯看排队人群。",
+  "mainImage": "交易席望向广场与窗边",
+  "images": [
+    {
+      "id": "交易席望向广场与窗边",
+      "file": "index.png",
+      "label": "交易席望向广场与窗边",
+      "category": "view",
+      "status": "adopted",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-第三集场景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "用户确认采用「交易席望向广场与窗边」作为第 08 场空间基准。",
+      "archivedAt": "2026-12-06T21:05:55.091Z"
+    }
+  ]
+}

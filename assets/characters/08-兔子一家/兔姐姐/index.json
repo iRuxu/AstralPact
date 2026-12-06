@@ -6,5 +6,22 @@
   },
   "assetPrompts": {
     "portraits/02-白兔姐姐采花-探索v2.png": "Edit the referenced white rabbit older sister into a fresh youthful flower-picking character proposal for AstralPact. ONE full-body portrait cinematic image, complete long ears and both feet in frame. Preserve WHITE fur, rabbit face and muzzle, pink nose, warm expressive brown eyes, elegant anthropomorphic rabbit anatomy and high-end feature-film 3D CGI quality. Make her feel more girlish, lively, innocent and light, a young maiden rather than a mature office worker. Change hairstyle from mature bun to soft white loose hair with a simple half-up braid and small pale green ribbon. Replace entire old blue cardigan/blouse/long dark skirt/bag costume with a fresh spring outfit: ivory short puff-sleeve blouse beneath a delicate light sage-green pinafore dress, softly gathered skirt ending below knees, subtle tiny daisy embroidery along hem, comfortable cream flat shoes. Simple ordinary-family clothes, no ornate jewelry. She is picking wildflowers in a sunlit spring meadow: gently lean and reach with one furred hand to pick a small daisy growing beside her while carrying a small woven wicker basket containing a modest handful of white daisies and soft yellow wildflowers in the other hand. Look gently toward the flower with a happy curious soft smile. Readable natural hands and physical flower stems, basket held convincingly. White cotton-tail may peek naturally if angle permits. Pastel green meadow and tiny flowers with soft distant foliage, morning sunlight, airy natural atmosphere. Character remains dominant, no busy scenery, no other characters. Physically based fur and cotton/linen weave, individually resolved fur, soft warm key and subtle cool fill, crisp natural detail, restrained highlights, no plastic toy look, no 2D outlines, no text/watermark, no collage. Preserve species rather than turning into human girl with rabbit ears."
-  }
+  },
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "changes": "角色说明补入用户确认的程序员身份，并关联卧室工作区。",
+      "archivedAt": "2026-12-06T22:10:00.168Z"
+    },
+    {
+      "version": "2026-12-07-v002",
+      "changes": "记录芭拉喜欢苹果设备和更换小收纳格的设定。",
+      "archivedAt": "2026-12-06T22:15:15.109Z"
+    },
+    {
+      "version": "2026-12-07-v003",
+      "changes": "卧室工作台的场景引用更新为已采用的进门全景。",
+      "archivedAt": "2026-12-06T22:30:38.773Z"
+    }
+  ]
 }

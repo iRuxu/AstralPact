@@ -1,0 +1,114 @@
+{
+  "scene": "兔子家室内",
+  "date": "2026-12-07",
+  "channel": "OpenAI 内置 ImageGen",
+  "postprocessing": "保存工具生成的原生 PNG。",
+  "referencePathBase": "场景目录",
+  "outputs": [
+    {
+      "file": "views/03-兔姐姐卧室-原枕重绘.png",
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-97104c82-adef-454f-bd39-4954ae7e352b.png",
+      "status": "candidate",
+      "transparentBackground": false,
+      "prompt": "精确修补一处小道具，用图1新版宽床的芭拉卧室全景作为成图。仅在画面最右下、床头柜前面靠近右画边的奶白地毯上，放回图2原先那个淡粉色兔耳绒布窝，正常小窝约35厘米宽，兔耳造型和入口、软垫参考图2。窝放在房间这一侧侧墙旁，地板上，合理前后遮挡，不压到床，不改近侧的床帮。图1的房间、床的大小位置和整个床脚轮廓均精确保留，床面约占整个室内视图一半，床头靠右，粉长枕、白后枕、布兔，双屏、MacBook、Mac Studio、收纳格、光线、窗和镜头均和图1一致。图2只用来看地面上的小道具。客观写实电影3D渲染，材质和清晰度同图1。全景单幅横屏16:9，没有人物和文字。",
+      "references": [
+        {
+          "order": 1,
+          "file": "archive/生成记录/过程图/2026-12-07-姐姐卧室床尺度初稿.png",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-40ee1b2b-920a-4aae-bf94-cd221b6a3fb0.png",
+          "usage": "本轮姐姐门口全景，大床、床品、家具和构图"
+        },
+        {
+          "order": 2,
+          "file": "archive/2026-12-07-v006/views/03-兔姐姐卧室-原枕重绘.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/03-兔姐姐卧室-原枕重绘.png",
+          "usage": "辨认并恢复床头柜附近粉色兔耳布窝的小道具"
+        }
+      ],
+      "review": "床尾延伸到画面中央附近，床面与妹妹的全景相近，右下可见兔耳布窝。",
+      "width": 1672,
+      "height": 941,
+      "label": "兔姐姐卧室 · 门口望向原枕与编程工作台"
+    },
+    {
+      "file": "views/03-兔姐姐卧室-窗边望向衣柜.png",
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-2db402ff-a079-48b0-b20b-e5182709fe64.png",
+      "status": "candidate",
+      "transparentBackground": false,
+      "prompt": "重新渲染《星契》姐姐芭拉卧室从窗边回望房门的空镜。单一横幅16:9，高级电影3D CG。以图1姐姐卧室的构图、布光与家具为基础，重复目视比对三个参考的对应物。图2妹妹反打只用来对齐房门构造、床的体量，图3是本轮姐姐门口的新大床，是这个房间本体。不要照搬妹妹的原木衣柜、钢琴或绿毯。窗边回看，左是床、后墙左是姐姐原先被认可的奶油白衣柜配小黄铜拉手、后墙右是独立房门、画面右侧是带银色Mac Studio、双屏、MacBook与透明抽屉格的成熟程序员工作台。\n把旧图1的开门穿帮完全纠正：后墙右边安装与图2一模一样的一扇正常的合拢的卧室门，暖象牙色上下两个矩形凹框、上长下短，窄木色门套、左锁边一只水平黄铜执手（向中心伸）、右边垂直门框上小合页。门扇与门套四边吻合，门正常宽高，不画斜出的板面和第二只把手，不透出走廊，门附近的椅背与门把不要叠在一起。对着门时衣柜始终在门左。姐姐床约150×200cm，保持横摆方向，床头靠画面左侧墙、床尾伸向中间，像妹妹家同尺度成人宽床。比旧图1更宽厚，床面前后很有进深，接近图2的成人床体积、图3的床框和床单。靠黄铜交叉杆床头摆原来的粉色长枕，后面暖白枕，前方坐小白兔玩偶；保留床边靠侧墙的粉色兔耳布窝，留有可行走的通道。晨间暖日光、粉灰墙和地板、细木纹与柜门缝清晰独立重新渲染。单幅无人，无字幕。",
+      "references": [
+        {
+          "order": 1,
+          "file": "archive/2026-12-07-v006/views/03-兔姐姐卧室-窗边望向衣柜.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/03-兔姐姐卧室-窗边望向衣柜.png",
+          "usage": "姐姐原窗边反打的取景、衣柜颜色与工作台"
+        },
+        {
+          "order": 2,
+          "file": "views/04-兔妹妹卧室-窗边望向衣柜.png",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-d0b6b943-604c-428e-bcea-644db014d733.png",
+          "usage": "本轮妹妹反打，同户房门式样、合页及把手和床的占画比例"
+        },
+        {
+          "order": 3,
+          "file": "archive/生成记录/过程图/2026-12-07-姐姐卧室床尺度初稿.png",
+          "sourceAtGeneration": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-40ee1b2b-920a-4aae-bf94-cd221b6a3fb0.png",
+          "usage": "本轮姐姐门口全景，核对加宽床的轮廓、织物及床头"
+        }
+      ],
+      "review": "床在画左，奶油白衣柜与合拢的房门同墙。门把在左、合页在右，桌椅与床尾间仍有过道。",
+      "width": 1672,
+      "height": 941,
+      "label": "兔姐姐卧室 · 从窗边望向衣柜与房门"
+    },
+    {
+      "file": "views/04-兔妹妹卧室-窗边望向衣柜.png",
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-d0b6b943-604c-428e-bcea-644db014d733.png",
+      "status": "candidate",
+      "transparentBackground": false,
+      "prompt": "重新渲染图1中的兔妹妹卧室窗边反打，原创电影级3D CG室内摄影。相机、床与床品、琴与琴凳、日光、吊灯、墙纸等遵循图1，一张横幅16:9单独机位。只修以下两处的建筑建模和材料，输出清晰细腻。① 房门左侧整排四扇高衣柜连同框料、下部踢脚板全部采用图1最左侧柜门的天然浅橡木、哑光蜂蜜米色和垂直直纹，四扇一个色系，每扇纹理细微自然变化。保留原有小黄铜旋钮与简洁矩形门框。床毯和墙面原本的绿可以保留。② 重点纠正入口门，图1半开的门扇似乎隔着空气装在门框上，画面里有重叠斜边。重新准确建模一扇完全合拢的普通单扇平开室内门作为本镜状态。位置仍是画面后墙右侧、衣柜右边；再往右是钢琴墙。正面看窗边反打，门扇是高约205厘米、宽约85厘米的正常竖矩形，单片暖象牙色木门，两块简洁凹框，上长下短。一套窄胡桃木门套，两边立框垂直落地，横框正好接两侧，门扇平行后墙、完整嵌入门洞，四周窄而均匀的门缝、底边近地板。合页侧位于画面右侧，唯一可见的一只黄铜横执手位于门扇左边锁边，固定底座在左，手柄朝门中心延伸。不要敞开，不透出走廊，不出现两块门板、门板侧面、额外锁把或第二套门洞。门前自然留出落脚空间。图2只参考同一卧室的琴与床身份。暖日光照出自然木纹、棉布与琴键清晰细节，没有人物或文字，单幅高质量3D CG。",
+      "references": [
+        {
+          "order": 1,
+          "file": "archive/2026-12-07-v006/views/04-兔妹妹卧室-窗边望向衣柜.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/04-兔妹妹卧室-窗边望向衣柜.png",
+          "usage": "妹妹反打原有机位、柜门左侧原木样色及床"
+        },
+        {
+          "order": 2,
+          "file": "views/04-兔妹妹卧室.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/04-兔妹妹卧室.png",
+          "usage": "妹妹的门口全景，核对床和琴"
+        }
+      ],
+      "review": "四扇柜门与围框均为浅橡木。门板在门框内合拢，门把在左、合页在右。",
+      "width": 1672,
+      "height": 941,
+      "label": "兔妹妹卧室 · 从窗边望向衣柜与房门"
+    },
+    {
+      "file": "archive/生成记录/过程图/2026-12-07-姐姐卧室床尺度初稿.png",
+      "sourceFile": "/Users/iruxu/.codex/generated_images/01a24cff-9caf-7ce3-9f5c-5c9f60ef5d41/exec-40ee1b2b-920a-4aae-bf94-cd221b6a3fb0.png",
+      "status": "reference",
+      "transparentBackground": false,
+      "prompt": "为原创动画《星契》的资产库重新渲染一张宽银幕 16:9、高精度、无人、无字的室内电影 CG。图1负责姐姐芭拉的家具、配色与门口朝窗机位。图2是同户妹妹的卧室，精确对齐其床在镜头中的体量与正常透视，不取它的钢琴、木床头或绿色布料。姐姐为成年人，这次床应当和图2一样饱满，完整读作约 150×200 厘米的家用床。锁定机位在门口，窗宽和房间大小维持图1；真正延长床架、加宽床垫，让床尾向左侧走道延伸，让床面前后有明显的深度。图2可看到床的完整长度，床尾落在画面中央附近，宽床面分量足；取这个画面关系。床头贴右侧墙，床长轴从右向左横摆。近侧长边上床垫、粉色编织床尾毯与黄铜床头柱的正常比例清楚。枕头是暖白后枕、前方一只淡粉色长靠枕，前枕正中坐着小白兔玩偶，正常玩偶约24厘米，枕头不可占满整张床，更不要把玩偶和床一起放大。左侧仍是原木长工作台，打开的 MacBook、银色 Mac Studio、横竖双显示器、白键鼠、米色升降椅、技术书和透明收纳抽屉。居中窗台、粉色花、灰蓝窗帘与吊灯同图1，床尾和椅子之间保留通向窗户的走道。现场干净、柔和日光，织纹、黄铜、木地板、细抽屉五金、电脑棱角都重新刻画。按原始室内摄影布局独立出图，无拼图、无人像。",
+      "references": [
+        {
+          "order": 1,
+          "file": "archive/2026-12-07-v006/views/03-兔姐姐卧室-原枕重绘.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/03-兔姐姐卧室-原枕重绘.png",
+          "usage": "姐姐进门机位与家具"
+        },
+        {
+          "order": 2,
+          "file": "views/04-兔妹妹卧室.png",
+          "sourceAtGeneration": "/Users/iruxu/Desktop/2kog/AstralPact/assets/scenes/兔子家室内/views/04-兔妹妹卧室.png",
+          "usage": "妹妹的床及房间尺度"
+        }
+      ],
+      "review": "用于反打的床面尺度参考，尚缺原有的兔耳布窝。",
+      "width": 1672,
+      "height": 941
+    }
+  ]
+}

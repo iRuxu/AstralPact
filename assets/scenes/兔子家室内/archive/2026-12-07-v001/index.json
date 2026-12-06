@@ -1,0 +1,113 @@
+{
+  "name": "兔子家室内",
+  "tags": [
+    "兔子一家"
+  ],
+  "note": "星沙城兔子一家公寓。全屋剖视和六处室内全景待审阅。书房沿用独立场景「兔子家书房」的已采用机位。",
+  "mainImage": "玄关望向客厅与阳台",
+  "images": [
+    {
+      "id": "玄关望向客厅与阳台",
+      "file": "index.png",
+      "label": "玄关望向客厅与阳台",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "餐桌侧看向厨房",
+      "file": "views/02-餐厅与厨房.png",
+      "label": "餐桌侧看向厨房",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    },
+    {
+      "id": "兔姐姐卧室 · 房门望向黄铜床与花材桌",
+      "file": "views/03-兔姐姐卧室.png",
+      "label": "兔姐姐卧室 · 房门望向黄铜床与花材桌",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "清晨"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        2
+      ]
+    },
+    {
+      "id": "兔妹妹卧室 · 床与窗边阅读位",
+      "file": "views/04-兔妹妹卧室.png",
+      "label": "兔妹妹卧室 · 床与窗边阅读位",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        3
+      ]
+    },
+    {
+      "id": "父母卧室 · 双人床与窗边卧榻",
+      "file": "views/05-父母卧室.png",
+      "label": "父母卧室 · 双人床与窗边卧榻",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        4
+      ]
+    },
+    {
+      "id": "家庭卫浴 · 双盆洗手台与淋浴间",
+      "file": "views/06-家庭卫浴.png",
+      "label": "家庭卫浴 · 双盆洗手台与淋浴间",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        5
+      ]
+    },
+    {
+      "id": "全屋剖视 · 七处空间与走廊",
+      "file": "layout/01-全屋剖视.png",
+      "label": "全屋剖视 · 七处空间与走廊",
+      "category": "layout",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/2026-12-07-兔子家室内全景.json",
+      "promptEntry": [
+        "outputs",
+        6
+      ]
+    }
+  ],
+  "history": []
+}

@@ -57,7 +57,28 @@
       "category": "view",
       "status": "adopted",
       "promptRecord": "archive/生成记录/2026-11-21-stage-raised.json"
+    },
+    {
+      "id": "公共交易大厅与行情屏",
+      "file": "views/05-公共交易大厅.png",
+      "label": "公共交易大厅与行情屏",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-第三集场景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
     }
   ],
-  "history": []
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "新增第三集公共交易大厅与行情屏候选。",
+      "archivedAt": "2026-12-06T20:57:19.134Z"
+    }
+  ]
 }

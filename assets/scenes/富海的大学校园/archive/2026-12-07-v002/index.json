@@ -1,0 +1,32 @@
+{
+  "name": "富海的大学校园",
+  "tags": [
+    "第三集"
+  ],
+  "note": "富海就读星辰大学。校门旁有校名石雕，步道直通图书馆。新版主图待确认。",
+  "mainImage": "校园长椅至校门",
+  "images": [
+    {
+      "id": "校园长椅至校门",
+      "file": "index.png",
+      "label": "星辰大学校门石雕与图书馆",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-星辰大学正门.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "校门主图改为向内看图书馆的机位，新增刻有「星辰大学」的石雕，保留长椅和进出路线。",
+      "archivedAt": "2026-12-06T21:08:32.954Z"
+    }
+  ]
+}

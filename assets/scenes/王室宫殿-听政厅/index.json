@@ -7,7 +7,7 @@
       "file": "index.png",
       "label": "入口看向主位",
       "category": "view",
-      "status": "candidate",
+      "status": "adopted",
       "promptRecord": "archive/生成记录/空间补全-audience-front.json"
     },
     {
@@ -27,5 +27,11 @@
       "promptRecord": "archive/生成记录/空间补全-audience-side.json"
     }
   ],
-  "history": []
+  "history": [
+    {
+      "version": "2026-12-07-v005",
+      "note": "将「入口看向主位」的封面状态校正为已采用。",
+      "archivedAt": "2026-12-06T21:13:14.178Z"
+    }
+  ]
 }

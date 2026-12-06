@@ -1,0 +1,26 @@
+{
+  "name": "园区门岗",
+  "tags": [
+    "第三集"
+  ],
+  "note": "《来去匆匆》场景候选。",
+  "mainImage": "车道隔玻璃看岗亭",
+  "images": [
+    {
+      "id": "车道隔玻璃看岗亭",
+      "file": "index.png",
+      "label": "车道隔玻璃看岗亭",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-第三集场景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    }
+  ],
+  "history": []
+}

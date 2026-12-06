@@ -1,0 +1,67 @@
+{
+  "name": "狐狸家客厅",
+  "tags": [
+    "第三集"
+  ],
+  "note": "狐狸父子和兔子一家住在同一小区。第三集第 11 场父子摊牌使用欧式客厅。已认可白墙、白色墙柜和挂钟。两张试坐图用于比较沙发颜色，配色待选。",
+  "mainImage": "玄关望向沙发与茶桌",
+  "images": [
+    {
+      "id": "玄关望向沙发与茶桌",
+      "file": "index.png",
+      "label": "欧式客厅 · 玄关望向沙发与茶几",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "日间"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-欧式客厅.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "富国试坐-焦糖棕沙发",
+      "file": "details/富国试坐-焦糖棕沙发.png",
+      "label": "富国试坐 · 焦糖棕沙发",
+      "category": "detail",
+      "status": "reference",
+      "conditions": {
+        "time": "日间"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-富国试坐沙发配色.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "富国试坐-灰蓝沙发",
+      "file": "details/富国试坐-灰蓝沙发.png",
+      "label": "富国试坐 · 灰蓝沙发",
+      "category": "detail",
+      "status": "reference",
+      "conditions": {
+        "time": "日间"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-富国试坐沙发配色.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "归档原客厅空景与生成记录，现行候选改为法式公寓装修。",
+      "archivedAt": "2026-12-06T21:16:49.089Z"
+    },
+    {
+      "version": "2026-12-07-v002",
+      "note": "已认可白墙、白色墙柜和挂钟。两张试坐图用于比较沙发颜色，配色待选。",
+      "archivedAt": "2026-12-06T21:20:59.282Z"
+    }
+  ]
+}

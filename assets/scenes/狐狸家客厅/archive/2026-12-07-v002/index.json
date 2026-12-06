@@ -1,0 +1,32 @@
+{
+  "name": "狐狸家客厅",
+  "tags": [
+    "第三集"
+  ],
+  "note": "狐狸父子和兔子一家住在同一小区。狐狸家的欧式客厅用于第三集第 11 场父子摊牌，新版待确认。",
+  "mainImage": "玄关望向沙发与茶桌",
+  "images": [
+    {
+      "id": "玄关望向沙发与茶桌",
+      "file": "index.png",
+      "label": "欧式客厅 · 玄关望向沙发与茶几",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "日间"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-欧式客厅.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "归档原客厅空景与生成记录，现行候选改为法式公寓装修。",
+      "archivedAt": "2026-12-06T21:16:49.089Z"
+    }
+  ]
+}

@@ -45,7 +45,28 @@
         "outputs",
         2
       ]
+    },
+    {
+      "id": "光之星契碎片与贴片橱窗",
+      "file": "details/05-光之星契橱窗.png",
+      "label": "光之星契碎片与贴片橱窗",
+      "category": "detail",
+      "status": "candidate",
+      "conditions": {
+        "time": "白天"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-第三集场景.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
     }
   ],
-  "history": []
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "新增第三集光之星契碎片与贴片橱窗候选。",
+      "archivedAt": "2026-12-06T20:57:19.134Z"
+    }
+  ]
 }

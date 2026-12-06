@@ -1,0 +1,26 @@
+{
+  "name": "滴血叉刀",
+  "tags": [
+    "第三集",
+    "片头"
+  ],
+  "note": "《来去匆匆》字心动效的单枚透明叠加素材。",
+  "mainImage": "blade",
+  "images": [
+    {
+      "id": "blade",
+      "file": "index.png",
+      "label": "单枚滴血叉刀 · 透明底",
+      "category": "effect",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/银钢长短刃.json"
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "归档双刃等长、整体猩红的首稿。现行稿改为银钢长短刃，暗红血迹集中在短刃的右下锋口。",
+      "archivedAt": "2026-12-06T21:02:08Z"
+    }
+  ]
+}

@@ -15,7 +15,7 @@
       "file": "index.png",
       "label": "理事书房全景",
       "category": "view",
-      "status": "candidate",
+      "status": "adopted",
       "promptRecord": "archive/生成记录/生成提示词.json",
       "promptEntry": [
         0
@@ -55,5 +55,11 @@
       ]
     }
   ],
-  "history": []
+  "history": [
+    {
+      "version": "2026-12-07-v005",
+      "note": "将「理事书房全景」的封面状态校正为已采用。",
+      "archivedAt": "2026-12-06T21:13:14.176Z"
+    }
+  ]
 }

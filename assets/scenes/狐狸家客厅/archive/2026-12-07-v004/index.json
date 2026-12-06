@@ -1,0 +1,57 @@
+{
+  "name": "狐狸家客厅",
+  "tags": [
+    "第三集"
+  ],
+  "note": "富国与富海的家，与兔子一家同住一个小区。依照导演提供的家具参考改为香槟色拉扣布沙发和描金雕花家具；白墙、墙柜与挂钟沿用已认可设定。新版待确认。",
+  "mainImage": "玄关望向沙发与茶桌",
+  "images": [
+    {
+      "id": "玄关望向沙发与茶桌",
+      "file": "index.png",
+      "label": "香槟金雕花客厅 · 玄关望向沙发与茶几",
+      "category": "view",
+      "status": "candidate",
+      "conditions": {
+        "time": "日间"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-香槟金雕花客厅.json",
+      "promptEntry": [
+        "outputs",
+        0
+      ]
+    },
+    {
+      "id": "富国试坐-香槟金雕花沙发",
+      "file": "details/富国试坐-香槟金雕花沙发.png",
+      "label": "富国试坐 · 香槟色雕花布沙发",
+      "category": "detail",
+      "status": "reference",
+      "conditions": {
+        "time": "日间"
+      },
+      "promptRecord": "archive/生成记录/2026-12-07-香槟金雕花客厅.json",
+      "promptEntry": [
+        "outputs",
+        1
+      ]
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-07-v001",
+      "note": "归档原客厅空景与生成记录，现行候选改为法式公寓装修。",
+      "archivedAt": "2026-12-06T21:16:49.089Z"
+    },
+    {
+      "version": "2026-12-07-v002",
+      "note": "已认可白墙、白色墙柜和挂钟。两张试坐图用于比较沙发颜色，配色待选。",
+      "archivedAt": "2026-12-06T21:20:59.282Z"
+    },
+    {
+      "version": "2026-12-07-v003",
+      "note": "归档上一版空景和两张皮沙发试坐图，按导演参考重做古典欧式家具并试坐。",
+      "archivedAt": "2026-12-06T21:35:49.736Z"
+    }
+  ]
+}
