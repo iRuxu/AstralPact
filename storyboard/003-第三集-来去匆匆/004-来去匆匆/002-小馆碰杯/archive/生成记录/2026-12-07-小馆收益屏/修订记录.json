@@ -1,0 +1,425 @@
+{
+  "channel": "内置 OpenAI ImageGen",
+  "asset": "金红当日收益双屏-原始.png",
+  "prompt": "Produce a flat digital screen texture atlas for inserting into two smartphone displays in a cinema prop VFX shot. EXACTLY TWO adjacent equal-width flat portrait mobile app screenshots, touching along a straight vertical seam at EXACT CENTER of a square 1:1 canvas. EACH portrait UI fills its entire half (aspect 1:2), no phone drawings, no hardware, zero padding or gap between the two screenshots. They are two different accounts in the SAME original fictional Chinese investment app, showing their OWN positive investment return for TODAY. Deep desaturated ink-navy trading app background with high contrast, quiet matte blue-grey grid. On EACH screen large ivory Chinese heading \"今日收益\", prominent CORAL RED Chinese \"盈利\" directly below, a small red upward chevron, and one lucid large coral-red intraday performance line graph riding above a subtle horizontal baseline, broken zig-zag but trending decisively upwards left to right. Two distinct believable curve shapes, the left phone curves in a few steps with a middle dip and recovers, the right in a steadier climb with small dips, consistent visual system. In lower area subtle short bars or minimal dark period tabs, simple understated styling. Headings and graph MUST remain very readable at a small size in a film still. Flat straight-on rectangular screenshots completely full-bleed. No status bar, no notch, no bezel, no branding, no decimal amounts or percentages at all, no tick labels or other small text. No map, no street grid, no map pins, geolocation or route symbols. No composited scene, no perspective, no hands, no photography, no captions.",
+  "references": [],
+  "transparentBackground": false,
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "processing": "将贴图左半用于马去、右半用于思匆；按显示区域四角做透视合成，保留覆在屏上的手指、手机壳、状态栏、人物与原画照明。贴图轻微虚化并随玻璃朝向混入环境色。",
+  "coordinateSystem": "相对 3840×2160 底图的左上角像素；origin 为局部坐标原点，corners 依次为左上、右上、右下、左下，cover 为前景手指遮挡。",
+  "planes": [
+    {
+      "frame": "005",
+      "name": "wide",
+      "origin": [
+        1690,
+        1470
+      ],
+      "corners": [
+        [
+          134,
+          193
+        ],
+        [
+          278,
+          187
+        ],
+        [
+          313,
+          275
+        ],
+        [
+          152,
+          277
+        ]
+      ],
+      "side": "left",
+      "cover": [
+        [
+          140,
+          172
+        ],
+        [
+          199,
+          172
+        ],
+        [
+          197,
+          191
+        ],
+        [
+          194,
+          199
+        ],
+        [
+          190,
+          205
+        ],
+        [
+          184,
+          209
+        ],
+        [
+          179,
+          211
+        ],
+        [
+          173,
+          212
+        ],
+        [
+          166,
+          211
+        ],
+        [
+          159,
+          209
+        ],
+        [
+          154,
+          205
+        ],
+        [
+          150,
+          202
+        ],
+        [
+          146,
+          198
+        ]
+      ],
+      "grade": "table"
+    },
+    {
+      "frame": "006",
+      "name": "horse",
+      "origin": [
+        755,
+        1340
+      ],
+      "corners": [
+        [
+          281,
+          98
+        ],
+        [
+          498,
+          108
+        ],
+        [
+          283,
+          506
+        ],
+        [
+          24,
+          496
+        ]
+      ],
+      "side": "left",
+      "cover": [
+        [
+          -30,
+          415
+        ],
+        [
+          93,
+          383
+        ],
+        [
+          116,
+          370
+        ],
+        [
+          134,
+          364
+        ],
+        [
+          154,
+          359
+        ],
+        [
+          168,
+          355
+        ],
+        [
+          174,
+          346
+        ],
+        [
+          181,
+          359
+        ],
+        [
+          196,
+          358
+        ],
+        [
+          206,
+          352
+        ],
+        [
+          213,
+          344
+        ],
+        [
+          215,
+          352
+        ],
+        [
+          230,
+          347
+        ],
+        [
+          245,
+          342
+        ],
+        [
+          258,
+          340
+        ],
+        [
+          275,
+          333
+        ],
+        [
+          290,
+          329
+        ],
+        [
+          306,
+          326
+        ],
+        [
+          318,
+          320
+        ],
+        [
+          329,
+          320
+        ],
+        [
+          341,
+          318
+        ],
+        [
+          353,
+          316
+        ],
+        [
+          370,
+          317
+        ],
+        [
+          386,
+          321
+        ],
+        [
+          411,
+          309
+        ],
+        [
+          530,
+          315
+        ],
+        [
+          595,
+          570
+        ],
+        [
+          -30,
+          570
+        ]
+      ],
+      "grade": "held"
+    },
+    {
+      "frame": "006",
+      "name": "pigeon",
+      "origin": [
+        1470,
+        955
+      ],
+      "corners": [
+        [
+          194,
+          111
+        ],
+        [
+          435,
+          129
+        ],
+        [
+          320,
+          582
+        ],
+        [
+          69,
+          552
+        ]
+      ],
+      "side": "right",
+      "cover": [
+        [
+          415,
+          295
+        ],
+        [
+          392,
+          305
+        ],
+        [
+          377,
+          315
+        ],
+        [
+          363,
+          325
+        ],
+        [
+          351,
+          338
+        ],
+        [
+          345,
+          347
+        ],
+        [
+          342,
+          354
+        ],
+        [
+          342,
+          361
+        ],
+        [
+          348,
+          372
+        ],
+        [
+          359,
+          379
+        ],
+        [
+          373,
+          385
+        ],
+        [
+          395,
+          388
+        ],
+        [
+          430,
+          390
+        ],
+        [
+          490,
+          299
+        ]
+      ],
+      "grade": "held"
+    },
+    {
+      "frame": "008",
+      "name": "toast",
+      "origin": [
+        1470,
+        1530
+      ],
+      "corners": [
+        [
+          121,
+          183
+        ],
+        [
+          267,
+          178
+        ],
+        [
+          336,
+          269
+        ],
+        [
+          178,
+          274
+        ]
+      ],
+      "side": "left",
+      "grade": "table"
+    },
+    {
+      "frame": "009",
+      "name": "end",
+      "origin": [
+        1690,
+        1470
+      ],
+      "corners": [
+        [
+          137,
+          192
+        ],
+        [
+          280,
+          190
+        ],
+        [
+          314,
+          281
+        ],
+        [
+          149,
+          284
+        ]
+      ],
+      "side": "left",
+      "grade": "table"
+    }
+  ],
+  "outputs": {
+    "005-马去把收益推到临窗三人桌中央.png": {
+      "plate": "archive/2026-12-07-v003/005-马去把收益推到临窗三人桌中央.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "screens": [
+        "wide"
+      ]
+    },
+    "006-思匆把第二部手机转进桌心.png": {
+      "plate": "archive/2026-12-07-v003/006-思匆把第二部手机转进桌心.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "screens": [
+        "horse",
+        "pigeon"
+      ]
+    },
+    "008-三只玻璃杯在桌心碰上.png": {
+      "plate": "archive/2026-12-07-v003/008-三只玻璃杯在桌心碰上.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "screens": [
+        "toast"
+      ]
+    },
+    "009-碰杯后把杯子放回桌上.png": {
+      "plate": "archive/2026-12-07-v003/009-碰杯后把杯子放回桌上.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "screens": [
+        "end"
+      ]
+    }
+  },
+  "status": "候选，待导演确认。"
+}

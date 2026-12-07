@@ -6,6 +6,6 @@
     "update": "npm install --save-dev @2kog/kacha@latest --registry=https://registry.npmjs.org/"
   },
   "devDependencies": {
-    "@2kog/kacha": "^0.3.2"
+    "@2kog/kacha": "^0.3.3"
   }
 }
