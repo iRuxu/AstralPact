@@ -1,0 +1,31 @@
+{
+  "name": "潮汐来信-B",
+  "type": "music",
+  "note": "《星契》第 3 集跳楼段落背景音乐，另留作游戏配乐。官网使用 A 版。",
+  "tags": [
+    "第三集",
+    "游戏"
+  ],
+  "mainTrack": "3c097476-cd38-4d19-be28-e6fa9f21c068",
+  "tracks": [
+    {
+      "id": "3c097476-cd38-4d19-be28-e6fa9f21c068",
+      "file": "tracks/潮汐来信-B.wav",
+      "label": "潮汐来信-B.wav",
+      "category": "music",
+      "status": "adopted",
+      "source": "Suno https://suno.com/song/d24be3f9-364e-4b1c-8628-9b1e75f38b5d 由 M4A 解码为 48 kHz 24 位 PCM，商用授权未核实",
+      "loop": false
+    },
+    {
+      "id": "4723068e-96a2-42f2-89ff-460d0e2163ae",
+      "file": "tracks/潮汐来信-B.m4a",
+      "label": "潮汐来信-B.m4a",
+      "category": "music",
+      "status": "adopted",
+      "source": "Suno https://suno.com/song/d24be3f9-364e-4b1c-8628-9b1e75f38b5d 下载原件，商用授权未核实",
+      "loop": false
+    }
+  ],
+  "history": []
+}
