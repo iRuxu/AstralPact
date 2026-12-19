@@ -122,7 +122,22 @@ or a crop. Keep the emotion restrained and appropriate to the scene.
 
 本次并没有在工具参数中设置成功的精确宽高或质量档位；不要编造seed、采样器、步数、模型版本或质量开关。提示词写“maximum resolution”不等于工具确实输出更大图。
 
-渠道支持指定像素时，直接设置 3840×2160。原生输出较小时，保留原图，从角色和场景资产补绘欠清晰的细节，按原构图合成或超分到交付尺寸。在对应的 `生图.md` 分别记录原生尺寸、实际处理方式和最终尺寸。
+## 图片超分流程
+
+按待处理图片的来源选择工具，适用于分镜和各类美术资产。
+
+- **项目内新生成或重绘**沿用第三集流程。保留 ImageGen 原图，已达到交付尺寸时直接使用。需要超分时使用 Apple MetalFX，不用普通缩放代替。用旧图或外部图作参考生成的新画面也按此流程处理。
+- **旧低分辨率图片、外部图片**需要超分时使用即梦 Paz，保留原图。
+
+横屏 16:9 的 4K 交付使用[第三集 MetalFX 工具源码](../../tools/art/metalfx-4k.m)。在支持 MetalFX 的 Mac 上从项目根目录执行，输入和输出使用不同路径。
+
+```sh
+mkdir -p .kacha/tmp
+clang -fobjc-arc -framework Foundation -framework Metal -framework MetalFX -framework CoreImage -framework CoreGraphics tools/art/metalfx-4k.m -o .kacha/tmp/metalfx-4k
+.kacha/tmp/metalfx-4k "原图.png" "交付图.png"
+```
+
+工具居中裁至最大整数 16:9 画幅，例如 1672×941 裁至 1664×936，再以 MetalFX 空间超分的 Perceptual 模式输出 3840×2160 sRGB PNG。其他画幅按目标比例和尺寸调整工具参数，避免误裁。核对实际像素，在 100% 比例检查细节，并在分镜 `生图.md` 或资产生成记录中注明原始尺寸、裁切、超分方式和交付尺寸。
 
 ## 执行流程
 

@@ -1,0 +1,57 @@
+{
+  "source": "archive/生成记录/原图.png",
+  "sourceRecord": "archive/生成记录/自由港全景.json",
+  "channel": "即梦画布",
+  "command": "node upscale image --mode pro --model image_upscale_paz --resolution 4K",
+  "job": {
+    "preflight": {
+      "status": "ready",
+      "sourceResourceId": "bec4ed26-76f5-493c-91dc-0297717c4149",
+      "observedAtMs": 1797667391412,
+      "actual": {
+        "image": {
+          "width": 1672,
+          "height": 941
+        }
+      },
+      "requested": {
+        "image": {
+          "mode": "pro",
+          "resolution": "4K",
+          "modelName": "image_upscale_paz"
+        }
+      }
+    },
+    "sourceNodeId": "node_n6rrjd7efb",
+    "submitId": "88294d41-7baf-40fb-9365-e97da6792cd4",
+    "nodeId": "node_bsb049z2n8",
+    "resourceIds": [
+      "96502023-2d31-417c-8bd2-b2e1be41e78a"
+    ],
+    "state": "ACCEPTED",
+    "authorizedCredits": 57
+  },
+  "task": {
+    "operationRef": "88294d41-7baf-40fb-9365-e97da6792cd4",
+    "state": "succeeded",
+    "resources": [
+      {
+        "sourceProjectId": "076f8a72-91ab-4108-a5ba-8c346bac1528",
+        "resourceId": "96502023-2d31-417c-8bd2-b2e1be41e78a",
+        "state": "succeeded",
+        "width": 3840,
+        "height": 2161,
+        "format": "png"
+      }
+    ],
+    "submissionOutcome": "accepted",
+    "submission": {
+      "state": "completed",
+      "resubmittable": false
+    }
+  },
+  "originalOutput": "archive/生成记录/Paz原始输出.png",
+  "processing": "3840×2161 底部裁去 1 行，3840×2160 PNG。未缩放。",
+  "review": "全景及100%局部已检查。Paz 吊臂、塔楼轮廓更干净，入口人形和行情线条有重绘，远景仍偏软。待确认。",
+  "status": "candidate"
+}

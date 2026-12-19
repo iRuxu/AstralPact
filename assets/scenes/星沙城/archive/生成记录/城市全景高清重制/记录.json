@@ -1,0 +1,28 @@
+{
+  "channel": "image_gen",
+  "inputs": [
+    [
+      "views/01-城市全景基准.png",
+      "全景构图与光色",
+      "base.png",
+      "1672×941",
+      "Use case: stylized-concept. SAME Hosum coastal metropolis as reference, not another fantasy city. Preserve unmistakable identity: one very tall slender ivory-gold sculptural central spire embraced by ONE enormous upright circular orbital halo; flowing curved white-gold building bases; connected island districts within a broad blue/turquoise coastal bay; graceful low multi-arch sea bridges; forested mountain escarpment with waterfalls to inland river delta in foreground; distant mountain coastline and open sea. Premium cinematic stylized 3D science fantasy, beautiful physically believable water/stone/foliage, rich but controlled color, crisp architectural hierarchy, no generic modern skyscrapers or historical castles, no random extra giant orbital rings. New imagery must maintain this geography and landmark design. Single standalone wide 16:9 image, no collage, no labels/text/watermark. Regenerate the attached panorama as a meticulously detailed 3840x2160 4K UHD film establishing frame. Strictly match reference camera, crop, proportions, silhouettes, light and palette. High forest overlook, falls and faint rainbow bottom left, winding silver S river from bottom center through lush misty valley, warm sunset at x42%, turquoise shallows right, main ring centered x69% y30% diameter 30% of frame height, long arched bridge to right edge. Preserve fine crescent buttresses, delicate spires, deep twilight sky with subtle Milky Way and two shooting stars. Resolve intricate natural canopy, spray, ripples and luminous architectural details with cinematic depth, no painterly smearing."
+    ],
+    [
+      "672.png",
+      "主塔裁片",
+      "tower.png",
+      "1484×1060",
+      "Re-render this exact crop for a high resolution composite. Maintain pixel registration, identical framing, positions and scale, all four edges and colors unchanged. No zoom. Premium cinematic 3D science fantasy CG. Resolve crisp fine physical details of the ivory-gold city, its single huge upright halo, elegant tapered central spire, individual tiny illuminated windows, inset metal seams, stone arches and slender bridge. No text or new objects. Match input aspect ratio 7:5."
+    ],
+    [
+      "576.png",
+      "瀑布裁片",
+      "falls.png",
+      "1448×1086",
+      "Re-render this exact crop for a high resolution composite. Maintain pixel registration, identical framing, positions and scale, all four edges and colors unchanged. No zoom. Premium cinematic 3D science fantasy CG. Resolve crisp fine physical details of the waterfall, fine individual spray, wet rock strata and branches, tiny sharp leaves lit by sunset, keeping the rainbow and mist. No text or new objects. Match input aspect ratio 4:3."
+    ]
+  ],
+  "processing": "底图下延3px，Apple VideoToolbox 4倍超分，去补边，Lanczos3缩至3840×2160。主塔与瀑布羽化合成，轻锐化。",
+  "review": "compare.png 左旧右新，建筑纹饰、岩壁和水花细节更清晰。候选待确认。"
+}

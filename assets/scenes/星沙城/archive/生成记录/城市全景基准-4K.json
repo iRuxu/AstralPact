@@ -1,0 +1,12 @@
+{
+  "file": "views/01-城市全景基准-4K.png",
+  "prompt": "Use case: stylized-concept. SAME Hosum coastal metropolis as reference, not another fantasy city. Preserve unmistakable identity: one very tall slender ivory-gold sculptural central spire embraced by ONE enormous upright circular orbital halo; flowing curved white-gold building bases; connected island districts within a broad blue/turquoise coastal bay; graceful low multi-arch sea bridges; forested mountain escarpment with waterfalls to inland river delta in foreground; distant mountain coastline and open sea. Premium cinematic stylized 3D science fantasy, beautiful physically believable water/stone/foliage, rich but controlled color, crisp architectural hierarchy, no generic modern skyscrapers or historical castles, no random extra giant orbital rings. New imagery must maintain this geography and landmark design. Single standalone wide 16:9 image, no collage, no labels/text/watermark. Regenerate the attached panorama as a meticulously detailed 3840x2160 4K UHD film establishing frame. Strictly match reference camera, crop, proportions, silhouettes, light and palette. High forest overlook, falls and faint rainbow bottom left, winding silver S river from bottom center through lush misty valley, warm sunset at x42%, turquoise shallows right, main ring centered x69% y30% diameter 30% of frame height, long arched bridge to right edge. Preserve fine crescent buttresses, delicate spires, deep twilight sky with subtle Milky Way and two shooting stars. Resolve intricate natural canopy, spray, ripples and luminous architectural details with cinematic depth, no painterly smearing.",
+  "references": [
+    "views/01-城市全景基准.png（构图、地貌、建筑和光色）"
+  ],
+  "note": "原始生成词缺失，沿用视角/02 共用描述并重写全景机位。",
+  "channel": "imagegen",
+  "processing": "1672×941 → FFmpeg Lanczos 3840×2160",
+  "review": "星环、拱桥与瀑布位置基本一致，夕照和彩虹增强，待确认",
+  "status": "candidate"
+}

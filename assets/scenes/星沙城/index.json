@@ -147,7 +147,21 @@
       "promptEntry": [
         2
       ]
+    },
+    {
+      "id": "views/01-城市全景基准-4K",
+      "file": "views/01-城市全景基准-4K.png",
+      "label": "城市全景基准-4K",
+      "category": "view",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/城市全景高清重制/记录.json"
     }
   ],
-  "history": []
+  "history": [
+    {
+      "version": "2026-12-19-v003",
+      "note": "归档直接插值版，主塔与瀑布独立重绘合成",
+      "archivedAt": "2026-12-19T07:26:47.029Z"
+    }
+  ]
 }

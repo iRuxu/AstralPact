@@ -1,0 +1,20 @@
+{
+  "name": "紫荆城",
+  "tags": [
+    "花夏星",
+    "自由贸易港",
+    "星契交易所"
+  ],
+  "note": "花夏星对瓯梦星和美剑星的自由贸易港，城花为紫荆花。",
+  "mainImage": "harbour",
+  "images": [
+    {
+      "id": "harbour",
+      "file": "index.png",
+      "label": "自由港与星契交易所·暮色全景",
+      "category": "view",
+      "status": "candidate",
+      "promptRecord": "archive/生成记录/自由港全景.json"
+    }
+  ]
+}
