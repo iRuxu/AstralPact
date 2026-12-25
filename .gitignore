@@ -8,3 +8,4 @@ dist
 
 /scripts/**/*.mp4
 /storyboard/**/*.mp4
+/world/**/*

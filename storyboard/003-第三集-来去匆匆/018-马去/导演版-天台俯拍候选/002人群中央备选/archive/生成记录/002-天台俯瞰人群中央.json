@@ -1,0 +1,11 @@
+{
+  "prompt": "Single cinematic full bleed 16:9 original 3D CG animation still. Re-stage the plaza of image 1. PRIORITY: completely remove its block of lined-up spectators and replace with a candid, irregular, loosely packed, intermingled crowd of anthropomorphic animal neighbors milling in small uneven clusters, all craning their heads up in alarm toward the roof. Place the two leads INSIDE THE MIDDLE of the crowd, shoulder to shoulder with other people. Numerous bystanders must be CLOSER to the building than the leads, filling the foreground below them all the way toward the burgundy awning. Have some neighbors immediately in front of the leads partially occluding their feet, at their elbows, behind them. As many people below the leads as above. Absolutely no clearing, gap or circle around them. Asymmetric ragged edges, scattered stragglers, varied sizes, spacing, postures, loose diagonals, mixed clothing and species. No rank, queue, grid or geometric formation. Preserve extreme steep downward high-rise rooftop view, near facade receding down bottom edge to shop awning and yellow scooter, dark bay upper left, curved stone balustrade, violet paving, trees, warm streetlamps. Frame a little closer than image 1, two leads each about 13% of frame height, amid darker neighbors. Their faces catch warm amber streetlight, no spotlight circle. Image 2 locks identity and restrained sorrowful closed mouths, wet eyes looking UP; image 3 only for golden bull's flushed reddish pink nose, NOT action. Image 4 for overhead outfits. At center left short-horn golden bull, vivid ruddy pink muzzle, blue polo, navy jacket with orange car pin, arms down. Immediately beside him center right white dove, white bike helmet, red courier vest and pack, clutching black phone against chest with both hands. No reaching yet. No horse anywhere, no falling figure, no foreground body parts, no sky, no text.",
+  "refs": [
+    "storyboard/003-第三集-来去匆匆/018-马去/导演版-天台俯拍候选/002高机位备选/002-高层天台俯瞰街面.png",
+    "storyboard/003-第三集-来去匆匆/018-马去/002-楼下的两人屏住呼吸.png",
+    "storyboard/003-第三集-来去匆匆/018-马去/003-牛来失声喊出马去的名字.png",
+    "storyboard/003-第三集-来去匆匆/018-马去/导演版-天台俯拍候选/003-屏息仰望.png"
+  ],
+  "channel": "OpenAI ImageGen",
+  "transparent_background": false
+}

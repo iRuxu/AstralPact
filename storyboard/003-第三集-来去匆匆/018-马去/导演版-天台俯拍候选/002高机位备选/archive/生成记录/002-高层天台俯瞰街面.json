@@ -1,0 +1,10 @@
+{
+  "prompt": "Create one cinematic 16:9 landscape 3D CG film still. EXTREME LONG SHOT, dramatic vertiginous view from a high-rise rooftop, lens pointing almost vertically straight DOWN along the building from 15 storeys above the ground. Zoom OUT by a factor of FOUR from image 1: the ENTIRE reference 1 street scene fits in the CENTER QUARTER WIDTH of the new frame. The two leads must be TINY, each only 9% of frame height, surrounded by lots of architecture and ground. Show the plunging perspective of a narrow strip of the near high-rise facade with stacked windows receding down along bottom frame edge toward the distant tiled pavement, burgundy shop awning far below. Large dark bay along left, stone balustrade and long waterfront promenade, trees seen from above, amber street lights and long shadows, same deep violet dusk. No horizon. Image 3 for architectural style only. At exact center far below: the SAME compact crowd as image 1, in dark muted coats slightly underexposed, all looking UP, with open tiled foreground. Separate and highlight the front pair with subtle warm rim light and recognizable silhouettes, small but tack sharp. Image 2 only for identity: golden bull on LEFT short horns navy jacket blue polo arms DOWN, white dove courier on RIGHT white bicycle helmet brick red vest red backpack clutching phone to chest. Neither reaching yet. Anthropomorphic animal citizens only. NO horse, no person on roof, no foreground body parts, no falling subject, no text, no borders. Prioritize great altitude and tiny size of the figures.",
+  "refs": [
+    "storyboard/003-第三集-来去匆匆/018-马去/导演版-天台俯拍候选/002-天台俯瞰街口.png",
+    "storyboard/003-第三集-来去匆匆/018-马去/导演版-天台俯拍候选/003-屏息仰望.png",
+    "assets/scenes/高楼下街口/layout/01-海湾街区与住宅全楼.png"
+  ],
+  "channel": "OpenAI ImageGen",
+  "transparent_background": false
+}
