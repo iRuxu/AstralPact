@@ -1,0 +1,25 @@
+{
+  "name": "一路看涨",
+  "tags": [
+    "第三集",
+    "精剪",
+    "候选"
+  ],
+  "note": "第三集「这次不一样」的交易所门前段落。从队伍涌入广场到人群欢呼，乐队在对白下收轻，虎爸爸离开后推向高潮。",
+  "type": "music",
+  "mainTrack": "b6928924-f925-4606-b306-d5ee73789572",
+  "tracks": [
+    {
+      "id": "b6928924-f925-4606-b306-d5ee73789572",
+      "file": "tracks/一路看涨.wav",
+      "label": "一路看涨",
+      "category": "music",
+      "status": "candidate",
+      "source": "Sound 原创生成，第三集精剪候选。商用授权未核实。",
+      "loop": false,
+      "prompt": "Completely original instrumental film cue for a lavish animated city plaza. Buoyant, joyful and utterly convinced the good times will last, with a hint of headlong exuberance. A nimble acoustic orchestral swing in a sunny major key, brisk 120 BPM, 4/4, twelve bars then decay. Immediate rhythmic lift from a real upright bass walking in quarter notes, a crisply syncopated acoustic piano, light brushed kit, bright offbeat strings. Compact woodwind and warm brass replies, never a solo over the lines of dialogue. Build by adding players rather than volume. Peak only in the final two bars, with an unmistakable short, jubilant orchestral button around 23.6 seconds and a natural room tail. Spacious polished cinematic stereo, warm articulate transients. Pure music; no voices, chants, crowd noises, speech or sound effects.",
+      "promptRecord": "archive/生成记录/第三集入场配乐.json"
+    }
+  ],
+  "history": []
+}

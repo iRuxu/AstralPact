@@ -1,0 +1,70 @@
+{
+  "channel": "即梦画布",
+  "date": "2026-12-26",
+  "input": "06B-拍摄输入.json",
+  "result": {
+    "ok": true,
+    "request": "202612262124209E957A37CEF0DF3B7063",
+    "operationRef": "2e7fb56c-2dc4-468a-b52f-cc1c9b4eef6d",
+    "state": "succeeded",
+    "resources": [
+      {
+        "id": "f10a53aa-7722-45e1-92ca-7a1f04cd151c",
+        "state": "succeeded"
+      }
+    ]
+  },
+  "canvasNode": {
+    "nodeId": "node_494c2cace0",
+    "title": "马去 · 06B 背影绕至侧脸再回双眼 · 5秒样片",
+    "type": "video",
+    "status": "success",
+    "layout": {
+      "x": 6436,
+      "y": 36467.08084065942,
+      "width": 568.889,
+      "height": 320
+    },
+    "resources": [
+      {
+        "resourceId": "f10a53aa-7722-45e1-92ca-7a1f04cd151c",
+        "status": "success",
+        "width": 854,
+        "height": 480,
+        "duration": 5.042
+      }
+    ],
+    "up": [
+      "node_v4vbv1bs6d",
+      "node_67976b547d",
+      "node_b8cf3532e1",
+      "node_a5fd40c2c0",
+      "node_ffae09996c"
+    ],
+    "down": [],
+    "credits": 45
+  },
+  "sha256": "5b9c919916fdb24a2a6fd13aae5de21d475fd115ad5dad59ec3b80bf1410ed3b",
+  "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-07B-海湾背影至侧脸-5秒-480p样片.mp4",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 854,
+      "height": 480,
+      "avg_frame_rate": "7260/301",
+      "duration": "5.016667",
+      "nb_frames": "121"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "44100",
+      "avg_frame_rate": "0/0",
+      "duration": "5.056009",
+      "nb_frames": "220"
+    }
+  ],
+  "status": "candidate",
+  "note": "单条 5 秒样片，未用于 V14。画布按播出行号标作 06B，分镜文件沿用 017-07 的编号。"
+}

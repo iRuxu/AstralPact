@@ -1,0 +1,35 @@
+{
+  "canvasId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "nodeId": "node_8r9qqgmkvx",
+  "submitId": "aa0af43a-7069-44bb-b98e-2ed719b388ea",
+  "resourceId": "f95ef110-3460-4a7a-bf52-8ea22e87a8ad",
+  "sha256": "7e3f420b9a484161131453a6ba3b160219dc5bb55f30f05fb730b68214745c54",
+  "requestId": "202612261648136A91864F6576F7E8DE4A",
+  "title": "精剪补镜 B · 黎明开市前 · 样片",
+  "model": "seedance_2.5_draft",
+  "mode": "m2v",
+  "duration": 4,
+  "prompt": "生成一段4秒精细3D电影CG风格短剧，横屏16:9，独立过场，不含片头。\n涉及场景：星契交易所\n翌日清晨，海面微冷，第一束金光落在山顶紫晶建筑。没有人群。\n0–2秒，航拍远景，参考图1{{node:node_dyat2s8ksc}}。沿映着细碎晨光的海湾缓慢向右前方滑行。近处花树轻掠过画面下缘，山顶紫晶交易所位置稳定，水面有真实细浪。\n2–4秒，延续同一轨迹向交易所微推，远处海湾自然视差，八芒星与玻璃穹顶接到一道克制的金色反光，视线停在主厅，接室内会议。\n一镜到底，保持花店、坡路、海岛、铜牛和交易所的相对位置。不要穿墙，不要出现图表、标牌或新增地标。只留海风、远处一声海鸟，无人声，无配乐。\n不要加字幕。",
+  "references": [
+    {
+      "nodeId": "node_dyat2s8ksc",
+      "file": "assets/scenes/星契交易所/views/01-海岛日出与山顶交易所.png"
+    }
+  ],
+  "status": "candidate",
+  "file": "dist/storyboard/003-第三集-来去匆匆/011-砸盘三/index-精剪补镜B-黎明开市前-480p样片.mp4",
+  "resolution": "480p",
+  "ratio": "16:9",
+  "channel": "即梦画布",
+  "actual": "854×480，有效帧率 24 fps，剪映时间线 60 fps",
+  "postprocessing": "原始样片，未转正、未超分",
+  "ffprobe": {
+    "codec_name": "h264",
+    "width": 854,
+    "height": 480,
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "5820/241",
+    "duration": "4.016667",
+    "nb_frames": "97"
+  }
+}

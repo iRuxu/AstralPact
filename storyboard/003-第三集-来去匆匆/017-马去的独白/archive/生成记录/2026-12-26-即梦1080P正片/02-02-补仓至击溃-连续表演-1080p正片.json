@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 2,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "017 · 02 补仓至击溃 · 一镜到底 · 样片",
+    "nodeId": "node_4c1346bbd8",
+    "resourceId": "b546cd92-31d8-4842-9b47-5cb12dac0f0d",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-02-补仓至击溃-连续表演-480p样片.mp4",
+    "sha256": "f110895a98fa9c7fa1590ec3f0dc6fb13a57cca396a3a69d75dec7484f10328d"
+  },
+  "operation": "即梦画布由现有样片转正，保留原样片。",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_cbex0vbhgg",
+    "resourceId": "308c89ce-2fba-4ada-a07b-92e41102918f",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-02-补仓至击溃-连续表演-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/017-02-补仓至击溃-连续表演-1080p正片-58ceaacb2d0e.mp4",
+    "sha256": "58ceaacb2d0efeea4771bee8b3537c1aca81e75c461594087b4bb7c1ad760c27",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "25980/1081",
+        "duration": "18.016667",
+        "nb_frames": "433"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "18.080000",
+        "nb_frames": "781"
+      }
+    ],
+    "title": "马去 · 02 · 补仓至击溃 · 一镜到底 · 正片 1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "02-补仓至击溃-连续表演",
+      "start": "06:56:41",
+      "end": "07:14:41",
+      "source": "c13",
+      "duration": 18.0,
+      "sourceIn": 0.0,
+      "sourceOut": 18.0,
+      "speed": 1.0,
+      "clipId": "0c96e57524ae47c1b767db90a2a790e1"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 433,
+    "hdFrames": 433,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  },
+  "submitId": "9c73baee-4260-432b-a8f5-7cf5b1244e1a",
+  "approvedCreditCeiling": 1152,
+  "promptRecord": "storyboard/003-第三集-来去匆匆/017-马去的独白/样片复剪-连续表演与海湾环绕/即梦.md",
+  "notes": "正片原文件保留即梦原色和时序。套回剪辑需按 V13 口型映射对齐独立原声，按正片相邻帧校色。保留一镜到底。"
+}

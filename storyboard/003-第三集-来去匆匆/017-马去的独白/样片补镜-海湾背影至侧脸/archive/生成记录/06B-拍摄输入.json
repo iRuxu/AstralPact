@@ -1,0 +1,73 @@
+{
+  "channel": "即梦画布",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "prompt": "生成一段5秒精细电影级3D CG动物拟人短剧，横屏16:9，只有本段，不含片头。\n涉及角色：马去-外卖员{{node:node_v4vbv1bs6d}}。原对白{{node:node_67976b547d}}从0秒按原速同步。\n涉及场景：高楼下街口，同栋住宅的海湾楼顶。\n同一片明亮通透的粉紫晚霞，左侧有暖金轮廓光。马去独自站定眺望远方。背影、侧脸、双眼是同一个连续运动中的三个位置，只有摄影机移动，马去不转身追镜头。全程一镜到底。\n0–2.2秒（2.2秒），平视背面中景，起点参考图01{{node:node_b8cf3532e1}}。第一拍保持背影、黄背箱、金色小落日和海湾圆环的位置。接住「赛道」的尾音，吸气时肩膀轻抬，摄影机沿着他的左肩向左绕行，同时向人靠近，越过背箱侧缘，马嘴轮廓向画面左侧显露。马去说：「他们却嘲讽，」\n2.2–3.5秒（1.3秒），运动经过朝画左的侧脸近景，参考图02{{node:node_a5fd40c2c0}}。相机速度连续，沿同一侧略向面前绕，逐渐靠近。风拂动鬃毛，近侧眼睛始终清楚。换气后，马去跟着原声说：「是我不肯脱下长衫。」说话延续至下一时段，嘴能看见时才轻轻咬字。\n3.5–5秒（1.5秒），侧前方双眼特写，终点参考图03{{node:node_ffae09996c}}。相机顺势向眉眼缓推，鼻梁白纹进入画面中央，嘴从画面下沿自然离开。说完「长衫」时慢慢停稳，最后半秒两只眼睛清晰睁开，目光朝画左，眼睑微湿，泪还未落。与图03的双眼大小、位置、光向一致。\n焦点从后脑鬃毛平稳落到近侧眼睛，焦内睫毛和毛发清晰。保持黄头盔、双耳、白鼻纹、深棕色眼睛和黄背箱不变。天色不变暗，落日自然移出画面。禁止切镜、叠化、虚焦过渡、突然放大、发光眼和重复日轮。只用给定原声、换气和轻风，无配乐，不另配音，不重复台词。\n不要加字幕。",
+  "inputs": [
+    {
+      "nodeId": "node_v4vbv1bs6d",
+      "usage": "马去-外卖员主体，约束身份、头盔和背箱。"
+    },
+    {
+      "nodeId": "node_67976b547d",
+      "resourceId": "1bbc8a06-da6d-487a-9280-88ca7d9cb0e7",
+      "usage": "现有独立对白第 67 条的 11–16 秒。没有片头、配乐和风声轨。",
+      "sha256": "4f85b2718cfc30f88ccaa9ced4329954b0c90dba50e34d8966353426c3892fee",
+      "file": "storyboard/003-第三集-来去匆匆/017-马去的独白/样片补镜-海湾背影至侧脸/archive/生成记录/五秒对白.wav"
+    },
+    {
+      "nodeId": "node_b8cf3532e1",
+      "resourceId": "a3d4fb6b-64ce-4cd8-ae3b-8f18e8c863c5",
+      "filename": "01.png",
+      "source": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-07-爸妈与长衫-海湾环绕-1080p正片.mp4",
+      "sourceSha256": "cca21f43a916ba99b186451d4394729fc480d81ebb16ea9825588e837ba59089",
+      "sourceFrameZeroBased": 279,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "77620f0e96efe9af8dae94273c84d97b085b23b5b7fe32473e209d16ec97a14e",
+      "usage": "从前一镜的背面中景开始，保留背箱、落日和海湾圆环的相对位置。"
+    },
+    {
+      "nodeId": "node_a5fd40c2c0",
+      "resourceId": "99dea8fe-443d-4ee7-9dc1-036554b5c1fe",
+      "filename": "02.png",
+      "source": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-04-到后来-视频27-1080p正片.mp4",
+      "sourceSha256": "c0d2e1e02615d9c7de14d14b5db4ebed8228bcd61b029d388ac7fd11072e0cbe",
+      "sourceFrameZeroBased": 3,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "4d79ff91675eb6e5b5d74e5cfe881ca39cc8436f9fd880c5a954f0c05a036c1a",
+      "usage": "马嘴朝画左，固定耳朵、头盔、下颌和侧脸方向。"
+    },
+    {
+      "nodeId": "node_ffae09996c",
+      "resourceId": "07167d0c-2418-4052-8030-462347ef17ac",
+      "filename": "03.png",
+      "source": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-08-长衫家人与闭眼-补镜B-1080p正片.mp4",
+      "sourceSha256": "9534b5047138813d893d43879fda4d75ddc144bf919414fb5d567119b68b0935",
+      "sourceFrameZeroBased": 0,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "d48d85f08c665e175a5cbd7e7fa63c6a2a7bb278e3bc1d2f6ddf2fb90cef2d55",
+      "usage": "下一镜真实首帧，控制眼神、脸部比例、金色轮廓光和湿润下眼睑。"
+    }
+  ],
+  "settings": {
+    "ratio": "16:9",
+    "model": "seedance_2.5_draft",
+    "mode": "m2v",
+    "duration": 5,
+    "resolution": "480p"
+  },
+  "submission": {
+    "nodeId": "node_494c2cace0",
+    "submitId": "2e7fb56c-2dc4-468a-b52f-cc1c9b4eef6d",
+    "state": "accepted",
+    "request": "202612262119034FEBF6D6DD8705F7B7F6"
+  }
+}

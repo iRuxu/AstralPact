@@ -1,0 +1,35 @@
+{
+  "canvasId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "nodeId": "node_b4nbraea52",
+  "submitId": "42f1a962-b954-447e-9448-602b19d97843",
+  "resourceId": "056f60b2-1053-4dfd-b6ab-6ed319a9c051",
+  "sha256": "4150a41a81b38d5f18f23f3877fe08a0d6439a6b98db8e8ac0526e28747e9e89",
+  "requestId": "20261226164810567BD7B181D325B6F537",
+  "title": "精剪补镜 A · 收工前的空桌 · 样片",
+  "model": "seedance_2.5_draft",
+  "mode": "m2v",
+  "duration": 4,
+  "prompt": "生成一段4秒精细3D电影CG风格短剧，横屏16:9，独立过场，不含片头。\n涉及场景：路边小馆\n临海坡道的黄昏，落日从窗外左侧洒入。只拍无人空桌，一镜到底。\n0–2秒，室内固定方向平视中景，参考图1{{node:node_sv6zy1fsm7}}。从过道正对临街木窗。焦点先在窗外发亮的海面，远处一辆车沿坡道驶过，窗沿三角梅被风轻轻吹动。\n2–4秒，同一机位极缓推近，焦点落向空木桌的木纹。一道树影轻过桌面，金色光斑停在桌心，构图稳定，留给下一镜切到三人落座。\n保持同一扇木格窗、蕾丝帘和桌椅原位，桌面始终空着。无人物、无餐具、无延时变形。只有远车声和画外瓷碟碰响，不加音乐和对白。\n不要加字幕。",
+  "references": [
+    {
+      "nodeId": "node_sv6zy1fsm7",
+      "file": "assets/scenes/路边小馆/index.png"
+    }
+  ],
+  "status": "candidate",
+  "file": "dist/storyboard/003-第三集-来去匆匆/003-来去匆匆/002-小馆碰杯/index-精剪补镜A-收工前的空桌-480p样片.mp4",
+  "resolution": "480p",
+  "ratio": "16:9",
+  "channel": "即梦画布",
+  "actual": "854×480，有效帧率 24 fps，剪映时间线 60 fps",
+  "postprocessing": "原始样片，未转正、未超分",
+  "ffprobe": {
+    "codec_name": "h264",
+    "width": 854,
+    "height": 480,
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "5820/241",
+    "duration": "4.016667",
+    "nb_frames": "97"
+  }
+}

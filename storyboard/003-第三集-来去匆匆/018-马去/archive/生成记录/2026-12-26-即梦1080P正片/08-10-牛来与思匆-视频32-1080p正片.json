@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 8,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "视频 32",
+    "nodeId": "node_wertqh09mh",
+    "resourceId": "7343b135-ff6e-4de3-b652-172835ad49cb",
+    "file": "dist/storyboard/003-第三集-来去匆匆/018-马去/index-10-牛来与思匆-视频32-480p样片.mp4",
+    "sha256": "96d8c2b472fe1c7f62b11b26bc3158a3b5075931e902ef82b64351d863f94fbc"
+  },
+  "operation": "即梦画布由现有样片转正，保留原样片。",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_jab0ctk0vf",
+    "resourceId": "31e3503d-d63b-4e4c-845d-b4f70d80550a",
+    "file": "dist/storyboard/003-第三集-来去匆匆/018-马去/index-10-牛来与思匆-视频32-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/018-10-牛来与思匆-视频32-1080p正片-f5acd692c9f5.mp4",
+    "sha256": "f5acd692c9f5a1eae00bb2a8a21aac42a205f02be9e58863bca7c10529770b4b",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "17340/721",
+        "duration": "12.016667",
+        "nb_frames": "289"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "12.063991",
+        "nb_frames": "522"
+      }
+    ],
+    "title": "马去 · 08 · 楼下呼喊 · 正片 1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "10-牛来与思匆",
+      "start": "08:38:29",
+      "end": "08:43:41",
+      "source": "32",
+      "duration": 5.2,
+      "sourceIn": 3.35,
+      "sourceOut": 8.55,
+      "speed": 1,
+      "clipId": "770343ba91e047cbbd66fa6f0473ab82"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 289,
+    "hdFrames": 289,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  },
+  "submitId": "004391ed-d093-40ff-babd-e41d72747d75",
+  "approvedCreditCeiling": 768
+}

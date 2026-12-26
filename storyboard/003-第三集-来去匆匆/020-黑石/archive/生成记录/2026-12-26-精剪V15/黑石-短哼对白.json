@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-26",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "type": "即梦画布 · Seed Audio 1.5 · 全能配音",
+  "input": {
+    "nodeId": "node_f690253db6",
+    "title": "020 · 黑石 · 短哼后带笑讥诮 · 单句干声",
+    "prompt": "只用{{res:bbc661b2-9127-479c-b552-9a55d0c91f49}}里黑石本人的音色，用普通话近距离干声配一句对白。只说一遍：「哼，花夏人会飞。」\n他低头扫完手机，嘴角轻轻一勾，像随口挖苦一句，冷淡、轻蔑，带一丝笑意。开头的“哼”是一小声从鼻腔漏出来的短促冷笑，紧接着把“花夏人会飞”五个字轻快连起来，在一秒左右说完。“会飞”略带讥诮，尾音干脆收住。整句一口气，别拖字、别一字一顿。只有这一个人说话，无前言、无旁白、无其他台词、无音乐、无环境声、无混响。",
+    "model": "seed_audio_v1_5",
+    "mode": "tts",
+    "scenario": "omni-dubbing",
+    "actor": "星契|黑石",
+    "reference": {
+      "kind": "resource",
+      "id": "bbc661b2-9127-479c-b552-9a55d0c91f49",
+      "type": "audio",
+      "writebackSupported": true
+    },
+    "checks": {
+      "reference": true,
+      "model": true,
+      "prompt": true,
+      "empty": true
+    }
+  },
+  "actorVoice": {
+    "title": "星契|黑石",
+    "voice": {
+      "kind": "resource",
+      "id": "bbc661b2-9127-479c-b552-9a55d0c91f49",
+      "type": "audio",
+      "writebackSupported": true
+    },
+    "bytes": 34989,
+    "sha256": "fa17306e7137844e51761dd59846b55902cfc1feec9993f0f20809a46e979d0d"
+  },
+  "receipt": {
+    "nodeId": "node_f690253db6",
+    "submitId": "3b8a4550-fa95-4385-8fb3-87e47dbec9bc",
+    "output": "76e8ee57-8be3-4630-ae3f-96184f657fb8",
+    "approvedCeiling": 72,
+    "reportedCredits": 1,
+    "createdAt": 1798292557025,
+    "sha256": "5dedcafdd34a228aae2c6077f0356e9d01eac66843df2bb020d1a499bb481e41",
+    "size": 59395
+  },
+  "output": "dist/storyboard/003-第三集-来去匆匆/020-黑石/020-黑石-花夏人会飞-轻哼短句.mp3",
+  "status": "adopted",
+  "review": "导演听后选定这句，保留其轻哼、语气、音高和语速。",
+  "audioEdit": {
+    "timelineFPS": 60,
+    "sceneStart": "08:46:41",
+    "voiceStart": "08:55:05",
+    "note": "用同镜对白间的室内底声交叉衔接，保留原有电话铃、手机声与脚步。对白放在单独轨道，加少量短反射，留出自然收尾。",
+    "voice": {
+      "file": "dist/capcut/星契-3-来去匆匆/素材/声音/74-黑石-花夏人会飞-轻哼-0761cb3fa174.wav",
+      "hash": "0761cb3fa174aa6071992e5b39c08dc54d4f74dd0486f1a655aea40804e82776",
+      "bytes": 576044,
+      "display": "74-黑石-花夏人会飞-轻哼.wav",
+      "streams": [
+        {
+          "codec_name": "pcm_s24le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "avg_frame_rate": "0/0",
+          "duration": "2.000000"
+        }
+      ],
+      "record": "storyboard/003-第三集-来去匆匆/020-黑石/archive/生成记录/2026-12-26-精剪V15/黑石-短哼对白.json",
+      "board": "dist/storyboard/003-第三集-来去匆匆/020-黑石/020-黑石-花夏人会飞-轻哼短句.mp3",
+      "sourceOffsetFrames": 504
+    },
+    "room": {
+      "file": "dist/capcut/星契-3-来去匆匆/素材/声音/73-黑石-电话铃与室内环境-05cd3fd403e5.wav",
+      "hash": "05cd3fd403e5de0a978e44bb9426469afd1aa5addba4b2e23f69ab1790812299",
+      "bytes": 4896044,
+      "display": "73-黑石-电话铃与室内环境.wav",
+      "streams": [
+        {
+          "codec_name": "pcm_s24le",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "avg_frame_rate": "0/0",
+          "duration": "17.000000"
+        }
+      ],
+      "record": "storyboard/003-第三集-来去匆匆/020-黑石/archive/生成记录/2026-12-26-精剪V15/黑石-短哼对白.json",
+      "board": "dist/storyboard/003-第三集-来去匆匆/020-黑石/index-黑石-视频33-1080p正片.mp4"
+    }
+  }
+}

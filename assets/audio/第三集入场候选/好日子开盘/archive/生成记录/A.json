@@ -1,0 +1,27 @@
+{
+  "source": "Gemini",
+  "sourceUrl": "https://gemini.google.com/app/02acf4d62be4f85e",
+  "downloadName": "Seven_O_Clock_Light.mp3",
+  "track": "tracks/好日子开盘.mp3",
+  "sha256": "9af8a0ee256e9b9f1844620498fd1f20cf2c302243fd82c152cf6d91f289f017",
+  "seconds": 59.924917,
+  "prompt": "《好日子开盘》｜请生成 30 秒原创纯器乐电影配乐。清晨阳光里人们满怀期待涌向广场，脚步越来越轻快，最后一起抬头欢呼。明亮大调，约 110 BPM，稳定四拍。只用温暖的原声钢琴和极轻的低音提琴，主角是钢琴一个非常简单、留白的上行小动机。第一秒就有轻巧的律动。第 4–18 秒缩成稀疏安静的钢琴和弦和柔软的低音，为对白留出空间。第 18 秒后同一个动机往高处走，左手渐渐饱满，第 23–24 秒落在一个明亮和弦上，最后自然延音。像心里笃定今天一定会有好事。干净、真诚，克制又有喜悦感。不要人声、鼓、铜管、拟音、环境声、喜剧音效、花哨的跑动和突然换段。",
+  "settings": {
+    "时长": "短版",
+    "人声": "纯音乐"
+  },
+  "status": "candidate",
+  "audition": {
+    "id": "A",
+    "startInSource": 28.67,
+    "cutsInSeconds": [],
+    "musicStartInEpisode": 99.15,
+    "musicLength": 26.9,
+    "mixStartInEpisode": 97.8,
+    "mixLength": 29.2,
+    "processing": "独立试听。保留原来的对白和环境声，按台词避让并匹配听感响度。高潮后以低通和音量变化过渡到交易室。",
+    "scorePath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/配乐/A-好日子开盘.mp3",
+    "previewPath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/场景/A-好日子开盘.mp3",
+    "previewSha256": "74df0728bb2a240d44795d25e633b7e8a7bf2b3398ee27e33daca37ae4a7a3ec"
+  }
+}

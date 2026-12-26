@@ -1,0 +1,19 @@
+{
+  "canvasId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "nodeId": "node_e3ce7w6kdb",
+  "submitId": "0b14e8d0-bd7d-4864-8674-7378bfa4a756",
+  "resourceId": "cb9cfd31-5847-4dd4-aa48-8a9df4aaad30",
+  "sha256": "904a233f3b52bf86f9807b486c973d98e328e75c7ee06726a7bd84c7aafe0463",
+  "requestId": "202612261648082012DB5288AB4EE96D42",
+  "title": "配乐样稿 02 · 桌子的另一端",
+  "model": "seed_music_1.0",
+  "mode": "music",
+  "duration": 65,
+  "prompt": "纯器乐，原创电影配乐，优雅冷峻的金融寓言。无歌词、无说话、无人声采样、无吟唱。低音提琴拨弦以每分钟72拍均匀走动，颗粒干燥，稀疏的毡音钢琴弹出一个短小下行三音，停顿。弦乐四重奏的弱奏长音带向内收紧的不协和感，极弱的玻璃摩擦泛音藏在左右远处。中段把节拍抽空留低弦，后半段大提琴缓慢加压，拨奏细分加快，最后一声闷短低音干净停住，留空气余响。室内乐真实弓弦，宽银幕立体声，留出语言空间。不要合唱、不要主唱、不要预告片大鼓、不要流行节奏或电子舞曲。",
+  "references": [],
+  "status": "candidate",
+  "file": "tracks/桌子的另一端.mp3",
+  "channel": "即梦画布",
+  "actual": "MP3 44.1 kHz stereo",
+  "postprocessing": "保留原始输出"
+}

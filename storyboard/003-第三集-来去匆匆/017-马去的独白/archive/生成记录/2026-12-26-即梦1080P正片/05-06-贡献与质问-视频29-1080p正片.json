@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 5,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "视频 29",
+    "nodeId": "node_8g6saags0v",
+    "resourceId": "f1688701-b92e-4b76-8d41-1919947c5291",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-06-贡献与质问-视频29-480p样片.mp4",
+    "sha256": "a59222f2fa2a377ae31564fce85b553d15f5d1933f0e1636f27e40c18b66ad54"
+  },
+  "operation": "即梦画布由现有样片转正，保留原样片。",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_fpjze1pvz2",
+    "resourceId": "52cc8f3e-b7f4-461e-8b5f-c5213c2b1f09",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-06-贡献与质问-视频29-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/017-06-贡献与质问-视频29-1080p正片-34142bde4fc9.mp4",
+    "sha256": "34142bde4fc95c56038ba1d1f1da1e95357212aa591c331591bf60303e244f5e",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "24540/1021",
+        "duration": "17.016667",
+        "nb_frames": "409"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "17.056009",
+        "nb_frames": "737"
+      }
+    ],
+    "title": "马去 · 05 · 贡献与质问 · 正片 1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "06-贡献与质问",
+      "start": "07:52:26",
+      "end": "08:02:56",
+      "source": "29",
+      "duration": 10.5,
+      "sourceIn": 6.483333333333333,
+      "sourceOut": 16.983333333333334,
+      "speed": 1,
+      "clipId": "160160fed1244197b3f1c593c05da4b4"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 409,
+    "hdFrames": 409,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  },
+  "submitId": "278c70ea-f672-4573-a382-7a61d31a8321",
+  "approvedCreditCeiling": 1088
+}

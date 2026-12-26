@@ -1,0 +1,62 @@
+{
+  "canvasId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "nodeId": "node_7fv8rf8ybg",
+  "title": "精剪补镜 B · 黎明开市前 · 样片_正片_1080P",
+  "sourceNodeId": "node_8r9qqgmkvx",
+  "sourceRecord": "样片.json",
+  "sourceResourceId": "f95ef110-3460-4a7a-bf52-8ea22e87a8ad",
+  "resourceId": "a463c065-f533-486a-ae5a-45279e0ae6c3",
+  "file": "dist/storyboard/003-第三集-来去匆匆/011-砸盘三/index-精剪补镜B-黎明开市前-1080p正片.mp4",
+  "sha256": "ca63de1d9156d28206435e2f5e49f8c992f0eb872e630130c4b7ed73fbbe47dd",
+  "channel": "即梦画布",
+  "mode": "导演从选定样片转正，下载原文件",
+  "actual": [
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "4.063991",
+      "nb_frames": "178"
+    },
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "5820/241",
+      "start_time": "0.000000",
+      "duration": "4.016667",
+      "nb_frames": "97"
+    }
+  ],
+  "status": "adopted",
+  "scope": "导演确认用正片替换试剪版的样片。未确认整集定稿。",
+  "promptRecord": "样片.json",
+  "inspection": "1920×1080，97 帧。核对来源、文件哈希、完整解码、逐帧时间戳和切点。海岛晨景取 03:50:37 至 03:54:07，后续 18 帧叠化至 03:54:25。正片前景花枝细节有变化，沿用原版弦乐、风声和切点。",
+  "projectName": "星契-3-来去匆匆-独白前精剪-v6",
+  "uses": [
+    [
+      "01 故事 · 独白前",
+      {
+        "start": 83333,
+        "duration": 3500000
+      },
+      {
+        "start": 230616667,
+        "duration": 3500000
+      }
+    ],
+    [
+      "02 转场 · 光线与空间",
+      {
+        "start": 3583333,
+        "duration": 300000
+      },
+      {
+        "start": 234116667,
+        "duration": 300000
+      }
+    ]
+  ]
+}

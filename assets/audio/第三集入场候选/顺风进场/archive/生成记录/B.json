@@ -1,0 +1,33 @@
+{
+  "source": "Gemini",
+  "sourceUrl": "https://gemini.google.com/app/b5ec53995ab6962c",
+  "downloadName": "Sunlight_On_Concrete.mp3",
+  "track": "tracks/顺风进场.mp3",
+  "sha256": "9bab52839309ad90fb48444da031169b920dde2d44947b10d7223e6ed791798f",
+  "seconds": 62.302042,
+  "prompt": "《顺风进场》｜请生成 30 秒原创纯音乐，城市电影里一群人轻快、自信地走向好消息。阳光感的都市流行律动，106 BPM 左右，大调四拍，干净的弱音电吉他弹一个简短而有弹性的切分和弦型，温暖圆润的电贝司轻巧跟随，节拍只用很轻的底鼓。第一拍立刻进入律动，4–18 秒保持同一动机，简单克制，空出对白的中频。18 秒后吉他从闷音变成更敞亮的和弦，乐观感逐渐升高，23–24 秒落一个轻松的重拍，留下和弦余音。像人们坚信下一秒还会涨，带点潇洒。禁止独奏和炫技，不要旋律层层叠加，不要额外的乐器，不要人声、音效、鼓花、沙锤和密集的高频。",
+  "settings": {
+    "时长": "短版",
+    "人声": "纯音乐"
+  },
+  "status": "candidate",
+  "audition": {
+    "id": "B",
+    "startInSource": 0,
+    "cutsInSeconds": [
+      {
+        "at": 22.74,
+        "sourceSkip": 32,
+        "crossfade": 0.11
+      }
+    ],
+    "musicStartInEpisode": 99.15,
+    "musicLength": 26.9,
+    "mixStartInEpisode": 97.8,
+    "mixLength": 29.2,
+    "processing": "独立试听。保留原来的对白和环境声，按台词避让并匹配听感响度。高潮后以低通和音量变化过渡到交易室。",
+    "scorePath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/配乐/B-顺风进场.mp3",
+    "previewPath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/场景/B-顺风进场.mp3",
+    "previewSha256": "d42f730ea2045710f19b9a4d8672253db6fdb300c976e7194a017cc7d0384cd2"
+  }
+}

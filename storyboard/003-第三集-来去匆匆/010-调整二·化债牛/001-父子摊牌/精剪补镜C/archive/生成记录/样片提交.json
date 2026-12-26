@@ -1,0 +1,39 @@
+{
+  "channel": "即梦画布",
+  "projectId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "title": "精剪补镜 C · 富海回家 · 小区门口 · 样片",
+  "nodeId": "node_4tkkwq0jj9",
+  "submitId": "b4e1200a-5ef7-4014-9b47-27e8ef7c7157",
+  "submittedAt": "2026-12-26T10:25:37.059037+00:00",
+  "statusAtSubmission": "running",
+  "generation": {
+    "model": "seedance_2.5_draft",
+    "prompt": "生成一段4秒精细3D电影CG风格短剧，横屏16:9，独立过场，不含片头。\n涉及角色：富海{{node:node_35hayvkhvj}}\n涉及场景：兔子家小区门岗{{node:node_xeyr20zstc}}\n午后，住宅小区入口的树荫人行道，浅金色斜阳穿过枝叶，石柱、玻璃岗亭和车道横杆留在远处虚焦背景。全程室外，同一镜头。\n0–4秒（4秒），平视远景，正面略偏侧，参考图1{{node:node_36ayzzz3k3}}，只取画面右侧青年狐狸的造型、衣饰和旧棕色皮书包。镜头在小区内朝门口，富海已经走过门岗，位于画面中间略偏右，全身入画。青蓝紫侧扫发、金耳环和金链、酒红袖棒球夹克叠穿浅色连帽衫、破洞牛仔裤、球鞋。书包只挂在他自己的右肩，右手一直攥着肩带，左手空垂，一条蓬松的尾巴低垂。他耷拉着肩膀，耳尖微垂，始终低头看脚下，步子沉而慢，向镜头走来。画左一名普通拟人动物住户从他身后同向快步超过，走出画面左缘，不遮住他。他没抬眼，独自慢半拍走入树荫，右手把肩带攥紧一点，低着头继续走，留在这一步上。\n摄影机稳定，保留人物周围的空处，枝叶光斑缓慢掠过衣袖。自然步速，无切镜。全程不出现手机、室内或父亲。只有远处低低的街声、树叶和由近到远的轻脚步，没人说话，不加配乐。\n不要加字幕。",
+    "references": [
+      {
+        "kind": "node",
+        "id": "node_35hayvkhvj",
+        "type": "element",
+        "writebackSupported": true
+      },
+      {
+        "kind": "node",
+        "id": "node_xeyr20zstc",
+        "type": "element",
+        "writebackSupported": true
+      },
+      {
+        "kind": "node",
+        "id": "node_36ayzzz3k3",
+        "type": "image",
+        "title": "001-富海把书包放到玄关脚边",
+        "writebackSupported": true
+      }
+    ],
+    "mode": "m2v",
+    "resolution": "480p",
+    "durationSeconds": 4,
+    "ratio": "16:9"
+  },
+  "review": "仅提交样片，待审。"
+}

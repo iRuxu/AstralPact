@@ -1,0 +1,108 @@
+{
+  "status": "candidate",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "channel": "即梦画布 · Seedance 2.5 样片",
+  "nodeId": "node_23254e6432",
+  "name": "017 · 长衫到家人 · 晚霞收尾 · 样片",
+  "time": "2026-12-26T12:05:16.262000+00:00",
+  "reservation": 162,
+  "submit": {
+    "nodeId": "node_23254e6432",
+    "submitId": "634f77f9-ef80-4100-a566-2c278f35abc2",
+    "state": "accepted",
+    "request": "2026122620051504447C1BBDD44BEB4891"
+  },
+  "result": {
+    "ok": true,
+    "request": "202612262007298F05F8EEEF370A2B9FB6",
+    "operationRef": "634f77f9-ef80-4100-a566-2c278f35abc2",
+    "state": "succeeded",
+    "resources": [
+      {
+        "id": "beacca44-4c75-473e-854f-760722deef20",
+        "state": "succeeded"
+      }
+    ]
+  },
+  "download": {
+    "resourceId": "beacca44-4c75-473e-854f-760722deef20",
+    "sha256": "1ca2a8e50e3c5a4244ba0477af9317970f0b5987ffbc5b12d3ff4ea282504e88",
+    "size": 21699275,
+    "requestId": "20261226200730C93C02CAA49084E9CE30"
+  },
+  "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-08-长衫家人与闭眼-补镜B-480p样片.mp4",
+  "parameters": {
+    "model": "seedance_2.5_draft",
+    "ratio": "16:9",
+    "resolution": "480p",
+    "mode": "m2v",
+    "duration": 18
+  },
+  "size": [
+    854,
+    480
+  ],
+  "prompt": "生成一段18秒精细电影级3D CG动物拟人短剧，横屏16:9，只含本段，不含片头。\n涉及角色：马去-外卖员{{node:node_v4vbv1bs6d}}，使用主体绑定的原有男声音色。\n涉及场景：高楼下街口，同栋住宅的海湾楼顶。\n全程是同一刻明亮的粉紫晚霞，背后是虚化的海湾，左侧柔暖金边，脸部保持通透。马去低声自言自语，快要说不下去，声音越来越轻。\n0–3秒（3秒），含泪双眼近景，参考图1{{node:node_8db12975d5}}。接住朝左的视线，先轻轻缓一口气，镜头平稳地往后退，露出长鼻和嘴。马去说：「当我脱下了长衫，」\n3–7秒（4秒），侧前方面部近景，参考图2{{node:node_dhz06pst3s}}。视线低下来，嘴角颤一下，努力把句子说完：「却发现他们希望的是我脱光。」\n7–10秒（3秒），同机位，参考图2{{node:node_dhz06pst3s}}。这一整段停顿，不说话，忍住眼泪，喉结微动，嘴张开又停住，轻轻吸气。\n10–16秒（6秒），近正面特写，参考图3{{node:node_8276hasfe6}}。镜头非常缓慢推近，眼睛一直睁着，声音发颤又压下去。马去低声说：「事到如今，最对不起的，就是家人。」\n16–18秒（2秒），面部特写，参考图4{{node:node_c573f1bc20}}。在家人的尾音落尽之后才合嘴、呼气，慢慢闭眼到参考图姿态。此处泪珠仍停在眼角，下一镜才滑下。\n一镜到底，禁止跳变或压暗入夜，脸上光色与参考图4一致。保留栗棕色短毛、额鼻白纹、黄头盔和颈侧黑鬃。瞳孔深色，微湿不发光。双手自然垂下。普通话，嘴部和下颌跟随每个字同步，长衫读 cháng shān。只收对白、换气和极轻的风，无配乐、无背景音乐，不加哭喊或其他台词。\n不要加字幕。",
+  "references": [
+    {
+      "nodeId": "node_v4vbv1bs6d",
+      "source": "星契|马去-外卖员及主体音色",
+      "kind": "element"
+    },
+    {
+      "nodeId": "node_8db12975d5",
+      "source": "视频 30 的 13.850 秒",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_dhz06pst3s",
+      "source": "009-马去停下来想说最后一句.png",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_8276hasfe6",
+      "source": "010-说完最对不起家人后闭上嘴.png",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_c573f1bc20",
+      "source": "视频 32 的 0.042 秒",
+      "kind": "image"
+    }
+  ],
+  "promptOrder": [
+    "node_v4vbv1bs6d",
+    "node_8db12975d5",
+    "node_dhz06pst3s",
+    "node_dhz06pst3s",
+    "node_8276hasfe6",
+    "node_c573f1bc20"
+  ],
+  "inspection": "粉紫晚霞保持到闭眼。样片已出现一滴泪，直接切视频 32 的楼下反应，避免连续落泪。",
+  "usedIn": "星契-3-来去匆匆-精剪-v12",
+  "edits": [
+    {
+      "shot": "08-长衫与家人",
+      "start": "08:18:56",
+      "end": "08:33:50",
+      "source": "r31",
+      "duration": 14.9,
+      "sourceIn": 0.0,
+      "sourceOut": 14.9,
+      "speed": 1,
+      "clipId": "51555d8b8e504d66a2c731b4fb1614c9"
+    },
+    {
+      "shot": "09-闭眼与一滴泪",
+      "start": "08:33:50",
+      "end": "08:38:29",
+      "source": "r31",
+      "duration": 4.65,
+      "sourceIn": 14.9,
+      "sourceOut": 18.0,
+      "speed": 0.6666666666666666,
+      "clipId": "45424d86a6424c07bf0c7e72f32267fe"
+    }
+  ],
+  "statusNote": "仅用于样片审看，未转正。"
+}

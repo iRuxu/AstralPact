@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 1,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "视频 25",
+    "nodeId": "node_4f84rd15w1",
+    "resourceId": "4c9b43de-7049-493e-a673-6687f0acf97f",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-01-解释与家人-视频25-480p样片.mp4",
+    "sha256": "08ca5bc63ba658dbb0ed7dcf0a901c7e7cf78c61043341a0f8f734dbb45a3ea8"
+  },
+  "operation": "首段沿用导演已生成的正片",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_vq7jzm0ke0",
+    "resourceId": "f6319231-0667-49b6-a0d4-998abc60d769",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-01-解释与家人-视频25-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/017-01-解释与家人-视频25-1080p正片-98df3dfef2ee.mp4",
+    "sha256": "98df3dfef2ee282186e8b72347bed3f9bc6184773ab5f2b86d52f2f2ba259647",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "31740/1321",
+        "duration": "22.016667",
+        "nb_frames": "529"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "22.080000",
+        "nb_frames": "953"
+      }
+    ],
+    "title": "视频 25_正片_1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "01-解释与家人",
+      "start": "06:34:41",
+      "end": "06:56:41",
+      "source": "25",
+      "duration": 22.0,
+      "sourceIn": 0.0,
+      "sourceOut": 22.0,
+      "speed": 1,
+      "clipId": "dd56db8d7b774f9f89394d6eab9477e9"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 529,
+    "hdFrames": 529,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  }
+}

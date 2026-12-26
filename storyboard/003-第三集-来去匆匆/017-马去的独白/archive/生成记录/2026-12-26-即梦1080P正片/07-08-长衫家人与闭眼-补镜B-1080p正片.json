@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 7,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "017 · 长衫到家人 · 晚霞收尾 · 样片",
+    "nodeId": "node_23254e6432",
+    "resourceId": "beacca44-4c75-473e-854f-760722deef20",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-08-长衫家人与闭眼-补镜B-480p样片.mp4",
+    "sha256": "1ca2a8e50e3c5a4244ba0477af9317970f0b5987ffbc5b12d3ff4ea282504e88"
+  },
+  "operation": "即梦画布由现有样片转正，保留原样片。",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_eddkdwjwpr",
+    "resourceId": "8d3d216d-2358-412f-826e-f2ac29e0b2f9",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-08-长衫家人与闭眼-补镜B-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/017-08-长衫家人与闭眼-补镜B-1080p正片-9534b5047138.mp4",
+    "sha256": "9534b5047138813d893d43879fda4d75ddc144bf919414fb5d567119b68b0935",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "25980/1081",
+        "duration": "18.016667",
+        "nb_frames": "433"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "18.080000",
+        "nb_frames": "781"
+      }
+    ],
+    "title": "马去 · 07 · 长衫家人与闭眼 · 正片 1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "08-长衫与家人",
+      "start": "08:18:56",
+      "end": "08:33:50",
+      "source": "r31",
+      "duration": 14.9,
+      "sourceIn": 0.0,
+      "sourceOut": 14.9,
+      "speed": 1,
+      "clipId": "51555d8b8e504d66a2c731b4fb1614c9"
+    },
+    {
+      "shot": "09-闭眼与一滴泪",
+      "start": "08:33:50",
+      "end": "08:38:29",
+      "source": "r31",
+      "duration": 4.65,
+      "sourceIn": 14.9,
+      "sourceOut": 18.0,
+      "speed": 0.6666666666666666,
+      "clipId": "45424d86a6424c07bf0c7e72f32267fe"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 433,
+    "hdFrames": 433,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  },
+  "submitId": "24960a49-cb74-42c4-8ffe-9b2c26e2a168",
+  "approvedCreditCeiling": 1152,
+  "promptRecord": "storyboard/003-第三集-来去匆匆/017-马去的独白/粉紫晚霞-样片试剪/即梦.md"
+}

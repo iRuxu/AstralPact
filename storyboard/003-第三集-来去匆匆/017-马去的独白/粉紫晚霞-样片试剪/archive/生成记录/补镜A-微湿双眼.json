@@ -1,0 +1,102 @@
+{
+  "status": "candidate",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "channel": "即梦画布 · Seedance 2.5 样片",
+  "nodeId": "node_ef157fbb1c",
+  "name": "017 · 补仓到击溃 · 微湿眼睛 · 样片",
+  "time": "2026-12-26T12:05:16.263000+00:00",
+  "reservation": 180,
+  "submit": {
+    "nodeId": "node_ef157fbb1c",
+    "submitId": "e1739852-b260-4a49-b170-17f09e83e1e1",
+    "state": "accepted",
+    "request": "2026122620051504447C1BBDD44BEB4891"
+  },
+  "result": {
+    "ok": true,
+    "request": "20261226200721D01AC56869B341EF61AF",
+    "operationRef": "e1739852-b260-4a49-b170-17f09e83e1e1",
+    "state": "succeeded",
+    "resources": [
+      {
+        "id": "198525e3-fba4-47cc-861e-e257d96a9ef9",
+        "state": "succeeded"
+      }
+    ]
+  },
+  "download": {
+    "resourceId": "198525e3-fba4-47cc-861e-e257d96a9ef9",
+    "sha256": "85e408abd0c31582fa45c366c3021a78a69abe888309164c98c65ae035adc50b",
+    "size": 27323963,
+    "requestId": "20261226200721719C9D8B69881B0ADBA2"
+  },
+  "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-03-微湿双眼-补镜A-480p样片.mp4",
+  "parameters": {
+    "model": "seedance_2.5_draft",
+    "ratio": "16:9",
+    "resolution": "480p",
+    "mode": "m2v",
+    "duration": 20
+  },
+  "size": [
+    854,
+    480
+  ],
+  "prompt": "生成一段20秒精细电影级3D CG动物拟人短剧，横屏16:9，只含本段，不含片头。\n涉及角色：马去-外卖员{{node:node_v4vbv1bs6d}}，使用主体绑定的原有男声音色。\n涉及场景：高楼下街口，同栋住宅的海湾楼顶。\n一镜到底，始终是明亮的粉紫晚霞，左后方一层柔暖轮廓光，远城虚焦。马去始终朝画左远方独自低语，风只轻动鬃毛。他很累，想讲清楚自己是怎么走到这一步的。\n0–4秒（4秒），平视肩上近景，参考图1{{node:node_9186440d16}}。从这张图的头部角度与光色起，眼神稍落，慢慢推近，嘴角收紧。马去说：「后来跌了那么多，我补仓。」\n4–11秒（7秒），面部近景，参考图2{{node:node_0ff4de164f}}。沿原轴推近，视线仍落在画左，浅浅吸气，忍着酸楚说：「我一边承受着星契下跌的亏损，一边还要付着融资的利息。」\n11–15秒（4秒），双眼特写，参考图3{{node:node_67fcfe7541}}。推到下眼睑仅有一线透明湿意，眼神短暂停住。马去说：「可是他们还是不肯放过我们，」\n15–19秒（4秒），侧前方面部特写，参考图4{{node:node_70ec6c652f}}。机位顺着同一侧缓缓绕开并后退，他压住那口气说完：「连我最后一点幻想也要击溃。」\n19–20秒（1秒），左向侧脸，参考图5{{node:node_9f080147ae}}。延续拉开动作，侧脸和黄头盔留在画面右侧，让他闭口换气，接下一镜。\n保持栗棕毛、额鼻白纹、黄头盔和黄色配送服。深棕色虹膜、黑瞳孔，眼睛亮度低于周围皮毛，只有细小自然反光，绝不发光、变金或射光，泪水留在下眼睑。镜头始终平滑，禁止跳切或闪变。普通话逐字说完，嘴和下颌自然同步，双手垂下，克制，不喊。只有干净的近声对白、呼吸和极轻的风，完全无背景音乐、无配乐、无额外声音。\n不要加字幕。",
+  "references": [
+    {
+      "nodeId": "node_v4vbv1bs6d",
+      "source": "星契|马去-外卖员及主体音色",
+      "kind": "element"
+    },
+    {
+      "nodeId": "node_9186440d16",
+      "source": "右列视频 25 的 21.708 秒",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_0ff4de164f",
+      "source": "导演版-五段关键帧/F04.png",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_67fcfe7541",
+      "source": "导演版-五段关键帧/F05.png",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_70ec6c652f",
+      "source": "导演版-五段关键帧/F06.png",
+      "kind": "image"
+    },
+    {
+      "nodeId": "node_9f080147ae",
+      "source": "视频 27 的 0.292 秒",
+      "kind": "image"
+    }
+  ],
+  "promptOrder": [
+    "node_v4vbv1bs6d",
+    "node_9186440d16",
+    "node_0ff4de164f",
+    "node_67fcfe7541",
+    "node_70ec6c652f",
+    "node_9f080147ae"
+  ],
+  "inspection": "下眼睑有湿意，深色瞳孔。原始开头的嘴部基本静止，只有眼神特写入剪，首句另用视频 40 的口型。跳过 17.3 秒的角度切换。",
+  "usedIn": "星契-3-来去匆匆-精剪-v12",
+  "edits": [
+    {
+      "shot": "03-微湿双眼",
+      "start": "07:01:11",
+      "end": "07:14:41",
+      "source": "r26",
+      "duration": 13.5,
+      "sourceIn": 6.55,
+      "sourceOut": 16.675,
+      "speed": 0.75,
+      "clipId": "1381cb5f9ac74030bc0e765eeec1b3ea"
+    }
+  ],
+  "statusNote": "仅用于样片审看，未转正。"
+}

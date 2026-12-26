@@ -1,0 +1,51 @@
+{
+  "canvasId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "nodeId": "node_8w68zvdske",
+  "title": "精剪补镜 C · 富海回家 · 小区门口 · 样片_正片_1080P",
+  "sourceNodeId": "node_4tkkwq0jj9",
+  "sourceRecord": "样片结果.json",
+  "sourceResourceId": "fb4e3549-7276-4c0a-8f32-1ccae7e34ff7",
+  "resourceId": "0490c55e-42d8-45a0-a278-213319dc0ee2",
+  "file": "dist/storyboard/003-第三集-来去匆匆/010-调整二·化债牛/001-父子摊牌/index-精剪补镜C-富海回家-1080p正片.mp4",
+  "sha256": "57f75464b86ab38eed3eeb69c98d813df189aab59ff442ace18e539d2d231229",
+  "channel": "即梦画布",
+  "mode": "导演从选定样片转正，下载原文件",
+  "actual": [
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "4.063991",
+      "nb_frames": "178"
+    },
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "5820/241",
+      "start_time": "0.000000",
+      "duration": "4.016667",
+      "nb_frames": "97"
+    }
+  ],
+  "status": "adopted",
+  "scope": "导演确认用正片替换试剪版的样片。未确认整集定稿。",
+  "promptRecord": "样片提交.json",
+  "inspection": "1920×1080，97 帧。核对来源、文件哈希、完整解码、逐帧时间戳和切点。小区门前取正片 0.40 至 2.90 秒，工程位置 03:01:49 至 03:04:19。兔子从身后向画左横穿。门岗朝向可能让富海看起来在往外走，导演知情后决定保留此镜。沿用试剪版脚步和门外环境声。",
+  "projectName": "星契-3-来去匆匆-独白前精剪-v6",
+  "uses": [
+    [
+      "01 故事 · 独白前",
+      {
+        "start": 400000,
+        "duration": 2500000
+      },
+      {
+        "start": 181816667,
+        "duration": 2500000
+      }
+    ]
+  ]
+}

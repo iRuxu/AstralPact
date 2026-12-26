@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 6,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "017 · 07 爸妈与长衫 · 海湾环绕回双眼 · 样片",
+    "nodeId": "node_aa26f72f0c",
+    "resourceId": "06414cd5-42ec-4c72-8261-9f44a3c50f63",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-07-爸妈与长衫-海湾环绕-480p样片.mp4",
+    "sha256": "83191118f36c4c9593b9e18d92cff576372882469d0b3add836a1bc581888a94"
+  },
+  "operation": "即梦画布由现有样片转正，保留原样片。",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_8yvpbcbvda",
+    "resourceId": "653a54b2-fde3-4f49-b61f-726a843cca19",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-07-爸妈与长衫-海湾环绕-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/017-07-爸妈与长衫-海湾环绕-1080p正片-cca21f43a916.mp4",
+    "sha256": "cca21f43a916ba99b186451d4394729fc480d81ebb16ea9825588e837ba59089",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "23100/961",
+        "duration": "16.016667",
+        "nb_frames": "385"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "16.063991",
+        "nb_frames": "694"
+      }
+    ],
+    "title": "马去 · 06 · 爸妈与长衫 · 海湾环绕 · 正片 1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "07-爸妈与长衫-海湾环绕",
+      "start": "08:02:56",
+      "end": "08:18:56",
+      "source": "d13",
+      "duration": 16.0,
+      "sourceIn": 0.0,
+      "sourceOut": 16.0,
+      "speed": 1.0,
+      "clipId": "1a39459054c74b579bb6a249e1be3419"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 385,
+    "hdFrames": 385,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  },
+  "submitId": "171f9634-ebd7-4a43-87b9-36d04c937d00",
+  "approvedCreditCeiling": 1024,
+  "promptRecord": "storyboard/003-第三集-来去匆匆/017-马去的独白/样片复剪-连续表演与海湾环绕/即梦.md",
+  "notes": "正片原文件保留即梦原色和时序。套回剪辑需按 V13 口型映射对齐独立原声，按正片相邻帧校色。将楼群提前出现的日轮处理成霞光，保留海湾落日。08:16:06 回眼睛的切点待补侧脸过渡。"
+}

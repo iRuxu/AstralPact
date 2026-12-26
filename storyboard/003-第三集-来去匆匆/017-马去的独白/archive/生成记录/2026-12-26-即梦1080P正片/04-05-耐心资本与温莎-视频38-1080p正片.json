@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "type": "即梦样片转正片",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "orderInReview": 4,
+  "sequence": "第三集 · 马去独白至楼下呼喊",
+  "selection": "按 V13 的实际放映顺序选择。第六段末尾过渡另议。",
+  "source": {
+    "title": "视频 38",
+    "nodeId": "node_0xsgmqe9w3",
+    "resourceId": "5381bbf6-98d6-451f-b75b-87fdb53990d8",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-05-耐心资本与温莎-视频38-480p样片.mp4",
+    "sha256": "26924ce69331ca3d769a32c47fee7c2fcfaf3fa56b3ed430f9a255ab04e7cfae"
+  },
+  "operation": "即梦画布由现有样片转正，保留原样片。",
+  "resolution": "1080p",
+  "status": "success",
+  "output": {
+    "nodeId": "node_dk7pft2f62",
+    "resourceId": "6c923264-b4f4-4381-9f83-1fd6321d250d",
+    "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-05-耐心资本与温莎-视频38-1080p正片.mp4",
+    "libraryFile": "dist/capcut/星契-3-来去匆匆/素材/画面/017-05-耐心资本与温莎-视频38-1080p正片-a9eb96ca9bcb.mp4",
+    "sha256": "a9eb96ca9bcb6d8e29392dc4c067b0c4855741abb04d96adb3237abf94d48ad5",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "41820/1741",
+        "duration": "29.016667",
+        "nb_frames": "697"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "29.056009",
+        "nb_frames": "1254"
+      }
+    ],
+    "title": "马去 · 04 · 耐心资本与温莎 · 正片 1080P"
+  },
+  "sourceTimingInV13": [
+    {
+      "shot": "05-耐心资本与温莎",
+      "start": "07:30:26",
+      "end": "07:52:26",
+      "source": "38",
+      "duration": 22.0,
+      "sourceIn": 0.6,
+      "sourceOut": 22.6,
+      "speed": 1,
+      "clipId": "565371b078b24eed89e7aa9810f2b4f0"
+    }
+  ],
+  "verification": {
+    "sampleFrames": 697,
+    "hdFrames": 697,
+    "sourceAudioLagSeconds": 0.0,
+    "fullDecode": true,
+    "checksumVerified": true
+  },
+  "submitId": "34ea4bc8-bffb-451b-a1e1-fbeca6707833",
+  "approvedCreditCeiling": 1856
+}

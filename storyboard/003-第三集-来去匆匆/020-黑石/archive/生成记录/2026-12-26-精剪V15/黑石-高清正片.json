@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-26",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "type": "即梦画布已有正片下载",
+  "status": "success",
+  "input": {
+    "sourceNodeId": "node_kfnv5arpag",
+    "sourceResourceId": "b2908fc1-e395-40f5-ba92-9bc8bfbda61b",
+    "sourceTitle": "视频 33",
+    "nodeId": "node_ne23ecsbm7",
+    "resourceId": "e65e1c51-5c9f-4333-b055-79806b0864d2",
+    "title": "视频 33_正片_1080P",
+    "createdAt": 1798230696723,
+    "sha256": "1faeaeffcd9d042480fbc550f19e58c6d8ee6e960f4274fc3a0540e4faf11658",
+    "size": 36904021,
+    "generation": {
+      "model": "seedance_2.5_draft",
+      "mode": "m2v",
+      "ratio": "16:9",
+      "duration": 17,
+      "resolution": "480p",
+      "prompt": "{{node:node_8d7kcp2tfe}}为黑石主体，使用其绑定音色。17秒，16:9，3D动画。按已连接的001–005分镜顺序：0–3秒，承接黑场，先电话铃响，再亮出冷色金融大厦远景；落地窗前是黑石背影，肩旁露出咖啡杯，远处有救援警笛。3–7秒窗侧中近景，黑石一手端杯，另一手抬手机到目光下方扫一眼；冷窗光勾侧脸，杯中液面平稳，警笛隔玻璃消退，空调声渐清。7–11秒侧脸近景，视线仍在屏上，黑石先轻哼一声，自然地以冷漠、带嘲讽的口吻说“花夏人会飞。”语速自然，不要太慢。说完不等回应，不再看第二眼，放低手机。11–17秒背后三分之二中景，他端杯转身走向交易终端，镜头从肩旁缓推至花夏星契市场行情占满画面，缓切黑结束。全场无配乐，空调声随最后黑场收掉。不展示楼下动作，不增加对白或字幕。",
+      "refs": [
+        {
+          "nodeId": "node_0ab1807afh",
+          "kind": "node",
+          "title": "005-全市场行情占满屏幕",
+          "type": "image",
+          "inputResources": [
+            "1c7a30f9-edb6-402d-b9a0-56dad882c352"
+          ]
+        },
+        {
+          "nodeId": "node_0knay24jxa",
+          "kind": "node",
+          "title": "002-黑石端杯扫一眼手机",
+          "type": "image",
+          "inputResources": [
+            "b693a6ef-0a99-4693-b041-6370b31fdac1"
+          ]
+        },
+        {
+          "nodeId": "node_2729234tbn",
+          "kind": "node",
+          "title": "004-黑石转身走向交易终端",
+          "type": "image",
+          "inputResources": [
+            "3c9cbfa5-335e-4486-b0f8-3e2359140f74"
+          ]
+        },
+        {
+          "nodeId": "node_5vcg0qm0wp",
+          "kind": "node",
+          "title": "001-黑石持杯立在落地窗前",
+          "type": "image",
+          "inputResources": [
+            "db00825c-e888-4a58-b8d4-20b879533a36"
+          ]
+        },
+        {
+          "nodeId": "node_cmbwexkz83",
+          "kind": "node",
+          "title": "003-黑石读完消息淡淡开口",
+          "type": "image",
+          "inputResources": [
+            "ca6614b1-526b-4816-88bf-979c7754edc3"
+          ]
+        },
+        {
+          "nodeId": "node_8d7kcp2tfe",
+          "kind": "node",
+          "title": "星契|黑石",
+          "type": "element",
+          "inputResources": [
+            "3b3c729b-490a-405a-834a-7afef47c1ff8",
+            "bbc661b2-9127-479c-b552-9a55d0c91f49"
+          ]
+        }
+      ]
+    }
+  },
+  "file": {
+    "file": "dist/capcut/星契-3-来去匆匆/素材/画面/020-黑石-视频33-1080p正片-1faeaeffcd9d.mp4",
+    "hash": "1faeaeffcd9d042480fbc550f19e58c6d8ee6e960f4274fc3a0540e4faf11658",
+    "bytes": 36904021,
+    "display": "020-黑石-视频33-1080p正片.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "24540/1021",
+        "duration": "17.016667",
+        "nb_frames": "409"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "17.056009",
+        "nb_frames": "737"
+      }
+    ],
+    "board": "dist/storyboard/003-第三集-来去匆匆/020-黑石/index-黑石-视频33-1080p正片.mp4",
+    "nodeId": "node_ne23ecsbm7",
+    "resourceId": "e65e1c51-5c9f-4333-b055-79806b0864d2",
+    "title": "视频 33_正片_1080P",
+    "record": "storyboard/003-第三集-来去匆匆/020-黑石/archive/生成记录/2026-12-26-精剪V15/黑石-高清正片.json"
+  }
+}

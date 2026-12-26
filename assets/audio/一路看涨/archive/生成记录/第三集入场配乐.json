@@ -1,0 +1,207 @@
+{
+  "title": "一路看涨",
+  "source": "Sound",
+  "duration": 26.9,
+  "file": "tracks/一路看涨.wav",
+  "sha256": "ef6ab48feacf572f49766b4fd71d663760b886497c33c61a8a892fef0d6251ae",
+  "request": {
+    "seconds": 26.9,
+    "caption": {
+      "description": "Completely original instrumental film cue for a lavish animated city plaza. Buoyant, joyful and utterly convinced the good times will last, with a hint of headlong exuberance. A nimble acoustic orchestral swing in a sunny major key, brisk 120 BPM, 4/4, twelve bars then decay. Immediate rhythmic lift from a real upright bass walking in quarter notes, a crisply syncopated acoustic piano, light brushed kit, bright offbeat strings. Compact woodwind and warm brass replies, never a solo over the lines of dialogue. Build by adding players rather than volume. Peak only in the final two bars, with an unmistakable short, jubilant orchestral button around 23.6 seconds and a natural room tail. Spacious polished cinematic stereo, warm articulate transients. Pure music; no voices, chants, crowd noises, speech or sound effects.",
+      "genres": [
+        "film score",
+        "orchestral swing"
+      ],
+      "instruments": [
+        "acoustic piano",
+        "upright bass",
+        "brushed drums",
+        "strings",
+        "brass"
+      ],
+      "keywords": [
+        "joyful",
+        "upward momentum",
+        "urban",
+        "elegant",
+        "exhilarating"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 3.9,
+        "description": "Dive straight into the rush: piano pickup, springy bass and high skipping strings, two sunny ascending gestures."
+      },
+      {
+        "start": 3.9,
+        "end": 14.6,
+        "description": "Thin down into a busy but delicate undercurrent for dialogue. Walking bass, soft snare brushes, short chords answering each other. Keep the infectious forward motion and leave the center open."
+      },
+      {
+        "start": 14.6,
+        "end": 21.4,
+        "description": "Gradual rising sequence in bouncing strings and piano. Open up the harmony and add quick brass replies on the offbeats; everyone is swept along."
+      },
+      {
+        "start": 21.4,
+        "end": 24.2,
+        "description": "Burst into an exuberant full ensemble flourish. Land a bright, clipped brass and strings final chord with a single cymbal accent just before 24 seconds."
+      },
+      {
+        "start": 24.2,
+        "end": 26.9,
+        "description": "Natural reverberation of the button fades into silence. No new notes."
+      }
+    ]
+  },
+  "review": "已试听原曲和对白混音。v10 试用，待导演确认。",
+  "edit": {
+    "draft": "星契-3-来去匆匆-独白前精剪-v10",
+    "start": "01:39:09",
+    "end": "02:06:03",
+    "fps": 60,
+    "file": "17-一路看涨-排队入场.wav",
+    "sha256": "85a836d9c5919dbbdce9e587ea534822c523740c2f9e9a2d6406d1258da01fb1",
+    "processing": "裁掉开头 61 毫秒静音，保留片段时长。低频高通，人物说话时减弱中置中高频，尾音随切入交易室变暗。工程内保留独立立体声配乐。",
+    "params": {
+      "gain_db": [
+        [
+          0,
+          -3.4
+        ],
+        [
+          0.2,
+          -1.9
+        ],
+        [
+          0.9,
+          -1.5
+        ],
+        [
+          2.85,
+          -0.85
+        ],
+        [
+          3.42,
+          -3.4
+        ],
+        [
+          3.75,
+          -5.6
+        ],
+        [
+          3.9,
+          -6.9
+        ],
+        [
+          6.95,
+          -6.25
+        ],
+        [
+          7.42,
+          -5.8
+        ],
+        [
+          8.25,
+          -1.75
+        ],
+        [
+          9.3,
+          -0.3
+        ],
+        [
+          10.4,
+          -2.05
+        ],
+        [
+          11.16,
+          -1.8
+        ],
+        [
+          12.35,
+          -4
+        ],
+        [
+          13.35,
+          -2.8
+        ],
+        [
+          14.24,
+          -5.85
+        ],
+        [
+          15,
+          -6.65
+        ],
+        [
+          16.62,
+          -8.25
+        ],
+        [
+          17.4,
+          -8.1
+        ],
+        [
+          17.82,
+          -7.15
+        ],
+        [
+          18.86,
+          -5.95
+        ],
+        [
+          19.7,
+          -5.1
+        ],
+        [
+          20.56,
+          -4.7
+        ],
+        [
+          21.64,
+          -3.7
+        ],
+        [
+          22.53,
+          -3.5
+        ],
+        [
+          22.8,
+          -4.1
+        ],
+        [
+          23.23,
+          -5.3
+        ],
+        [
+          23.59,
+          -5.35
+        ],
+        [
+          23.88,
+          -4.9
+        ],
+        [
+          24.07,
+          -5.55
+        ],
+        [
+          24.24,
+          -8.9
+        ],
+        [
+          24.66,
+          -11
+        ],
+        [
+          26.6,
+          -15
+        ]
+      ],
+      "advance": 0.061,
+      "cut": 0.34,
+      "bloom": 0.035
+    }
+  }
+}

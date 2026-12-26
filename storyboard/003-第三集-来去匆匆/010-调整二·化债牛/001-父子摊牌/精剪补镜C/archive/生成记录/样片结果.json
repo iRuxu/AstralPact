@@ -1,0 +1,30 @@
+{
+  "nodeId": "node_4tkkwq0jj9",
+  "resourceId": "fb4e3549-7276-4c0a-8f32-1ccae7e34ff7",
+  "status": "success",
+  "file": "dist/storyboard/003-第三集-来去匆匆/010-调整二·化债牛/001-父子摊牌/index-精剪补镜C-富海回家-480p样片.mp4",
+  "sha256": "699f58cbbf3f054d887f5b209e8af8ddb5a0935008b096f7eff126c2a89f759e",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0",
+        "duration": "4.063991",
+        "nb_frames": "178"
+      },
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 854,
+        "height": 480,
+        "avg_frame_rate": "5820/241",
+        "duration": "4.016667",
+        "nb_frames": "97"
+      }
+    ]
+  },
+  "review": "样片待导演确认。书包、衣着、低头姿态与玄关一致。兔子从身后向画左横穿，并非同向超过。未转正。"
+}

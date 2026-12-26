@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-26",
+  "canvas": "https://jimeng.jianying.com/ai-tool/ai-canvas/44e8f5b2-7061-4829-925f-013840fa37ce",
+  "type": "即梦画布已有正片下载",
+  "status": "success",
+  "input": {
+    "sourceNodeId": "node_494c2cace0",
+    "sourceResourceId": "f10a53aa-7722-45e1-92ca-7a1f04cd151c",
+    "nodeId": "node_vw2a34hwk0",
+    "resourceId": "0116cdb7-ecb0-44ec-bd16-5d3c0164db66",
+    "title": "马去 · 06B 背影绕至侧脸再回双眼 · 5秒样片_正片_1080P",
+    "createdAt": 1798292116807,
+    "sha256": "e9146f7ce2174b567c0e6c18a560dd9628f2f52eee97b2ccf5e0ec565e65978e",
+    "size": 10590634
+  },
+  "file": {
+    "file": "dist/capcut/星契-3-来去匆匆/素材/画面/017-07B-海湾背影至侧脸-5秒-1080p正片-e9146f7ce217.mp4",
+    "hash": "e9146f7ce2174b567c0e6c18a560dd9628f2f52eee97b2ccf5e0ec565e65978e",
+    "bytes": 10590634,
+    "display": "017-07B-海湾背影至侧脸-5秒-1080p正片.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "7260/301",
+        "duration": "5.016667",
+        "nb_frames": "121"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "5.056009",
+        "nb_frames": "220"
+      }
+    ],
+    "board": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-07B-海湾背影至侧脸-5秒-1080p正片.mp4",
+    "nodeId": "node_vw2a34hwk0",
+    "resourceId": "0116cdb7-ecb0-44ec-bd16-5d3c0164db66",
+    "title": "马去 · 06B 背影绕至侧脸再回双眼 · 5秒样片_正片_1080P",
+    "record": "storyboard/003-第三集-来去匆匆/017-马去的独白/样片补镜-海湾背影至侧脸/archive/生成记录/06B-高清正片.json"
+  },
+  "sample": "06B-样片.json",
+  "review": "导演确认过渡，并在画布转正。",
+  "checks": {
+    "frames": 121,
+    "similarity": [
+      0.9837,
+      0.9862,
+      0.9926,
+      0.9982,
+      0.9986
+    ],
+    "worstFrame": 91,
+    "lag": 0.0,
+    "meta": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "avg_frame_rate": "7260/301",
+        "duration": "5.016667",
+        "nb_frames": "121"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "44100",
+        "avg_frame_rate": "0/0",
+        "duration": "5.056009",
+        "nb_frames": "220"
+      }
+    ]
+  }
+}

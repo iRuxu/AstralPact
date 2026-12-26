@@ -1,0 +1,44 @@
+{
+  "name": "001-马去背向镜头望着海湾.png",
+  "status": "candidate",
+  "channel": "OpenAI ImageGen 内置工具",
+  "prompt": "Use case: stylized-concept, feature-animation continuity keyframe. Create one pristine 3840×2160 horizontal 16:9 cinematic still for the original animated short 星契. This is a change of CAMERA POSITION on the very same still, silent rooftop moment in input 1. A single tired adult anthropomorphic horse courier, now seen from BEHIND, standing still gazing across a luminous bay. His back is to the lens. No other character. Quiet and intimate.\nReference 1 is the actual previous shot. Match its waist-to-upper-thigh framing, proportions, slim standing pose, both gloved arms hanging heavy, ochre yellow jacket, relaxed shoulders, ears, helmet, pink and lilac evening sky. Camera has already arced about 155 degrees around him at constant eye height and distance; his stance has not changed. We see almost the whole rear face of his pack, a slim sliver of the left-facing side of his muzzle peeking left beyond the black mane, no visible eye, both ears complete. Figure about 25% of frame width, centred near x=62%, top of ears near y=18%, hips at bottom. Large sky. Still an open medium-wide shot. \nReference 2 is the exact character model sheet. Use the BACK view on the right to match the square yellow insulated bag, twin zip, black piping, SINGLE silver reflective band low on the bag, helmet back vents, dark mane at nape, warm chestnut ears, worn jacket cuffs and reflective sleeve stripes. No lettering. Just one backpack. No front pockets on the back, no visible face.\nReference 3 is for distant environment geography ONLY: across the bay, a delicate luminous ring around a distant spire slightly LEFT OF CENTRE, faint bridge, layered mauve mountains and a small low warm sun to the left with its gold path on calm water. Distant waterfront low in frame, horizon 64% down. Do not copy the terrace furniture, flowers, stone wall or building. Only the same simple low thin dark metal railing from image 1 gently crosses the very bottom behind his elbows. No view down. \nReference 4 locks the already approved pink-violet and peach sky, small evening sun, left rimlight on individual mane strands, golden edge along left ear, readable cool diffuse light on the pack, soft atmospheric distant city. Keep the soft and bright palette of inputs 1 and 4. No giant sun, silhouetting, title, bars, watermarks, logos, text, multiple views or diagram. Same polished, elegantly art-directed, physically believable feature film 3D CGI, compact folds of woven cloth, tactile fur, clear separation between helmet, hair, dark webbing and warm scuffed nylon. Subtle natural wind lifts only a few hairs. No excessive bloom or orange cast.",
+  "references": [
+    {
+      "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-06-贡献与质问-视频29-480p样片.mp4",
+      "time": 16.966667,
+      "usage": "正面中景、上身比例、手臂和晚霞",
+      "refHash": "6f76cb7a7440bac49b88245cd9ba251f9f962870273ee829b34d58e396fb3a52"
+    },
+    {
+      "file": "assets/characters/07-其他散户/马去-外卖员/3d-turnaround.png",
+      "usage": "角色背面、背箱、头盔与工作服",
+      "refHash": "ed7c1a8d5257c73ed9efa7fe6f6a8fd2be83295df8deff1830c12891be3d54a6"
+    },
+    {
+      "file": "assets/scenes/高楼下街口/views/06-楼顶平台与海湾暮色.png",
+      "usage": "海湾街区、环形地标和落日位置",
+      "refHash": "0c05db4e4e37a6b0330245e5089cff0c195a62661f7f1faae8d488af83f9832c"
+    },
+    {
+      "file": "dist/storyboard/003-第三集-来去匆匆/017-马去的独白/index-01-解释与家人-视频25-480p样片.mp4",
+      "time": 21.708,
+      "usage": "海面光线和粉紫色天空",
+      "refHash": "6f52410d937c25c4edf74d2e03779e91ba22ede7b7712b145f1ca8afde6cfee8"
+    }
+  ],
+  "original": {
+    "file": "001-马去背向镜头望着海湾.png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "6cfb957bd17d7ef9bf6277c66bc9273ef33c37dd0160721e7f135163c7ae692a"
+  },
+  "processing": "居中裁至1664×936，Apple MetalFX Spatial Perceptual，sRGB PNG",
+  "output": {
+    "file": "storyboard/003-第三集-来去匆匆/017-马去的独白/样片复剪-连续表演与海湾环绕/001-马去背向镜头望着海湾.png",
+    "width": 3840,
+    "height": 2160,
+    "sha256": "444447e5d2a5dae9fb68919d35c19fa826c3bf55e1b2adfab8568894a2ab1028"
+  },
+  "check": "耳尖和背箱均完整，面朝左侧海湾，头盔与鬃毛分离，背带和反光条无文字。非原生4K。"
+}

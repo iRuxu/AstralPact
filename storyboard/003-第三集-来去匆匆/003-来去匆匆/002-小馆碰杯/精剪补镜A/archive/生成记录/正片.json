@@ -1,0 +1,25 @@
+{
+  "canvasId": "44e8f5b2-7061-4829-925f-013840fa37ce",
+  "nodeId": "node_89dp8m5bvs",
+  "title": "精剪补镜 A · 收工前的空桌 · 样片_正片_1080P",
+  "sourceNodeId": "node_b4nbraea52",
+  "sourceRecord": "样片.json",
+  "sourceResourceId": "056f60b2-1053-4dfd-b6ab-6ed319a9c051",
+  "resourceId": "5b078c43-fc69-4335-ad87-240fead86200",
+  "file": "dist/storyboard/003-第三集-来去匆匆/003-来去匆匆/002-小馆碰杯/index-精剪补镜A-收工前的空桌-1080p正片.mp4",
+  "sha256": "56efda9b8275648b67b624f62f56d433d26033c647dcde5b708999671c581e42",
+  "channel": "即梦画布",
+  "actual": "1920×1080，有效帧率 24 fps，共 97 帧",
+  "mode": "用户在画布上从已认可的空桌样片转正",
+  "status": "adopted",
+  "scope": "导演认可空桌设计，指定将正片替换进独白前精剪 v2。未确认整集定稿。",
+  "inspection": "已核对样片来源、完整解码、尺寸、抽帧与原切点，保留独立环境声轨。",
+  "promptRecord": "样片.json",
+  "references": [
+    {
+      "kind": "element",
+      "name": "星契路边小馆",
+      "nodeId": "node_sv6zy1fsm7"
+    }
+  ]
+}

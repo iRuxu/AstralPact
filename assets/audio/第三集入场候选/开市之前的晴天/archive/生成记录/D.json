@@ -1,0 +1,31 @@
+{
+  "source": "Suno v6.1",
+  "sourceUrl": "https://suno.com/song/c559092a-2369-4c50-8d74-7a0a9ce99314",
+  "downloadName": "星契 · 开市之前的晴天.mp3",
+  "track": "tracks/开市之前的晴天·人潮.mp3",
+  "sha256": "7e31b92bc70928e838286bdfc2fdc1ee8b7e0f103cd69a80853f0dc0127c6f49",
+  "seconds": 29.8,
+  "prompt": "Instrumental, original romantic cinematic chamber strings, 118 BPM, 4/4, sunny major, warm human optimism. A delighted crowd streaming into a grand city square. Just one elegant repeating rhythmic idea: softly bouncing cello pizzicato in straight eighths and a very spare legato violin line over it. Leave most beats empty, centered dialogue needs room. Immediate bright opening, then a steady quiet repeated figure, no competing melodies. Over the last six seconds open out to one sweeping major chord, a sense of irresistible collective hope. Let the last chord ring naturally. Lush, real, intimate string ensemble recording. Short film cue.",
+  "settings": {
+    "duration": 30,
+    "model": "v6.1",
+    "style": "Instrumental, original romantic cinematic chamber strings, 118 BPM, 4/4, sunny major, warm human optimism. A delighted crowd streaming into a grand city square. Just one elegant repeating rhythmic idea: softly bouncing cello pizzicato in straight eighths and a very spare legato violin line over it. Leave most beats empty, centered dialogue needs room. Immediate bright opening, then a steady quiet repeated figure, no competing melodies. Over the last six seconds open out to one sweeping major chord, a sense of irresistible collective hope. Let the last chord ring naturally. Lush, real, intimate string ensemble recording. Short film cue.",
+    "excludeStyles": "vocals, voices, choir, drums, percussion, brass, woodwinds, jazz, swing, comedy, cartoon, sound effects, trailer, busy counterpoint, virtuoso solos",
+    "lyrics": "",
+    "title": "星契 · 开市之前的晴天"
+  },
+  "status": "candidate",
+  "audition": {
+    "id": "D",
+    "startInSource": 3.775,
+    "cutsInSeconds": [],
+    "musicStartInEpisode": 99.15,
+    "musicLength": 26.9,
+    "mixStartInEpisode": 97.8,
+    "mixLength": 29.2,
+    "processing": "独立试听。保留原来的对白和环境声，按台词避让并匹配听感响度。高潮后以低通和音量变化过渡到交易室。",
+    "scorePath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/配乐/D-开市之前的晴天·人潮.mp3",
+    "previewPath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/场景/D-开市之前的晴天·人潮.mp3",
+    "previewSha256": "82176c2f52fbd54fb68095b9422b296187ff560d7534727c3ddeae79e00231b4"
+  }
+}

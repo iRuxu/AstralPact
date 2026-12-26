@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧集剪辑与审片"
+  short_description: "从样片联剪、导演审片到高清替换、声音精修与剪映双语字幕交付"
+  default_prompt: "用 $jianying-episode-edit 从当前剪映版本继续剪这一集，保留我手调的内容和共享素材。"

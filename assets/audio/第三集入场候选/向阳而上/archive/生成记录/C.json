@@ -1,0 +1,33 @@
+{
+  "source": "Gemini",
+  "sourceUrl": "https://gemini.google.com/app/61113e38e1b37073",
+  "downloadName": "Sunlight_On_The_Cobblestones.mp3",
+  "track": "tracks/向阳而上.mp3",
+  "sha256": "06deed68659db3830e3f7c7d16dd6c49353ca9cbc2d919ed1fc994bedb09a503",
+  "seconds": 61.44,
+  "prompt": "《向阳而上》｜为动画电影写 30 秒原创纯音乐，开阔、温暖、兴奋的现代电影感。每分钟约 116 拍，直拍，明亮大调。只保留一个干净、柔润、有弹性的合成器脉冲和一层温暖的弦乐长音。低音的稳定跳动像人群同时加快脚步。第一秒即有清晰节奏，第 4–18 秒只用克制、稀疏、重复的音型，弦乐轻轻托住，低调让出人物对白。第 18–24 秒同一和声自然向上打开，弦乐由弱渐强，像阳光照亮整座广场，第 24 秒在喜悦的高点停下，之后只剩柔软的延音。整体流畅连贯，绝无演唱、鼓组、环境声、人声、音效、急促旋律、重击和夸张的预告片感。",
+  "settings": {
+    "时长": "短版",
+    "人声": "纯音乐"
+  },
+  "status": "candidate",
+  "audition": {
+    "id": "C",
+    "startInSource": 4.038,
+    "cutsInSeconds": [
+      {
+        "at": 15.92,
+        "sourceSkip": 24,
+        "crossfade": 0.22
+      }
+    ],
+    "musicStartInEpisode": 99.15,
+    "musicLength": 26.9,
+    "mixStartInEpisode": 97.8,
+    "mixLength": 29.2,
+    "processing": "独立试听。保留原来的对白和环境声，按台词避让并匹配听感响度。高潮后以低通和音量变化过渡到交易室。",
+    "scorePath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/配乐/C-向阳而上.mp3",
+    "previewPath": "dist/capcut/星契-3-来去匆匆-入场配乐试听/场景/C-向阳而上.mp3",
+    "previewSha256": "6026e12c1d5a2d836d8c19033f6d3c0bee9bf9b06df49ac26c4fcd3b2207853b"
+  }
+}
