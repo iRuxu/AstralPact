@@ -1,0 +1,65 @@
+{
+  "number": 2,
+  "title": "光之王",
+  "script": "scripts/002-第二集-光之王/index.md",
+  "inputs": {
+    "still": {
+      "file": "storyboard/002-第二集-光之王/007-星契交易所·门前舞台·日/005-古格号召站在光里.png",
+      "width": 3840,
+      "height": 2160,
+      "alpha": false,
+      "sha256": "578ff9e0e4965357bf0698e94779e51b11cd55f96c65352fa6de86572b7f7683"
+    },
+    "book": {
+      "file": "assets/other/书封/index.png",
+      "width": 3840,
+      "height": 2160,
+      "alpha": true,
+      "sha256": "99785ab7c1f6f38fffb4282ca7703ce4dc0dcbcd372a2f26ec53fc2c5c7fc7f2"
+    },
+    "sky": {
+      "file": "storyboard/opening/关键帧/03-深空寻星.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "sha256": "1c2701ff127f06585186552a983c06c0828199475b811cd899622e34cff76130"
+    },
+    "logo": {
+      "file": "assets/other/片名/index.png",
+      "width": 2170,
+      "height": 725,
+      "alpha": true,
+      "sha256": "ae9070784359e3954d55d84995fd86e3c0f89491099d14ab3e62fb94fe967f70"
+    }
+  },
+  "crop43": 560,
+  "crop34": 620,
+  "jpegQuality": 98,
+  "outputs": [
+    {
+      "file": "星契第二集-集名书封-16x9.jpg",
+      "width": 3840,
+      "height": 2160,
+      "alpha": false
+    },
+    {
+      "file": "星契第二集-集名书封-4x3.jpg",
+      "width": 2880,
+      "height": 2160,
+      "alpha": false
+    },
+    {
+      "file": "星契第二集-集名书封-3x4.jpg",
+      "width": 2880,
+      "height": 3840,
+      "alpha": false
+    },
+    {
+      "file": "archive/书封制作/002-光之王.png",
+      "width": 3840,
+      "height": 2160,
+      "alpha": true
+    }
+  ],
+  "renderer": "docs/skills/episode-social-cover/scripts/render.mjs"
+}

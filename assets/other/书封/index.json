@@ -1,0 +1,15 @@
+{
+  "name": "书封",
+  "tags": ["星契", "书封", "星空", "双金线", "透明叠加层"],
+  "note": "3840×2160 通用透明书封，底部星空双金线，片名字标居中。",
+  "mainImage": "overlay",
+  "images": [
+    {
+      "id": "overlay",
+      "file": "index.png",
+      "label": "通用透明书封",
+      "category": "graphic",
+      "status": "adopted"
+    }
+  ]
+}

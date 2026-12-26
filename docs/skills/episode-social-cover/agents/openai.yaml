@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧集社媒封面"
+  short_description: "用剧集关键帧和星契书封排版，交付横版、四比三和竖版社媒封面"
+  default_prompt: "用 $episode-social-cover 参考第三集书封，给指定剧集制作三种画幅的社媒封面。"

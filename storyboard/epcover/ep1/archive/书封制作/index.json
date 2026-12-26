@@ -1,0 +1,65 @@
+{
+  "number": 1,
+  "title": "负和游戏",
+  "script": "scripts/001-第一集-负和游戏/index.md",
+  "inputs": {
+    "still": {
+      "file": "storyboard/001-第一集-负和游戏/001-宫殿开场/001-宫城听政与宴后理事/003-宴后理事_Paz超分模型+4k.png",
+      "width": 3840,
+      "height": 2161,
+      "alpha": false,
+      "sha256": "5a0d2c8526849fa24c420c53eb830d9fa74b272706950f6fbe8d9447aeb1a28c"
+    },
+    "book": {
+      "file": "assets/other/书封/index.png",
+      "width": 3840,
+      "height": 2160,
+      "alpha": true,
+      "sha256": "99785ab7c1f6f38fffb4282ca7703ce4dc0dcbcd372a2f26ec53fc2c5c7fc7f2"
+    },
+    "sky": {
+      "file": "storyboard/opening/关键帧/03-深空寻星.png",
+      "width": 1672,
+      "height": 941,
+      "alpha": false,
+      "sha256": "1c2701ff127f06585186552a983c06c0828199475b811cd899622e34cff76130"
+    },
+    "logo": {
+      "file": "assets/other/片名/index.png",
+      "width": 2170,
+      "height": 725,
+      "alpha": true,
+      "sha256": "ae9070784359e3954d55d84995fd86e3c0f89491099d14ab3e62fb94fe967f70"
+    }
+  },
+  "crop43": 270,
+  "crop34": 440,
+  "jpegQuality": 98,
+  "outputs": [
+    {
+      "file": "星契第一集-集名书封-16x9.jpg",
+      "width": 3840,
+      "height": 2160,
+      "alpha": false
+    },
+    {
+      "file": "星契第一集-集名书封-4x3.jpg",
+      "width": 2880,
+      "height": 2160,
+      "alpha": false
+    },
+    {
+      "file": "星契第一集-集名书封-3x4.jpg",
+      "width": 2880,
+      "height": 3840,
+      "alpha": false
+    },
+    {
+      "file": "archive/书封制作/001-负和游戏.png",
+      "width": 3840,
+      "height": 2160,
+      "alpha": true
+    }
+  ],
+  "renderer": "docs/skills/episode-social-cover/scripts/render.mjs"
+}

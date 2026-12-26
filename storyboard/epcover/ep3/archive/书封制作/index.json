@@ -1,0 +1,42 @@
+{
+  "name": "书封",
+  "tags": [
+    "星契",
+    "封面"
+  ],
+  "note": "透明书封叠加层，不含剧照。",
+  "mainImage": "ep003",
+  "images": [
+    {
+      "id": "ep003",
+      "file": "index.png",
+      "label": "通用透明书封",
+      "category": "graphic",
+      "status": "adopted"
+    },
+    {
+      "id": "ep003-title",
+      "file": "003-来去匆匆.png",
+      "label": "第三集 · 来去匆匆透明书封",
+      "category": "graphic",
+      "status": "adopted"
+    }
+  ],
+  "history": [
+    {
+      "version": "2026-12-26-v001",
+      "note": "归档合成预览，改为透明 PNG 叠加层",
+      "archivedAt": "2026-12-26T15:55:07.238Z"
+    },
+    {
+      "version": "2026-12-26-v002",
+      "note": "集名版字标居中，集数和四字标题右移",
+      "archivedAt": "2026-12-26T15:56:05.281Z"
+    },
+    {
+      "version": "2026-12-26-v003",
+      "note": "透明层统一放在根目录，模板归档，成品移至 storyboard/epcover/ep3。",
+      "archivedAt": "2026-12-26T15:57:35.702Z"
+    }
+  ]
+}

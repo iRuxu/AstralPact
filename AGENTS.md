@@ -6,6 +6,8 @@
 
 接手剪映工程、联剪样片、审片改版、转正换源或制作字幕时，先读[剧集剪辑与审片](docs/skills/jianying-episode-edit/SKILL.md)。涉及即梦画布制作时再读[即梦画布视频制作](docs/skills/jimeng-canvas-video/SKILL.md)。
 
+制作或更新分集社媒封面、集名书封时，先读[剧集社媒封面](docs/skills/episode-social-cover/SKILL.md)。
+
 通用制作技能随咔嚓 npm 包提供。接到制作任务时，在 `node_modules/@2kog/kacha/skills/` 下按各 `SKILL.md` 的 `description` 选择匹配的技能，再按下表查阅本剧的对应约定。如使用全局安装，在 `npm root -g` 返回的目录下查找 `@2kog/kacha/skills/`。
 
 ## 按任务查阅设定

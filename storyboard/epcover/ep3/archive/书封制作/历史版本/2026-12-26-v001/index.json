@@ -1,0 +1,25 @@
+{
+  "name": "书封",
+  "tags": [
+    "星契",
+    "封面"
+  ],
+  "note": "星空双金线系列封面，第三集三人碰杯示例。",
+  "mainImage": "ep003",
+  "images": [
+    {
+      "id": "ep003",
+      "file": "index.jpg",
+      "label": "第三集 · 来去匆匆",
+      "category": "delivery",
+      "status": "candidate"
+    },
+    {
+      "id": "ep003-title",
+      "file": "extend/003-来去匆匆.jpg",
+      "label": "第三集 · 大号集数与集名",
+      "category": "delivery",
+      "status": "candidate"
+    }
+  ]
+}
